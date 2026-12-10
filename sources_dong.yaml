@@ -1,8 +1,8 @@
-version: '0.9'
+version: '0.10'
 updated: '2026-12-10'
-note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.12가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 24개 구 411개 동(2026-11-23
+note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.14가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 24개 구 411개 동(2026-11-23
   기준). 성동구는 이 서버에서 직접 가져오기가 끊겨 브라우저 경유가 필요하고, 크롤 복사본이 수일 낡을 수 있다. 송파구는 26개가 아니라 27개 동이다(위례동 포함. 잠실1동·잠실5동은 없음). 동 소식은 주민등록
-  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 강서구는 2026-11-23 라이브 브라우저 확인으로 excluded에서 활성으로 이동했다(20개 동, 소식 200건 — 2026-11-23 전체 실행에서 라이브로 화곡1·4동 18건 채움 완료). 종로구는 2026-11-23 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(17개 동, 소식 170건 — 2026-11-23 9개 동 90건 추가 병합 완료). 중랑구는 2026-11-21 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(16개 동, 소식 160건). pending에는 용산구만 남았고 excluded에는 부평구가 있다. v0.9(2026-12-10) 인천·경기 87개 동 추가 — 수원 권선구 12·영통구 12, 인천 미추홀구 21·서해구 16, 용인 기흥구 15·수지구 11 → 30개 구 498개 동, 소식 4,738건(2026-12-10 수집 기준). 미추홀구 21개 동은 사이트 빈 응답으로 0건(파서·레지스트리는 12-03 검증 보고서 기준 연결, 사이트 복구 시 재수집). 부평구 22개 동은 봇 검사로 확인 불가해 excluded에 둔다. 사유는 아래 pending/excluded에 기록돼 있다.
+  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 강서구는 2026-11-23 라이브 브라우저 확인으로 excluded에서 활성으로 이동했다(20개 동, 소식 200건 — 2026-11-23 전체 실행에서 라이브로 화곡1·4동 18건 채움 완료). 종로구는 2026-11-23 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(17개 동, 소식 170건 — 2026-11-23 9개 동 90건 추가 병합 완료). 중랑구는 2026-11-21 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(16개 동, 소식 160건). pending에는 용산·처인·분당구가 있고 excluded에는 부평·계양·고양·부천이 있다. v0.9(2026-12-10) 인천·경기 87개 동 추가 — 수원 권선구 12·영통구 12, 인천 미추홀구 21·서해구 16, 용인 기흥구 15·수지구 11 → 30개 구 498개 동, 소식 4,738건(2026-12-10 수집 기준). 미추홀구 21개 동은 사이트 빈 응답으로 0건(파서·레지스트리는 12-03 검증 보고서 기준 연결, 사이트 복구 시 재수집). 부평구 22개 동은 봇 검사로 확인 불가해 excluded에 둔다. v0.10(2026-12-10) 수원 장안구 10·팔달구 10개 동 추가 → 32개 구 518개 동. 처인구·분당구는 직접 가져오기가 안 돼 pending에 두고, 계양구·고양시·부천시는 동 게시판 존재 미확인으로 excluded에 둔다. 사유는 아래 pending/excluded에 기록돼 있다.
 gus:
 - gu: 서울 성동구
   board: 우리동 소식
@@ -4321,6 +4321,167 @@ gus:
     verified_latest:
       title: 고양창릉 S-2블록 공공분양주택 기관추천 특별공급(다문화가족)
       date: '2026-12-07'
+- gu: 경기 수원시 장안구
+  board: 장안소식
+  direct_fetch: ok
+  note: 통합 게시판 tbl_bbs_notice 1개 + 작성자(동명) 검색 필터로 동별 분리(송파구 패턴). 검색 폼은 GET lst.asp, hidden code=tbl_bbs_notice. 고정 공지 행(토지관리과, 2025.10.23)은 제외한다(2026-12-10 라이브 검증, 2026-12-10 수집 10개 동).
+  dongs:
+  - dong: 파장동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%ED%8C%8C%EC%9E%A5%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 감사서한문
+      date: '2026-12-07'
+  - dong: 율천동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%9C%A8%EC%B2%9C%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 2026.12.4일자 장안구 물가동향 홍보
+      date: '2026-12-04'
+  - dong: 정자1동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%901%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 수원시 다함께돌봄센터10호점 27년 아동 모집 공고문
+      date: '2026-12-01'
+  - dong: 정자2동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%902%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 26년 GH 2차 매입임대 예비입주자 모집공고 [입주자 모집 공고일 2026. 11. 30]
+      date: '2026-12-10'
+    note: 목록 제목이 '...'으로 잘린 글은 상세 페이지 <div class="title"> <h4>에서 전체 제목을 채운다. <title>은 '새소식 - 장안구청'으로 고정이라 쓸 수 없다. 작성자 셀에 동명 뒤 '..'이 붙는 경우가 있다.
+  - dong: 정자3동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%903%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 2027년 기준 중위소득 인상
+      date: '2026-12-02'
+  - dong: 영화동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%98%81%ED%99%94%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 2026.12월 영화동 소식
+      date: '2026-12-04'
+  - dong: 송죽동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%86%A1%EC%A3%BD%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 2027년 기준 중위소득 인상 안내
+      date: '2026-12-07'
+  - dong: 조원1동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A1%B0%EC%9B%901%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 수원새빛돌봄 본인부담 한시지원 대상자 모집
+      date: '2026-10-03'
+  - dong: 조원2동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A1%B0%EC%9B%902%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 고양창릉 S-2블록 공공분양주택 기관추천 특별공급 대상자(다문화가족) 안내
+      date: '2026-12-08'
+  - dong: 연무동
+    list_url: https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%97%B0%EB%AC%B4%EB%8F%99&bd_gubn=
+    page_unit: 10
+    board: 장안소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-07'
+- gu: 경기 수원시 팔달구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: 동별 bbsplus 보드 tbl_bbs_sub200510 + bd_gubn(11 매교, 12 매산, 13 고등, 14 화서1, 15 화서2, 16 지동, 17 우만1, 18 우만2, 19 인계, 20 행궁 — 목록 페이지 <title>로 직접 확인. 1~10·22~30은 오류 페이지). 목록 제목이 '...'으로 잘린 글은 상세 페이지 <title> 마지막 ' > ' 뒤에서 전체 제목을 채운다(2026-12-10 라이브 검증, 2026-12-10 수집 10개 동). 목록·상세 가져오기가 간헐적으로 끊겨 최대 2회 재시도한다.
+  dongs:
+  - dong: 행궁동
+    bd_gubn: 20
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=20&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 기준 중위소득 인상
+      date: '2026-11-19'
+  - dong: 매교동
+    bd_gubn: 11
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=11&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 매산동
+    bd_gubn: 12
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=12&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 고등동
+    bd_gubn: 13
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=13&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 수원 「수원당수 B-3블록」 장애인 특별공급 안내
+      date: '2026-12-04'
+  - dong: 화서1동
+    bd_gubn: 14
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=14&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 1분기 화서2동 주민자치센터 프로그램 수강생 모집
+      date: '2026-12-05'
+  - dong: 화서2동
+    bd_gubn: 15
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=15&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 지동
+    bd_gubn: 16
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=16&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 청개구리 스펙 성과공유회 개최 안내
+      date: '2026-12-10'
+  - dong: 우만1동
+    bd_gubn: 17
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=17&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 수원시 취약보육어린이집 안내 및 홍보
+      date: '2026-12-10'
+  - dong: 우만2동
+    bd_gubn: 18
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=18&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양창릉 S-2블록 공공분양주택 기관추천  특별공급 대상자(다문화가족) 안내
+      date: '2026-12-09'
+  - dong: 인계동
+    bd_gubn: 19
+    list_url: https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=19&mnuflag=
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 기준 중위소득 인상 안내
+      date: '2026-11-19'
 pending:
 - gu: 서울 용산구
   board: 새소식
@@ -4415,8 +4576,118 @@ pending:
     2026-11-20에 확인했다. 10개 동 목록 URL은 색인된 URL로 확정했고 dongCd 01~16 전원을 확인했다. 다만 라이브
     최신 소식을 읽지 못했다(직접 가져오기 HTTP 000, browser.open은 66~73일 전 스냅샷만 반환). 라이브 브라우저로
     확인된 목록 URL 10곳의 첫 페이지 상위 10건을 읽어 채워야 한다. 미확인 6개 동은 목록 URL부터 직접 확인해야 한다.
+- gu: 경기 용인시 처인구
+  board: 동소식
+  direct_fetch: blocked
+  direct_fetch_note: 2026-12-10 확인에서 cheoingu.go.kr이 이 서버에서 일절 열리지 않는다(https www/no-www, http www 모두 HTTP 000). http://cheoingu.go.kr/은 https://www.cheoingu.go.kr/home/index.do로 302 리다이렉트되나 해당 주소도 TLS 포함 모든 시도에서 000이다. 구청 사이트가 /home/index.do 구조로 바뀐 것으로 보인다(2025-10-29 크롤은 옛 구조). 라이브 브라우저 경유 확인이 필요하다.
+  dongs:
+  - dong: 동부동
+    list_url: null
+    note: 목록 URL 미확인. 구청 메인 '읍면동' 섹션에서 동소식 게시판 위치부터 확인해야 한다.
+  - dong: 역북동
+    list_url: null
+    note: 목록 URL 미확인.
+  - dong: 삼가동
+    list_url: null
+    note: 목록 URL 미확인.
+  - dong: 유림1동
+    list_url: null
+    note: 목록 URL 미확인. 유림1·2동 분동 여부는 2차 출처와 상충한다(2026-12-10 검색 기준 안내 사이트는 유림동 1개 동으로 표기). 라이브에서 동 목록부터 확인해야 한다.
+  - dong: 유림2동
+    list_url: null
+    note: 목록 URL 미확인. 유림1·2동 분동 여부는 2차 출처와 상충한다. 라이브에서 동 목록부터 확인해야 한다.
+  - dong: 중앙동
+    list_url: null
+    note: 목록 URL 미확인.
+  status: pending_live_fill
+  pending_reason: 2026-11-30 사전 조사에서 구청 메인 '읍면동' 섹션 존재만 확인했고 목록 URL·게시판 구조는 미확인(크롤 396일 전). 2026-12-10 직접 가져오기 전 경로가 막혀 라이브 브라우저로 구청 메인부터 다시 확인해야 한다. 읍 5개·면 2개는 제외하고 동 6개만 수집한다.
+- gu: 경기 성남시 분당구
+  board: 동소식
+  direct_fetch: blocked
+  direct_fetch_note: 2026-12-10 확인에서 www.bundang-gu.go.kr:10009가 이 서버에서 열리지 않는다(https 000, TLS 1.0/1.1/1.2 전부 실패 — openssl s_client에서 peer certificate 없음. http :10009는 '400 The plain HTTP request was sent to HTTPS port'라 포트는 HTTPS가 맞다). 라이브 브라우저 경유 확인이 필요하다.
+  dongs:
+  - dong: 분당동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인. 구청 '동 행정복지센터' 메뉴에서 게시판 유무·목록 URL부터 확인해야 한다.
+  - dong: 수내1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 수내2동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 수내3동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 정자동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인. 정자동과 정자1·2·3동이 별도 항목이라 24개 항목이 곧 24개 행정동인지도 라이브 확인이 필요하다.
+  - dong: 정자1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 정자2동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 정자3동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 서현1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 서현2동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 이매1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 이매2동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 야탑1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 야탑2동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 야탑3동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 금곡동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 구미동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인. 구미동과 구미1동이 별도 항목이라 24개 항목이 곧 24개 행정동인지도 라이브 확인이 필요하다.
+  - dong: 구미1동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 판교동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 삼평동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 백현동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  - dong: 운중동
+    list_url: null
+    note: 동소식 게시판 존재 자체가 미확인.
+  status: pending_live_fill
+  pending_reason: 2026-11-30 사전 조사에서 구청 '동 행정복지센터' 메뉴에 24개 동 항목이 나열되는 것만 확인했고 동별 소식 게시판의 존재 자체가 미확인이다(크롤 415일 전). 2026-12-10 직접 가져오기도 TLS 단계에서 막혀 라이브 브라우저로 동 메뉴를 열어 게시판 유무·목록 URL부터 확인해야 한다. 게시판이 확인되면 붙이고, 없으면 다음 단계로 미룬다.
 excluded:
 - gu: 인천 부평구
   board: 동소식
   dongs: 22
-  reason: 2026-11-30 사전 조사에서 URL 패턴(bbsMsgList.do + bcd=dongnotice 계열)은 확인했으나 2026-12-03 라이브 검증에서 봇 검사 페이지(HTTP 200, 474B)가 나와 확인 불가했고, 2026-12-08에는 400 Request Blocked로 바뀌었다. 라이브 브라우저 경유 또는 다른 날 재시도가 필요하다. 이번 단계에서는 포함하지 않았다.
+  reason: 2026-11-30 사전 조사에서 URL 패턴(bbsMsgList.do + bcd=dongnotice 계열)은 확인했으나 2026-12-03 라이브 검증에서 봇 검사 페이지(HTTP 200, 474B)가 나와 확인 불가했고, 2026-12-10 재시도에서도 같은 474B 봇 검사 페이지가 나왔다. 라이브 브라우저 경유 또는 다른 날 재시도가 필요하다. 이번 단계에서는 포함하지 않았다.
+- gu: 인천 계양구
+  board: 동소식
+  dongs: 12
+  reason: 2026-11-30 사전 조사에서 이 서버 접속 불가로 미확인이었고, 2026-12-10 재시도에서도 www.gyeyang.go.kr이 HTTP 000으로 열리지 않는다. 동 게시판 위치도 미확인이라 라이브 브라우저 경유 확인이 필요하다.
+- gu: 경기 고양시
+  board: 동소식
+  dongs: 41
+  reason: 2026-11-30 사전 조사에서 동 게시판 존재 자체가 미확인이었고, 2026-12-10 메인(https://www.goyang.go.kr/www/index.do, meta refresh 경유) 직접 확인에서도 '동소식' 언급이 0건이다. 동 관련 링크는 '동행정복지센터강좌'(q_bbsCode=1073, 강좌 게시판)뿐이다. 시청·구청 메뉴에 동별 소식 게시판이 있는지는 라이브 브라우저로 확인해야 한다.
+- gu: 경기 부천시
+  board: 동소식
+  dongs: 37
+  reason: 2026-11-30 사전 조사에서 동 게시판 미확인이었고, 2026-12-10 메인(https://www.bucheon.go.kr/site/main/index148) 직접 확인에서도 '동소식'·'행정복지센터' 언급이 0건이다. 시 단위 새소식 게시판만 보인다. 시청 메뉴·구청 사이트에 동별 소식 게시판이 있는지는 라이브 브라우저로 확인해야 한다.

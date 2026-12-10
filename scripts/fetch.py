@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-우동 자동 수집 스크립트 v0.13 (핵심: 동네 소식 자동 보기)
+우동 자동 수집 스크립트 v0.14 (핵심: 동네 소식 자동 보기)
 
 시범 1곳 + RSS 확인된 8곳 + 목록 HTML 파싱 확인된 13곳, 총 22개 지역을 돈다.
 (성동구는 data.json에 따로 있다.)
@@ -79,6 +79,8 @@
     강서구 20개 동(동별 gs 코드 목록, parse_gangseo 신규 초안).
     목록 URL: https://www.gangseo.seoul.kr/<gs_code>?srchStdg=<stdg>.
   - 동 행정복지센터 (v0.13, 2026-12-10 확인): 인천·경기 87개 동 -> data_dong.json.
+  - 동 행정복지센터 (v0.14, 2026-12-10 확인): 수원 장안구 10개 동·팔달구 10개 동
+    -> data_dong.json. 미추홀구 21개 동은 사이트 복구 시 재수집.
     2026-12-03 저녁 라이브 검증 보고서(work/live_verify_20261203.md,
     work/yongin/yongin_giheung_suji_live_20261203.md) 기준. 서울 24개 구
     411개 동에 더해 수원 권선구 12개 동(동별 bbsplus 보드 tbl_bbs_dong_*,
@@ -755,6 +757,52 @@ SUWON_YEONGTONG_DONGS = [
     ("망포2동", "tbl_bbs_sub160301", 10),
     ("광교1동", "tbl_bbs_sub170301", 11),
     ("광교2동", "tbl_bbs_sub180301", 12),
+]
+
+# 수원 장안구 '장안소식' 통합 게시판(tbl_bbs_notice) — 작성자(동명) 검색으로 동별 분리.
+#   2026-12-10 라이브 검증. 목록 URL:
+#   https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice
+#   &strSearch_div=writer&strSearch_text=<동명>&bd_gubn=
+#   (검색 폼은 GET, lst.asp, hidden code=tbl_bbs_notice, bd_gubn= 빈 값).
+#   행 구조는 <td class="num">번호</td> |
+#   <td class="subject"><a href="vw.asp?code=tbl_bbs_notice&no=<base64>
+#   &page=1">제목</a></td> | <td class="writer">동명</td> | 첨부 |
+#   <td class="date">YYYY.MM.DD</td> | 조회수. 10건/페이지.
+#   작성자 셀은 동명 뒤에 '..'이 붙는 경우가 있다(예: '정자2동..') — 검색
+#   필터 자체가 동별이라 파서에서는 작성자 검사를 하지 않는다.
+#   고정 공지 행(토지관리과, 2025.10.23)은 _is_fixed_row으로 제외.
+#   목록 제목이 '...'으로 잘림 — 상세 페이지 <div class="view"> 안
+#   <div class="title"><h4>전체 제목</h4>에서 채운다(기흥구 패턴).
+#   <title>은 '새소식 - 장안구청'으로 고정이므로 쓸 수 없다.
+# (동명)
+SUWON_JANGAN_DONGS = [
+    "파장동", "율천동", "정자1동", "정자2동", "정자3동",
+    "영화동", "송죽동", "조원1동", "조원2동", "연무동",
+]
+
+# 수원 팔달구 '우리동 소식' — 동별 bbsplus 보드(tbl_bbs_sub200510 + bd_gubn).
+#   2026-12-10 라이브 검증. bd_gubn ↔ 동 매핑은 목록 페이지 <title>로 직접
+#   확인했다(11 매교, 12 매산, 13 고등, 14 화서1, 15 화서2, 16 지동,
+#   17 우만1, 18 우만2, 19 인계, 20 행궁 — 1~10·22~30은 오류 페이지,
+#   21은 1회 RemoteDisconnected). 목록 URL:
+#   https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510
+#   &bd_gubn=<N>&mnuflag=. 15건/페이지. 상세 URL:
+#   /bbsplus/view.asp?code=tbl_bbs_sub200510&no=<base64>&page=1&menuid=
+#   &dong_gubn=&mnuflag=&bd_gubn=<N>. 목록 제목이 '...'으로 잘림 — 상세
+#   페이지 <title> 마지막 " > " 뒤가 전체 제목이다(영통구 패턴).
+#   목록·상세 가져오기가 간헐적으로 끊기므로(상세 1회 000 실측) 재시도한다.
+# (동명, bd_gubn)
+SUWON_PALDAL_DONGS = [
+    ("행궁동", 20),
+    ("매교동", 11),
+    ("매산동", 12),
+    ("고등동", 13),
+    ("화서1동", 14),
+    ("화서2동", 15),
+    ("지동", 16),
+    ("우만1동", 17),
+    ("우만2동", 18),
+    ("인계동", 19),
 ]
 
 # 인천 미추홀구 동네소식 — 공용 board_78 + dept_sq 필터, 21개 동.
@@ -1768,6 +1816,77 @@ def parse_suwon_yeongtong(html_text: str, src: dict):
     return notices[:10]
 
 
+def parse_suwon_jangan(html_text: str, src: dict):
+    """수원 장안구 '장안소식' 통합 게시판(lst.asp, 작성자 검색 필터).
+    2026-12-10 라이브 실측. 행 구조는 <td class="num">번호</td> |
+    <td class="subject"><a href="vw.asp?code=tbl_bbs_notice&no=<base64>
+    &page=1">제목</a></td> | <td class="writer">동명</td> | 첨부 |
+    <td class="date">YYYY.MM.DD</td> | 조회수. 10건/페이지.
+    검색 필터(작성자=동명)가 동별 분리를 보장하므로 작성자 검사는 하지
+    않는다. 고정 공지 행(토지관리과)은 _is_fixed_row으로 제외한다.
+    목록 제목이 '...'으로 잘릴 수 있다. '_truncated'로 표시해 호출자가
+    상세 페이지에서 채우게 한다."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*vw\.asp\?[^"]*code=tbl_bbs_notice[^"]*'
+            r'no=([^&"]+)[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        no, atitle = m.group(2), m.group(3)
+        if no in seen:
+            continue
+        seen.add(no)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        item["_truncated"] = title.endswith("...") or title.endswith("…")
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_suwon_paldal(html_text: str, src: dict):
+    """수원 팔달구 '우리동 소식'(list.asp, tbl_bbs_sub200510 + bd_gubn).
+    2026-12-10 라이브 실측. 행 구조는 <td class="num">번호</td> |
+    <td class="subject"><a href="view.asp?code=tbl_bbs_sub200510
+    &no=<base64>&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=<N>">제목</a>
+    </td> | 파일 | 작성부서(동명) | 작성일(YYYY.MM.DD) | 조회수. 15건/페이지.
+    no는 base64 인코딩 — href 그대로 쓴다.
+    목록 제목이 '...'으로 잘릴 수 있다. '_truncated'로 표시해 호출자가
+    상세 페이지에서 채우게 한다."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*view\.asp\?[^"]*code=tbl_bbs_sub200510[^"]*'
+            r'no=([^&"]+)[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        no, atitle = m.group(2), m.group(3)
+        if no in seen:
+            continue
+        seen.add(no)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        item["_truncated"] = title.endswith("...") or title.endswith("…")
+        notices.append(item)
+    return notices[:10]
+
+
 def parse_michuhol(html_text: str, src: dict):
     """인천 미추홀구 동네소식(board_78 + dept_sq). 2026-12-03 라이브 검증
     보고서 기준 — 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답이라
@@ -2507,6 +2626,108 @@ def fetch_suwon_yeongtong():
         items.sort(key=lambda n: n.get("date", ""), reverse=True)
         per_dong[dong] = items[:10]
         print(f"  경기 수원시 영통구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_suwon_jangan():
+    """수원 장안구 10개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    통합 게시판(tbl_bbs_notice)을 작성자(동명) 검색으로 동별 분리한다.
+    목록 제목이 '...'으로 잘린 글은 상세 페이지를 직접 가져와
+    <div class="view"> 안 <div class="title"><h4>전체 제목</h4>으로
+    바꾼다(기흥구 fetch_yongin_giheung 패턴)."""
+    per_dong, status = {}, "ok"
+    for dong in SUWON_JANGAN_DONGS:
+        list_url = ("https://jangan.suwon.go.kr/bbsplus/lst.asp"
+                    "?code=tbl_bbs_notice&strSearch_div=writer"
+                    f"&strSearch_text={urllib.parse.quote(dong)}&bd_gubn=")
+        src = {"region": f"경기 수원시 장안구 {dong}", "board": "장안소식",
+               "kind": "suwon_jangan", "list_url": list_url}
+        html_text, st = None, ""
+        for _try in range(2):
+            html_text, st = fetch_html(list_url, timeout=25)
+            if html_text is not None:
+                break
+            if _try < 1:
+                time.sleep(1.0)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 수원시 장안구 {dong}: {st} notices=0")
+            continue
+        items = parse_suwon_jangan(html_text, src)
+        for n in items:
+            if n.pop("_truncated", False):
+                vt, vst = fetch_html(n["url"], timeout=25)
+                if vt is not None:
+                    tm = re.search(
+                        r'<div class="view">.*?<div class="title">\s*<h4>(.*?)</h4>',
+                        vt, re.S | re.I)
+                    if tm:
+                        full = _strip_tags(
+                            html_lib.unescape(tm.group(1))).strip()
+                        if full:
+                            n["title"] = full
+                            n["category"] = classify(n["title"])
+                time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 수원시 장안구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_suwon_paldal():
+    """수원 팔달구 10개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    동별 bbsplus 보드(tbl_bbs_sub200510 + bd_gubn).
+    목록 제목이 '...'으로 잘린 글은 상세 페이지를 직접 가져와 <title>의
+    마지막 " > " 뒤(전체 제목)로 바꾼다(영통구 fetch_suwon_yeongtong
+    패턴). 목록·상세 가져오기가 간헐적으로 끊기므로 최대 2회 재시도한다."""
+    per_dong, status = {}, "ok"
+    for dong, bd_gubn in SUWON_PALDAL_DONGS:
+        list_url = ("https://paldal.suwon.go.kr/bbsplus/list.asp"
+                    f"?code=tbl_bbs_sub200510&bd_gubn={bd_gubn}&mnuflag=")
+        src = {"region": f"경기 수원시 팔달구 {dong}", "board": "우리동 소식",
+               "kind": "suwon_paldal", "bd_gubn": bd_gubn, "list_url": list_url}
+        html_text, st = None, ""
+        for _try in range(2):
+            html_text, st = fetch_html(list_url, timeout=25)
+            if html_text is not None:
+                break
+            if _try < 1:
+                time.sleep(1.0)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 수원시 팔달구 {dong}: {st} notices=0")
+            continue
+        items = parse_suwon_paldal(html_text, src)
+        for n in items:
+            if n.pop("_truncated", False):
+                vt = None
+                for _try in range(2):
+                    vt, vst = fetch_html(n["url"], timeout=25)
+                    if vt is not None:
+                        break
+                    if _try < 1:
+                        time.sleep(1.0)
+                if vt is not None:
+                    tm = re.search(r"<title>(.*?)</title>", vt, re.S | re.I)
+                    if tm:
+                        full = html_lib.unescape(tm.group(1)).strip()
+                        if " > " in full:
+                            full = full.rsplit(" > ", 1)[-1]
+                        full = re.sub(r"\s*게시물 상세보기\s*$", "",
+                                      full).strip()
+                        if full.startswith(dong):
+                            full = full[len(dong):].strip()
+                        if full:
+                            n["title"] = full
+                            n["category"] = classify(n["title"])
+                time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 수원시 팔달구 {dong}: ok notices={len(per_dong[dong])}")
         time.sleep(0.3)
     return per_dong, status
 
@@ -3349,6 +3570,50 @@ def main() -> int:
         })
     gu_map["경기 수원시 영통구"] = yeongtong_entries
 
+    # --- 수원 장안구 ('장안소식' 통합 게시판, 작성자 검색으로 동별 분리) ---
+    jangan_notices, jangan_status = fetch_suwon_jangan()
+    jangan_entries = []
+    for dong in SUWON_JANGAN_DONGS:
+        old_items = old_dongs.get(("경기 수원시 장안구", dong), {}).get("notices", [])
+        items = jangan_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 수원시 장안구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        jangan_entries.append({
+            "dong": dong, "board": "장안소식",
+            "list_url": ("https://jangan.suwon.go.kr/bbsplus/lst.asp"
+                         "?code=tbl_bbs_notice&strSearch_div=writer"
+                         f"&strSearch_text={urllib.parse.quote(dong)}&bd_gubn="),
+            "method": "html_list",
+            "status": jangan_status if items else f"no_items:{jangan_status}",
+            "count": len(items), "notices": items,
+        })
+    gu_map["경기 수원시 장안구"] = jangan_entries
+
+    # --- 수원 팔달구 (동별 bbsplus 보드 tbl_bbs_sub200510 + bd_gubn) ---
+    paldal_notices, paldal_status = fetch_suwon_paldal()
+    paldal_entries = []
+    for dong, bd_gubn in SUWON_PALDAL_DONGS:
+        old_items = old_dongs.get(("경기 수원시 팔달구", dong), {}).get("notices", [])
+        items = paldal_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 수원시 팔달구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        paldal_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": ("https://paldal.suwon.go.kr/bbsplus/list.asp"
+                         f"?code=tbl_bbs_sub200510&bd_gubn={bd_gubn}&mnuflag="),
+            "method": "html_list",
+            "status": paldal_status if items else f"no_items:{paldal_status}",
+            "count": len(items), "notices": items,
+            "bd_gubn": bd_gubn,
+        })
+    gu_map["경기 수원시 팔달구"] = paldal_entries
+
     # --- 인천 미추홀구 (공용 board_78 + dept_sq) ---
     michuhol_notices, michuhol_status = fetch_michuhol()
     michuhol_entries = []
@@ -3457,7 +3722,12 @@ def main() -> int:
                  "서해구 16개 동(bbsMsgList.do + bcd=dongnotice), 용인 기흥구 15개 동 ·"
                  "수지구 11개 동(동별 lmth 보드, 수지는 EUC-KR). 부평구 22개 동은 봇 검사"
                  "페이지로 확인 불가해 제외했다. 미추홀구는 2026-12-10 수집 시점에도"
-                 "사이트가 빈 응답이라 해당 동은 0건으로 남는다."),
+                 "사이트가 빈 응답이라 해당 동은 0건으로 남는다. "
+                 "v0.14에서 수원 장안구 10개 동('장안소식' 통합 게시판 tbl_bbs_notice, "
+                 "작성자 검색으로 동별 분리) · 팔달구 10개 동(동별 bbsplus 보드 "
+                 "tbl_bbs_sub200510 + bd_gubn) 추가. 미추홀구는 2026-12-10 수집 시점에도"
+                 "사이트가 빈 응답이라 0건으로 남는다. 처인구·분당구는 직접 가져오기가 안 돼"
+                 "라이브 브라우저 확인이 필요하다."),
     }
     OUT_DONG.write_text(json.dumps(dong_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {OUT_DONG} dongs={dong_data['total_dongs']} total_notices={dong_total}")

@@ -1,7 +1,7 @@
 {
   "service": "udong",
-  "generated_at_kst": "2026-12-10 17:58 KST",
-  "generated_at": "2026-12-10T17:58:03.478375+09:00",
+  "generated_at_kst": "2026-12-10 18:56 KST",
+  "generated_at": "2026-12-10T18:56:16.933994+09:00",
   "gus": [
     {
       "gu": "서울 성동구",
@@ -56052,9 +56052,2429 @@
           "dong_code": "11"
         }
       ]
+    },
+    {
+      "gu": "경기 수원시 장안구",
+      "dongs": [
+        {
+          "dong": "파장동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%ED%8C%8C%EC%9E%A5%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "감사서한문",
+              "category": "life",
+              "date": "2026-12-07",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "‘26년 2차 매입임대 예비입주자 모집공고",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "2026년 동절기 에너지복지 및 도시가스 캐시백 제도 홍보",
+              "category": "welfare",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "수원청년포털 QR 안내문",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "비대면 주거급여 모바일웹 본인참여 확인조사",
+              "category": "life",
+              "date": "2026-11-23",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMzYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "2027년 스포츠강좌 이용권 전국동시신청(1차) 접수",
+              "category": "welfare",
+              "date": "2026-11-03",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwNTIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "긴급복지 위기상담 핫라인",
+              "category": "urgent",
+              "date": "2026-11-02",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwNDAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "수원새빛돌봄(누구나) 본인부담 한시지원",
+              "category": "welfare",
+              "date": "2026-10-30",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMzIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "2026년 4분기 청년기본소득 신청",
+              "category": "welfare",
+              "date": "2026-10-30",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMzEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            },
+            {
+              "title": "수원시 장애인 대중교통비 지원시스템(이용자 시스템)의 일시 중단 안내",
+              "category": "welfare",
+              "date": "2026-10-20",
+              "region": "경기 수원시 장안구 파장동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMDYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "파장동"
+            }
+          ]
+        },
+        {
+          "dong": "율천동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%9C%A8%EC%B2%9C%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2026.12.4일자 장안구 물가동향 홍보",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2027년 기준 중위소득 인상 안내",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2026. 수원시 고립·은둔 청년 지원사업 「고립·은둔 청년 이해교육」",
+              "category": "welfare",
+              "date": "2026-11-30",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2026.11.24일자 장안구 물가동향 홍보",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNTIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2026. 제12회 수원시청소년합창단 정기공연",
+              "category": "event",
+              "date": "2026-11-23",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNDUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "공고명 : 수원광교 공공실버 영구임대주택 예비입주자 모집 공고",
+              "category": "life",
+              "date": "2026-11-18",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMjMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2026년 수원우만3단지 영구임대주택 예비입주자 모집 안내",
+              "category": "life",
+              "date": "2026-11-18",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMjIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "2026.11.14.일자 장안구 물가동향 홍보",
+              "category": "life",
+              "date": "2026-11-13",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMTcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "수원 전입 초기 청년 네트워킹 프로그램 참가자 모집",
+              "category": "life",
+              "date": "2026-11-12",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMDQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            },
+            {
+              "title": "남원 피오리움 기획전시 관련 전국 어린이·청소년 무료입장 홍보",
+              "category": "event",
+              "date": "2026-11-12",
+              "region": "경기 수원시 장안구 율천동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMDMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "율천동"
+            }
+          ]
+        },
+        {
+          "dong": "정자1동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%901%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "수원시 다함께돌봄센터10호점 27년 아동 모집 공고문",
+              "category": "welfare",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "GH 매입임대주택 예비입주자 모집 안내(26년 2차)",
+              "category": "life",
+              "date": "2026-11-30",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "2027년 기준 중위소득 인상 안내",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "2026년 장애인연금신청안내문",
+              "category": "welfare",
+              "date": "2026-11-17",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMjEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "수원광교 공공실버 영구임대주택 예비입주자 모집 안내",
+              "category": "life",
+              "date": "2026-11-11",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwODkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "수원우만3단지 영구임대주택 입주자 모집 안내",
+              "category": "life",
+              "date": "2026-11-11",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwODgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "경기도 긴급복지 핫라인 홍보",
+              "category": "urgent",
+              "date": "2026-11-04",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwNTQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "수원새빛돌봄 본인부담 한시지원",
+              "category": "welfare",
+              "date": "2026-11-02",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMzcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "평택「진위역 서희스타힐스 더 파크뷰」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-29",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMjgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            },
+            {
+              "title": "평택「화양서희스타힐스 센트럴파크」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-29",
+              "region": "경기 수원시 장안구 정자1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMjcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자1동"
+            }
+          ]
+        },
+        {
+          "dong": "정자2동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%902%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "26년 GH 2차 매입임대 예비입주자 모집공고 [입주자 모집 공고일 2026. 11. 30]",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "고양창릉 S-2블록 공공분양주택 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "고양 「창릉 S-2블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "「힐스테이트 고덕엘리스트 A31?34?35BL」 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "수원당수 B-3블록 공공분양주택 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "2026 고립·은둔 청년 이해교육",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            },
+            {
+              "title": "노인주거복지시설 ≪협성양로원≫ 입소자 모집안내",
+              "category": "welfare",
+              "date": "2026-11-25",
+              "region": "경기 수원시 장안구 정자2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자2동"
+            }
+          ]
+        },
+        {
+          "dong": "정자3동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A0%95%EC%9E%903%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2027년 기준 중위소득 인상",
+              "category": "life",
+              "date": "2026-12-02",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "2027년 「노인일자리 및 사회활동지원사업」참여자 모집 안내",
+              "category": "welfare",
+              "date": "2026-11-24",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNTUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "2027년 수원시 장애인일반형일자리 참여자 모집 안내",
+              "category": "life",
+              "date": "2026-11-13",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMTYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "「2027년 장애인스포츠강좌 이용권」안내",
+              "category": "event",
+              "date": "2026-11-02",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUwMzkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "정자1·2·3동과 함께하는 2026 달빛축제 안내",
+              "category": "event",
+              "date": "2026-10-15",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5OTAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "청소년 미혼 한부모 자립지원사업「우리원더패밀리」안내",
+              "category": "welfare",
+              "date": "2026-10-02",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MjEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "2026년 제20회 노인일자리 채용한마당 개최 안내",
+              "category": "life",
+              "date": "2026-10-01",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MTcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "정자3동 통장 모집 공고(제32·42·44·46통)",
+              "category": "life",
+              "date": "2026-09-30",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MTYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "정자3동 통장 위촉 공고(제20·27·34통)",
+              "category": "life",
+              "date": "2026-09-30",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MTUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            },
+            {
+              "title": "제30회 노인의 날 기념행사 안내",
+              "category": "event",
+              "date": "2026-09-21",
+              "region": "경기 수원시 장안구 정자3동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MDQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "정자3동"
+            }
+          ]
+        },
+        {
+          "dong": "영화동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%98%81%ED%99%94%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2026.12월 영화동 소식",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2026년 11월 장애인연금 홍보",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2027년 기초생활보장 급여별 선정기준 안내",
+              "category": "life",
+              "date": "2026-11-23",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNDQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2026.11월 영화동 소식",
+              "category": "life",
+              "date": "2026-11-18",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMjYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2026.10월 영화동 소식",
+              "category": "life",
+              "date": "2026-11-18",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMjUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "수원새빛돌봄 본인부담 한시지원",
+              "category": "welfare",
+              "date": "2026-10-13",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5NzEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "장애인 주치의 시범사업 안내",
+              "category": "life",
+              "date": "2026-09-23",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MTAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2026.9월 영화동 소식",
+              "category": "life",
+              "date": "2026-09-09",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ4NjUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "2026년 8월 장애인연금 홍보",
+              "category": "life",
+              "date": "2026-09-03",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ4NDEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            },
+            {
+              "title": "제4회 발달장애인 문화예술페스티벌 안내",
+              "category": "event",
+              "date": "2026-08-20",
+              "region": "경기 수원시 장안구 영화동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ3Njcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "영화동"
+            }
+          ]
+        },
+        {
+          "dong": "송죽동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%86%A1%EC%A3%BD%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2027년 기준 중위소득 인상 안내",
+              "category": "life",
+              "date": "2026-12-07",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "평택 「힐스테이트 고덕엘리스트」 A31BL, A34BL, A35BL 장애인 특별공급 추가 접수",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "2026년 동절기 에너지복지 및 도시가스 캐시백 제도 홍보",
+              "category": "welfare",
+              "date": "2026-12-05",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "2026. 수원시청소년예술단 연합음악회 「하모니의 향연」 홍보",
+              "category": "life",
+              "date": "2026-12-02",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "2026년 겨울방학 아동급식 지원 홍보",
+              "category": "welfare",
+              "date": "2026-12-02",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "「수원당수 B-3블록」공공분양주택 기관추천 특별공급 대상자 추천 요청(다문화가족)",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "청년문화예술패스 추가발급",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            },
+            {
+              "title": "「힐스테이트 고덕엘리스트 A31, 34, 35BL」공공분양주택 기관추천 특별공급 대상자 추천 요청(다문화가족)",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 장안구 송죽동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxODIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "송죽동"
+            }
+          ]
+        },
+        {
+          "dong": "조원1동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A1%B0%EC%9B%901%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "수원새빛돌봄 본인부담 한시지원 대상자 모집",
+              "category": "welfare",
+              "date": "2026-10-03",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ5MjYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026「우리 원더패밀리」사업 안내",
+              "category": "life",
+              "date": "2026-06-26",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ1OTEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년 2분기 민원편람(조원1동)",
+              "category": "life",
+              "date": "2026-06-10",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ1Mzgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년도 청년내일저축계좌 안내",
+              "category": "life",
+              "date": "2026-05-04",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ0MzYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년 상반기 경기행복주택 예비입주자 모집 안내",
+              "category": "life",
+              "date": "2026-04-29",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ0MjUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년 희망저축계좌 Ⅰ,Ⅱ 신규 모집 중단 안내",
+              "category": "life",
+              "date": "2026-04-28",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ0MjAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "아동돌봄 기회소득 지원 사업",
+              "category": "welfare",
+              "date": "2026-04-23",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQ0MDMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "제4회 발달장애인 문화예술페스티벌 공연 참가자 모집 안내",
+              "category": "event",
+              "date": "2026-04-16",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQzNzEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년 온가족보듬사업 학습정서 생활도움 서비스 안내 및 모집",
+              "category": "life",
+              "date": "2026-03-30",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQzMDMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            },
+            {
+              "title": "2026년 수원시 발달장애인 그림·영상 공모",
+              "category": "life",
+              "date": "2026-03-12",
+              "region": "경기 수원시 장안구 조원1동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzQyMzYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원1동"
+            }
+          ]
+        },
+        {
+          "dong": "조원2동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%A1%B0%EC%9B%902%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양창릉 S-2블록 공공분양주택 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "고양 「창릉 S-2블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "「힐스테이트 고덕엘리스트 A31, 34, 35BL」 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "수원당수 B-3블록 공공분양주택 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "수원당수 B-3블럭 공공분양주택 지자체 철거민 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMDEg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "‘26년 2차 매입임대 예비입주자 모집공고",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTQg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "평택「힐스테이트 고덕엘리스트」A31BL, A34BL, A35BL 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 장안구 조원2동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNzIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "조원2동"
+            }
+          ]
+        },
+        {
+          "dong": "연무동",
+          "board": "장안소식",
+          "list_url": "https://jangan.suwon.go.kr/bbsplus/lst.asp?code=tbl_bbs_notice&strSearch_div=writer&strSearch_text=%EC%97%B0%EB%AC%B4%EB%8F%99&bd_gubn=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양 「창릉 S-2블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-07",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUyMTIg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "평택「힐스테이트 고덕엘리스트」A31BL, A34BL, A35BL 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTYg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxOTUg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjkg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "성남시「두산위브 더 포레 성남」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNjAg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "성남시「남한산성입구역 한신더휴 아르크엘」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxNDcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "화성시 「병점복합 주복1블록 공공분양주택」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-23",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMzgg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "시흥 「시흥 거모 A-10블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-23",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMzcg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            },
+            {
+              "title": "병점복합 주복1블록 공공분양주택 기관추천 및 국가유공자 등 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-19",
+              "region": "경기 수원시 장안구 연무동",
+              "source": "장안소식",
+              "url": "https://jangan.suwon.go.kr/bbsplus/vw.asp?code=tbl_bbs_notice&no=MzUxMzMg&page=1",
+              "url_kind": "detail",
+              "gu": "경기 수원시 장안구",
+              "dong": "연무동"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gu": "경기 수원시 팔달구",
+      "dongs": [
+        {
+          "dong": "행궁동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=20&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2027년 기준 중위소득 인상",
+              "category": "life",
+              "date": "2026-11-19",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1NTUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "광주시 「제일풍경채 광주 포에듀」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-30",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIzMDAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "남양주 「왕숙 한신더휴 센텀」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-30",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyOTkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "인천 「계양신도시 대방 엘리움 에듀파크」 기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-30",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyOTgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "서울 「디에이치 반포124」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-30",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyOTcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "평택 「진위역 서희스타힐스 더 파크뷰」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-29",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyNTYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "평택  「화양서희스타힐스 센트럴파크」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-29",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyNTUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "수원새빛돌봄 본인부담 한시지원 사업 안내",
+              "category": "welfare",
+              "date": "2026-10-28",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyNDcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "서울 「해링턴 플레이스 문래」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-23",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyMTEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            },
+            {
+              "title": "의정부 「의정부역 펠리스타워 양우내안愛」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-10-22",
+              "region": "경기 수원시 팔달구 행궁동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIyMDEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=20",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "행궁동"
+            }
+          ],
+          "bd_gubn": 20
+        },
+        {
+          "dong": "매교동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=11&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양 「창릉 S-2 블록」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MTUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "2026년 겨울방학 아동급식 지원 안내",
+              "category": "welfare",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "평택 「힐스테이트 고덕엘리스트」 A31BL, A34BL, A35BL 장애인 특별공급 추가 접수 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3NDkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3NDgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3NDcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "2027년 기준중위소득 안내",
+              "category": "life",
+              "date": "2026-11-27",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2ODgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2NTEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "성남시「두산위브 더 포레 성남」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2Mjgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "성남시「남한산성입구역 한신더휴 아르크엘」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1OTkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            },
+            {
+              "title": "화성시「병점복합 주복1블록 공공분양주택」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-23",
+              "region": "경기 수원시 팔달구 매교동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1ODgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=11",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매교동"
+            }
+          ],
+          "bd_gubn": 11
+        },
+        {
+          "dong": "매산동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=12&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양 「창릉 S-2 블록」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MjAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Nzkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "2027년 기준 중위소득 인상 안내",
+              "category": "life",
+              "date": "2026-12-02",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Mjcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "성남시「두산위브 더 포레 성남」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-29",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-27",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "성남시「남한산성입구역 한신더휴 아르크엘」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-27",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "시흥 「시흥 거모 A-10블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-27",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2ODkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "2026년 장애인연금신청 안내",
+              "category": "welfare",
+              "date": "2026-11-18",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1NDgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            },
+            {
+              "title": "부천 「소사 휴먼빌」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-13",
+              "region": "경기 수원시 팔달구 매산동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1MTgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=12",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "매산동"
+            }
+          ],
+          "bd_gubn": 12
+        },
+        {
+          "dong": "고등동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=13&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "수원 「수원당수 B-3블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "인천 「송도 대광로제비앙 모아엘가」  장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "평택 「힐스테이트 고덕엘리스트」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "기관추천 특별공급 안내문_힐스테이트 고덕엘리스트 A31,34,35블록",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODIg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "기관 추천 특별공급 안내문_수원당수 B-3블럭",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "인천 「영종에테르자이르네」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2NzAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "성남시 「두산위브 더 포레 성남」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-26",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2Njkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "성남시 「남한산성입구역 한신더휴 아르크엘」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2MTkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "화성시 「병점복합 주복1블록 공공분양주택」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2MTcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            },
+            {
+              "title": "시흥 「시흥 거모 A-10블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-24",
+              "region": "경기 수원시 팔달구 고등동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2MTQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=13",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "고등동"
+            }
+          ],
+          "bd_gubn": 13
+        },
+        {
+          "dong": "화서1동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=14&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2027년 1분기 화서2동 주민자치센터 프로그램 수강생 모집",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MDQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2027년 1분기 화서2동 주민자치센터 특성화프로그램 수강생 모집",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MDMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2027년 1분기 고등동 주민자치센터 프로그램 수강생 모집",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MDIg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "우만1동 주민자치 특성화프로그램[겨울방학 우리동네 꾸러기 탁구교실] 수강생 모집",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MDEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2026년 12월 수원연고 프로구단 홈경기 홍보 및 교통안내",
+              "category": "work",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MDAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2026년 겨울방학 아동급식 지원 홍보",
+              "category": "welfare",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2026년 아동수당 부모교육 홍보",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "청년문화예술패스 발급관련 홍보",
+              "category": "life",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "이주민인식개선 교육 연극[월요일에 만나요.] 공연 관람 홍보",
+              "category": "event",
+              "date": "2026-12-05",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            },
+            {
+              "title": "2027년 1분기 영통1동 주민자치센처 프로그램 수강생 모집 공고",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 화서1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Njgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=14",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서1동"
+            }
+          ],
+          "bd_gubn": 14
+        },
+        {
+          "dong": "화서2동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=15&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양 「창릉 S-2 블록」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-07",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MTQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "2026. 수원시청소년예술단 연합음악회 「하모니의 향연」",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Mzgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MzUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MzMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "「수원당수 B-3블록」공공분양주택 기관추천 특별공급 안내(다문화가족)",
+              "category": "life",
+              "date": "2026-11-30",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MDYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "2027년 수원시체육회 생활체육지도사 찾아가는 서비스 사업 신청 안내",
+              "category": "welfare",
+              "date": "2026-11-29",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "2026 수원시 1인가구 정책박람회 안내",
+              "category": "life",
+              "date": "2026-11-29",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTIg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "2026. 수원시 고립·은둔 청년 지원사업 「고립·은둔 청년 이해교육」",
+              "category": "welfare",
+              "date": "2026-11-26",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2NjQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "인천「영종에테르자이르네」기관추천 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2NDUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            },
+            {
+              "title": "농산물가격안정제 시행 관련 농업경영체 등록 및 경작신고 인정 기한 안내",
+              "category": "life",
+              "date": "2026-11-25",
+              "region": "경기 수원시 팔달구 화서2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2Mzkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=15",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "화서2동"
+            }
+          ],
+          "bd_gubn": 15
+        },
+        {
+          "dong": "지동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=16&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2026년 청개구리 스펙 성과공유회 개최 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4NDAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "수원로컬푸드직매장 휴무일 및 운영시간 변경 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4Mzgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "수원공유냉장고 현황 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4Mzcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "제8차 미세먼지 계절관리제 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "「제4회 환경in 수원」 행사 안내",
+              "category": "event",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "수원시 취약보육어린이집 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "2027년 경기도 (예비)마을기업 지정계획 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "2026년 「12월 자동차세 납부의 달」 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzIg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "제7차 공항개발 종합계획(안) 열람 공고 안내",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            },
+            {
+              "title": "2026년 11월 수돗물 수질검사 결과 공표자료 안내",
+              "category": "life",
+              "date": "2026-12-09",
+              "region": "경기 수원시 팔달구 지동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MzAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=16",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "지동"
+            }
+          ],
+          "bd_gubn": 16
+        },
+        {
+          "dong": "우만1동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=17&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "수원시 취약보육어린이집 안내 및 홍보",
+              "category": "life",
+              "date": "2026-12-10",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4Mzkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "「고양 창릉 S-2 블록」공공 분양 주택 기관 추천 특별 공급 대상자 모집 안내 (다문화 가족)",
+              "category": "life",
+              "date": "2026-12-09",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MjYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "겨울방학 우리동네 꾸러기 탁구교실 수강생 모집",
+              "category": "life",
+              "date": "2026-12-09",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MjMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "2026년 우만1동 주민자치센터 작품발표회 개최",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MjIg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "고양 「창릉 S-2블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MTkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "2026년 민방위 자체교육 대상자 교육 알림",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3ODcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "이주민 인식 개선 교육 연극 「월요일에 만나요」 공연 관람 안내",
+              "category": "event",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Nzgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "GH 매입 임대 주택 예비 입주자 모집 안내 (2026년 2차)",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3Nzcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "2026년 제천시 전통시장 러브투어 홍보",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3NzQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            },
+            {
+              "title": "2027년 상반기 청년 행정체험 모집",
+              "category": "life",
+              "date": "2026-12-03",
+              "region": "경기 수원시 팔달구 우만1동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3NzMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=17",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만1동"
+            }
+          ],
+          "bd_gubn": 17
+        },
+        {
+          "dong": "우만2동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=18&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "고양창릉 S-2블록 공공분양주택 기관추천  특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-09",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4Mjkg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "고양 「창릉 S-2블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-08",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI4MTgg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "인천「송도 대광로제비앙 모아엘가」장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "수원 「수원당수 B-3블록」 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "평택「힐스테이트 고덕엘리스트」A31BL, A34BL, A35BL 장애인 특별공급 안내",
+              "category": "life",
+              "date": "2026-12-04",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3OTMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "2026년 장애인연금 신청 안내",
+              "category": "welfare",
+              "date": "2026-12-02",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MjQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "이주민 인식개선 교육 연극 「월요일에 만나요」 공연 안내",
+              "category": "event",
+              "date": "2026-12-02",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MjMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "수원당수 B-3블록 공공분양주택 기관추천  특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MTcg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "「힐스테이트 고덕엘리스트 A31‧34‧35BL」 기관추천 특별공급 대상자(다문화가족) 안내",
+              "category": "life",
+              "date": "2026-12-01",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI3MTYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            },
+            {
+              "title": "수원시 장애인 대중교통비 지원시스템 일시 중단 안내",
+              "category": "welfare",
+              "date": "2026-11-30",
+              "region": "경기 수원시 팔달구 우만2동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI2OTYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=18",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "우만2동"
+            }
+          ],
+          "bd_gubn": 18
+        },
+        {
+          "dong": "인계동",
+          "board": "우리동 소식",
+          "list_url": "https://paldal.suwon.go.kr/bbsplus/list.asp?code=tbl_bbs_sub200510&bd_gubn=19&mnuflag=",
+          "method": "html_list",
+          "status": "ok",
+          "count": 10,
+          "notices": [
+            {
+              "title": "2027년 기준 중위소득 인상 안내",
+              "category": "life",
+              "date": "2026-11-19",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjI1NTYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "2026년 4분기 청년기본소득 신청 안내",
+              "category": "welfare",
+              "date": "2026-11-06",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIzODMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "2026년 의료급여수급권자 일반건강검진 홍보",
+              "category": "life",
+              "date": "2026-10-13",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjIwODQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "기초생활보장사업 카드뉴스 「알쓸생보 10탄」",
+              "category": "life",
+              "date": "2026-09-30",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE5NzAg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "2026 수원 통닭거리 축제 홍보",
+              "category": "event",
+              "date": "2026-09-23",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE5MzYg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "김장철 쓰레기 감량 및 올바른 음식물 쓰레기 분리배출 홍보",
+              "category": "life",
+              "date": "2026-09-23",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE5MzUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "2026년 맞춤형 취업지원 건축 마감 타일 전문 기술인 양성과정 참여자 모집 홍보",
+              "category": "welfare",
+              "date": "2026-09-23",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE5MzQg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "2026년 수원시민 인권아카데미 개최 알림 및 홍보",
+              "category": "life",
+              "date": "2026-09-23",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE5MzMg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "장애인 주치의 시범사업 홍보",
+              "category": "life",
+              "date": "2026-09-17",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE4MzEg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            },
+            {
+              "title": "화성 「향남역 그로브 스위첸」 장애인 특별공급",
+              "category": "life",
+              "date": "2026-09-16",
+              "region": "경기 수원시 팔달구 인계동",
+              "source": "우리동 소식",
+              "url": "https://paldal.suwon.go.kr/bbsplus/view.asp?code=tbl_bbs_sub200510&no=MjE4MDUg&page=1&menuid=&dong_gubn=&mnuflag=&bd_gubn=19",
+              "url_kind": "detail",
+              "gu": "경기 수원시 팔달구",
+              "dong": "인계동"
+            }
+          ],
+          "bd_gubn": 19
+        }
+      ]
     }
   ],
-  "total_dongs": 498,
-  "total_notices": 4738,
+  "total_dongs": 518,
+  "total_notices": 4938,
   "note": "동 행정복지센터 소식이다. 제목·날짜·원문 링크만 저장하고 본문은 복사하지 않는다. 한 동 가져오기가 실패하면 그 동의 기존 소식을 유지한다. 성동구는 이 서버에서 직접 가져오기가 끊겨 브라우저 경유가 필요하다. 동 소식은 주민등록 공시송달·최고공고 비중이 높아 선별이 필요할 수 있다. 종로구는 v0.12 파서 연결(통합 게시판 1개 + 담당부서 매핑 17개 동, fn_egov_link_page 폼 방식이라 URL 페이지 순회 불가, 브라우저 경유, 검증 전에는 fragment 데이터가 우선)이고, 강서구는 v0.12 파서 초안 연결(목록 HTML 구조 미실측, 검증 전에는 fragment 데이터가 우선)이며, 용산구는 동 게시판 목록 URL 미확인으로 제외했다. v0.13에서 인천·경기 87개 동 추가: 수원 권선구 12개 동·영통구 12개 동(bbsplus 동별 보드), 인천 미추홀구 21개 동(board_78 + dept_sq) ·서해구 16개 동(bbsMsgList.do + bcd=dongnotice), 용인 기흥구 15개 동 ·수지구 11개 동(동별 lmth 보드, 수지는 EUC-KR). 부평구 22개 동은 봇 검사페이지로 확인 불가해 제외했다. 미추홀구는 2026-12-10 수집 시점에도사이트가 빈 응답이라 해당 동은 0건으로 남는다."
 }
