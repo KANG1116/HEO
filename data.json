@@ -1,1065 +1,1414 @@
 {
- "service": "udong",
- "area": "서울 성동구 성수동 (시범)",
- "generated_at_kst": "2026-12-04 17:57 KST",
- "generated_at": "2026-12-04T17:57:59.889736+09:00",
- "sources": [
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-12-04 18:25 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-04 새 공지 3건(AI 컨퍼런스 개최 알림, 성수 창업보육실 서류심사 합격자 및 면접 일정 공고, 2026 예술로 탐험대 성과전시회 안내)을 추가했다. 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-19 07:00 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지는 없었다(최신 2026-11-18 16:17 화물자동차 유가보조금 서면신청 안내). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-19 18:07 KST",
-   "count": 2,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-19 새 공지 2건을 확인했다. 복지 관련 새 공지는 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-20 18:23 KST",
-   "count": 7,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-20 새 공지 7건을 확인했다. 복지 관련 새 공지 1건(빈용기 무인회수기 구매지원 사업 참여 신청 안내) 포함."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-21 07:24 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 18:30 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-21 18:30 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-22 07:06 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-22 18:42 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지는 없었다(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-23 07:26 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-23 18:36 KST",
-   "count": 7,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-23 새 공지 7건을 확인했다. 복지 관련 새 공지는 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-24 07:28 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 2026-11-23 18:36 KST 이후 새 공지 없음(최신 2026-11-23 15:09 성동구립도서관 11월 25일 뚝섬역 북토리지 서비스 개시, nttNo=363371). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-24 18:06 KST",
-   "count": 1,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-24 새 공지 1건을 확인했다(2026년 대부(중개)업자 준법교육 교재 배포, 2026-11-24 13:48, nttNo=363411). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-25 07:25 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-24 18:06 KST 이후 새 공지 없음(최신 2026-11-24 13:48 2026년 대부(중개)업자 준법교육 교재 배포, nttNo=363411). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-25 18:26 KST",
-   "count": 2,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-25 새 공지 2건을 확인했다. 복지 관련 새 공지는 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-26 07:24 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 1건(2026-11-25 19:15 제6회 성동구립 시니어합창단 정기연주회 개최 안내, 시니어 관련)을 추가하고, nttNo=363354 제목을 파업 철회 및 정상 운행으로 고쳤다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-26 18:00 KST 저녁 실행에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 2건(2026-11-26자 글로벌 문화체험 축제 개최 안내, 원어민 화상영어 학습센터 1기 수강생 모집)을 추가했다. 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-27 07:34 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-26 18:00 KST 이후 새 공지 없음(최신 2026-11-26 17:49 세계가 성동에 놀러왔다! 「2026 성동 글로벌 문화체험 축제」 개최 안내, nttNo=363543). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-27 18:19 KST",
-   "count": 2,
-   "note": "브라우저로 RSS를 직접 읽어 2026-11-27 새 공지 2건을 확인했다(2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, 2026-11-27 16:03, nttNo=363574; 성동구 도시계획위원회 위원 공개모집 공고, 2026-11-27 08:53, nttNo=363565). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-28 07:16 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-27 18:19 KST 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-28 18:20 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-28 07:16 KST 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-29 07:27 KST 기준 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-29 18:17 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 2026-11-27 16:03 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-11-30 09:37 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-27 16:03 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "2026-11-30 18:45 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 2건(2026-11-30 성동형 스마트쉼터 실내광고 모집안내, 청년 창업가 법률 역량 강화 특강 개최)을 추가했다. 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-12-02 18:20 KST",
-   "count": 2,
-   "note": "브라우저로 RSS를 직접 읽어 2026-12-02 새 공지 2건을 확인했다(제21회 성동구립 소년소녀합창단 정기연주회 개최 안내, 2026-12-02 17:36, nttNo=363731; 안전하고 편리한 본인서명사실확인서를 활용하세요, 2026-12-02 15:40, nttNo=363727). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-12-03 07:24 KST",
-   "count": 0,
-   "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-12-02 18:20 KST 이후 새 공지 없음(최신 2026-12-02 17:36 제21회 성동구립 소년소녀합창단 정기연주회 개최 안내, nttNo=363731). 복지 관련 새 제목은 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "ok_via_browser",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "checked_at_kst": "2026-12-03 18:24 KST",
-   "count": 3,
-   "note": "브라우저로 RSS를 직접 읽어 2026-12-03 새 공지 3건을 확인했다. 복지 관련 새 공지는 없었다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  },
-  {
-   "source": "seongdong_rss",
-   "status": "fetch_failed:RemoteDisconnected",
-   "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
-   "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
-  },
-  {
-   "source": "seoul_reservation",
-   "status": "missing_key",
-   "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
-  }
- ],
- "notices": [
-  {
-   "title": "「AI 시대의 신뢰와 공정성은 어떻게 지킬 것인가?」AI 컨퍼런스 개최 알림",
-   "category": "life",
-   "date": "2026-12-04",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363809"
-  },
-  {
-   "title": "성수 창업보육실 서류심사 합격자 및 면접 일정 공고",
-   "category": "life",
-   "date": "2026-12-04",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363799"
-  },
-  {
-   "title": "2026 예술로 탐험대 성과전시회 안내",
-   "category": "event",
-   "date": "2026-12-04",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363789"
-  },
-  {
-   "title": "2026년 제19차 성동구 건축위원회（교통통합） 개최 알림",
-   "category": "work",
-   "date": "2026-12-03",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363776"
-  },
-  {
-   "title": "2026 언더스탠드에비뉴 리테일샵, 사무공간 모집 공고",
-   "category": "life",
-   "date": "2026-12-03",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363771"
-  },
-  {
-   "title": "2026년 제27차 성동구 건축 전문위원회（굴토, 해체） 개최 알림",
-   "category": "work",
-   "date": "2026-12-03",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363763"
-  },
-  {
-   "title": "제21회 성동구립 소년소녀합창단 정기연주회 개최 안내",
-   "category": "life",
-   "date": "2026-12-02",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363731"
-  },
-  {
-   "title": "안전하고 편리한 본인서명사실확인서를 활용하세요",
-   "category": "life",
-   "date": "2026-12-02",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363727"
-  },
-  {
-   "title": "2026년 하반기 착한가격업소 인센티브 지원 신청 안내",
-   "category": "welfare",
-   "date": "2026-12-01",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363695"
-  },
-  {
-   "title": "2027년 상반기 스마트헬스케어센터 근력향상 프로그램 접수",
-   "category": "life",
-   "date": "2026-12-01",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363691"
-  },
-  {
-   "title": "2026년 제18차 건축위원회 개최 결과 알림",
-   "category": "work",
-   "date": "2026-12-01",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363672"
-  },
-  {
-   "title": "2026년 제26차 성동구 건축 전문위원회 (굴토, 해체) 심의결과 알림",
-   "category": "work",
-   "date": "2026-12-01",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363647"
-  },
-  {
-   "title": "성동형 스마트쉼터 실내광고 모집안내(2027년 2월 게재)",
-   "category": "life",
-   "date": "2026-11-30",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363608"
-  },
-  {
-   "title": "청년 창업가 법률 역량 강화 특강 개최",
-   "category": "life",
-   "date": "2026-11-30",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363602"
-  },
-  {
-   "title": "2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내",
-   "category": "life",
-   "date": "2026-11-27",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363574"
-  },
-  {
-   "title": "성동구 도시계획위원회 위원 공개모집 공고",
-   "category": "notice",
-   "date": "2026-11-27",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363565"
-  },
-  {
-   "title": "세계가 성동에 놀러왔다! 「2026 성동 글로벌 문화체험 축제」 개최 안내",
-   "category": "event",
-   "date": "2026-11-26",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363543"
-  },
-  {
-   "title": "＜2027년 성동구 원어민 화상영어 학습센터＞ 1기 수강생 모집",
-   "category": "life",
-   "date": "2026-11-26",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363524"
-  },
-  {
-   "title": "제6회 성동구립 시니어합창단 정기연주회 개최 안내",
-   "category": "life",
-   "date": "2026-11-25",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363472"
-  },
-  {
-   "title": "2026년 12월! 건강걷기로 활기차게 마무리 하세요^^",
-   "category": "life",
-   "date": "2026-11-25",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363463"
-  },
-  {
-   "title": "성동고향사랑기부제 기부 인증 이벤트",
-   "category": "life",
-   "date": "2026-11-25",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363455"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-24",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2026년 대부(중개)업자 준법교육 교재 배포",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363411"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "성동구립도서관 11월 25일 뚝섬역 북토리지 서비스 개시",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363371"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2026년 정기 제4차 안전성조사 리콜대상 제품 안내",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363369"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "'2026 AI 크리에이터 챌린지' 참가자 모집 안내",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363362"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2026년 독서동아리 연말 사업보고회 및 '김화진' 작가 초청 강연 개최 안내",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363356"
-  },
-  {
-   "category": "work",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "＜2026. 서울 지하철 파업 철회 및 정상 운행＞",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363354"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2027학년도 취학통지서 발급 안내",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363344"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-23",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2026년 성동 시니어모델 양성과정 성과공유회 개최",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363338"
-  },
-  {
-   "category": "event",
-   "date": "2026-11-20",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "[성수 글로벌 체험센터] 12월 프로그램 수강생 모집",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363316"
-  },
-  {
-   "category": "event",
-   "date": "2026-11-20",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "[금호 글로벌 체험센터] 12월 프로그램 수강생 모집",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363315"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-20",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "2차전지는 폐배터리 수거함에 안전하게 버려요!",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363311"
-  },
-  {
-   "category": "life",
-   "date": "2026-11-20",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "청년취업사관학교 성동캠퍼스 「전Z전능 데이터 분석 실전 과정」 교육생 모집",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363310"
-  },
-  {
-   "category": "event",
-   "date": "2026-11-20",
-   "region": "서울 성동구",
-   "source": "성동구청 새소식",
-   "title": "[용답 글로벌 체험센터] 12월 프로그램 모집안내",
-   "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363295"
-  }
- ],
- "spots": [],
- "note": "동네 소식 중심이다. 제목·날짜·원문 링크만 저장하고 본문은 복사하지 않는다. RSS 가져오기가 실패하면 기존 소식을 유지한다."
+  "service": "udong",
+  "area": "서울 성동구 성수동 (시범)",
+  "generated_at_kst": "2026-12-10 18:45 KST",
+  "generated_at": "2026-12-10T09:45:41Z",
+  "sources": [
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-10 18:42 KST",
+      "count": 3,
+      "note": "2026-12-10 18:42 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-10 새 공지 3건([성동50플러스센터] 2027년 1-2월 교육프로그램 수강생 모집 안내, 공동주택 종이팩 별도 분리배출 시행, 2027년 상반기 찾아가는 칼갈이, 우산수리 서비스 운영일정 안내)을 추가했다. 복지 관련 새 제목은 [성동50플러스센터] 교육프로그램 모집 1건이다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-10 07:15 KST",
+      "count": 1,
+      "note": "2026-12-10 07:15 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-09 새 공지 1건((2026.12.10.) 철도 파업 예고에 따른 시내버스 출퇴근 시간대 1시간 연장 안내, 2026-12-09 20:51 게시)을 추가했다. 2026-12-10 게시 공지는 확인 시점까지 없었다. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-09 18:42 KST",
+      "count": 3,
+      "note": "2026-12-09 18:40 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-09 새 공지 3건(12월은 자동차세 납부의 달입니다, [성동50플러스센터] 2027년 서울 중장년 가치동행일자리 사업 성동구 지역복지사업단 『활동처』 모집 안내, 2026년 메이커스페이스 창업교육 프로그램 운영)을 추가했다. 복지 관련 새 제목은 지역복지사업단 모집 1건이다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-08 07:27 KST",
+      "count": 2,
+      "note": "2026-12-08 07:27 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-08 새 공지 2건(성동구 메이커스페이스 3D프린터 관련 장비기초교육 과정 운영, 성동구 메이커스페이스 시작품 제작지원 모집)을 추가했다. 2026-12-07 오후 새 공지 없음. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-07 18:13 KST",
+      "count": 1,
+      "note": "2026-12-07 18:13 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-07 새 공지 1건((구)성수공고 잔여부지 활용방안 관련 설문조사 실시, 2026-12-07 10:01, nttNo=363844)을 추가했다. 2026-12-05/12-06 새 공지 없음. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-12-04 18:25 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-04 새 공지 3건(AI 컨퍼런스 개최 알림, 성수 창업보육실 서류심사 합격자 및 면접 일정 공고, 2026 예술로 탐험대 성과전시회 안내)을 추가했다. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-19 07:00 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지는 없었다(최신 2026-11-18 16:17 화물자동차 유가보조금 서면신청 안내). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-19 18:07 KST",
+      "count": 2,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-19 새 공지 2건을 확인했다. 복지 관련 새 공지는 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-20 18:23 KST",
+      "count": 7,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-20 새 공지 7건을 확인했다. 복지 관련 새 공지 1건(빈용기 무인회수기 구매지원 사업 참여 신청 안내) 포함."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-21 07:24 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 18:30 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-21 18:30 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-22 07:06 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-22 18:42 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지는 없었다(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-23 07:26 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-20 16:12 이후 새 공지 없음(최신 2026-11-20 16:12 [성수 글로벌 체험센터] 12월 프로그램 수강생 모집). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-23 18:36 KST",
+      "count": 7,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-23 새 공지 7건을 확인했다. 복지 관련 새 공지는 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-24 07:28 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 2026-11-23 18:36 KST 이후 새 공지 없음(최신 2026-11-23 15:09 성동구립도서관 11월 25일 뚝섬역 북토리지 서비스 개시, nttNo=363371). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-24 18:06 KST",
+      "count": 1,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-24 새 공지 1건을 확인했다(2026년 대부(중개)업자 준법교육 교재 배포, 2026-11-24 13:48, nttNo=363411). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-25 07:25 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-24 18:06 KST 이후 새 공지 없음(최신 2026-11-24 13:48 2026년 대부(중개)업자 준법교육 교재 배포, nttNo=363411). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-25 18:26 KST",
+      "count": 2,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-25 새 공지 2건을 확인했다. 복지 관련 새 공지는 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-26 07:24 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 1건(2026-11-25 19:15 제6회 성동구립 시니어합창단 정기연주회 개최 안내, 시니어 관련)을 추가하고, nttNo=363354 제목을 파업 철회 및 정상 운행으로 고쳤다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-26 18:00 KST 저녁 실행에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 2건(2026-11-26자 글로벌 문화체험 축제 개최 안내, 원어민 화상영어 학습센터 1기 수강생 모집)을 추가했다. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-27 07:34 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-26 18:00 KST 이후 새 공지 없음(최신 2026-11-26 17:49 세계가 성동에 놀러왔다! 「2026 성동 글로벌 문화체험 축제」 개최 안내, nttNo=363543). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-27 18:19 KST",
+      "count": 2,
+      "note": "브라우저로 RSS를 직접 읽어 2026-11-27 새 공지 2건을 확인했다(2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, 2026-11-27 16:03, nttNo=363574; 성동구 도시계획위원회 위원 공개모집 공고, 2026-11-27 08:53, nttNo=363565). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-28 07:16 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-27 18:19 KST 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-28 18:20 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-28 07:16 KST 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-29 07:27 KST 기준 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내, nttNo=363574). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-29 18:17 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 2026-11-27 16:03 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-11-30 09:37 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-11-27 16:03 이후 새 공지 없음(최신 2026-11-27 16:03 2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-11-30 18:45 KST에 브라우저로 성동구청 새소식(bbsNo=183)을 직접 확인했다. 새 공지 2건(2026-11-30 성동형 스마트쉼터 실내광고 모집안내, 청년 창업가 법률 역량 강화 특강 개최)을 추가했다. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-02 18:20 KST",
+      "count": 2,
+      "note": "브라우저로 RSS를 직접 읽어 2026-12-02 새 공지 2건을 확인했다(제21회 성동구립 소년소녀합창단 정기연주회 개최 안내, 2026-12-02 17:36, nttNo=363731; 안전하고 편리한 본인서명사실확인서를 활용하세요, 2026-12-02 15:40, nttNo=363727). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-03 07:24 KST",
+      "count": 0,
+      "note": "브라우저로 RSS를 직접 읽어 확인했다. 2026-12-02 18:20 KST 이후 새 공지 없음(최신 2026-12-02 17:36 제21회 성동구립 소년소녀합창단 정기연주회 개최 안내, nttNo=363731). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-03 18:24 KST",
+      "count": 3,
+      "note": "브라우저로 RSS를 직접 읽어 2026-12-03 새 공지 3건을 확인했다. 복지 관련 새 공지는 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-12-05 07:31 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 새 공지는 없었다(최신 2026-12-04 15:47 AI 컨퍼런스 개최 알림). 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-12-06 07:24 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS와 목록을 직접 확인했다. 2026-12-05/12-06 새 공지 없음. 최신은 2026-12-04 3건 그대로(AI 컨퍼런스, 성수 창업보육실, 예술로 탐험대). 복지 관련 새 제목 없음."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-12-06 18:25 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS와 목록을 직접 확인했다. 2026-12-05/12-06 새 공지 없음. 최신은 2026-12-04 3건 그대로(AI 컨퍼런스, 성수 창업보육실, 예술로 탐험대). 복지 관련 새 제목 없음."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "2026-12-07 07:29 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS와 목록을 직접 확인했다. 2026-12-05/12-06/12-07 새 공지 없음. 최신은 2026-12-04 3건 그대로(AI 컨퍼런스, 성수 창업보육실, 예술로 탐험대). 복지 관련 새 제목 없음."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-08 18:28 KST",
+      "count": 3,
+      "note": "2026-12-08 18:28 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-08 새 공지 3건(찾아가는 일자리센터 시범 운영 안내, 2027년 1분기(1~3월) 성동구 탁구교실 수강생 모집 안내, 2027년 1월 구민 정보화교육 안내)을 추가했다. 복지 관련 새 제목은 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-09 07:30 KST",
+      "count": 0,
+      "note": "2026-12-09 07:30 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 2026-12-08 18:28 KST 기준 이후 새 공지 없음(최상위 공지 찾아가는 일자리센터 시범 운영 안내, 2026-12-08 18:24:43, nttNo=363918과 동일). 복지 관련 새 제목도 없었다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    }
+  ],
+  "notices": [
+    {
+      "title": "[성동50플러스센터] 2027년 1-2월 교육프로그램 수강생 모집 안내",
+      "category": "life",
+      "date": "2026-12-10",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364009"
+    },
+    {
+      "title": "공동주택 종이팩 별도 분리배출 시행",
+      "category": "life",
+      "date": "2026-12-10",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364004"
+    },
+    {
+      "title": "2027년 상반기 찾아가는 칼갈이, 우산수리 서비스 운영일정 안내",
+      "category": "life",
+      "date": "2026-12-10",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363996"
+    },
+    {
+      "title": "(2026.12.10.) 철도 파업 예고에 따른 시내버스 출퇴근 시간대 1시간 연장 안내",
+      "category": "work",
+      "date": "2026-12-09",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363974"
+    },
+    {
+      "title": "12월은 자동차세 납부의 달입니다",
+      "category": "life",
+      "date": "2026-12-09",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363961"
+    },
+    {
+      "title": "[성동50플러스센터] 2027년 서울 중장년 가치동행일자리 사업 성동구 지역복지사업단 『활동처』 모집 안내",
+      "category": "welfare",
+      "date": "2026-12-09",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363931"
+    },
+    {
+      "title": "2026년 메이커스페이스 창업교육 프로그램 운영",
+      "category": "life",
+      "date": "2026-12-09",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363924"
+    },
+    {
+      "title": "찾아가는 일자리센터 시범 운영 안내",
+      "category": "work",
+      "date": "2026-12-08",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363918"
+    },
+    {
+      "title": "2027년 1분기(1~3월) 성동구 탁구교실 수강생 모집 안내",
+      "category": "life",
+      "date": "2026-12-08",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363902"
+    },
+    {
+      "title": "2027년 1월 구민 정보화교육 안내",
+      "category": "life",
+      "date": "2026-12-08",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363896"
+    },
+    {
+      "title": "성동구 메이커스페이스 3D프린터 관련 장비기초교육 과정 운영",
+      "category": "life",
+      "date": "2026-12-08",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363882"
+    },
+    {
+      "title": "성동구 메이커스페이스 시작품 제작지원 모집",
+      "category": "welfare",
+      "date": "2026-12-08",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363881"
+    },
+    {
+      "title": "(구)성수공고 잔여부지 활용방안 관련 설문조사 실시",
+      "category": "life",
+      "date": "2026-12-07",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363844"
+    },
+    {
+      "title": "「AI 시대의 신뢰와 공정성은 어떻게 지킬 것인가?」AI 컨퍼런스 개최 알림",
+      "category": "life",
+      "date": "2026-12-04",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363809"
+    },
+    {
+      "title": "성수 창업보육실 서류심사 합격자 및 면접 일정 공고",
+      "category": "life",
+      "date": "2026-12-04",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363799"
+    },
+    {
+      "title": "2026 예술로 탐험대 성과전시회 안내",
+      "category": "event",
+      "date": "2026-12-04",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363789"
+    },
+    {
+      "title": "2026년 제19차 성동구 건축위원회（교통통합） 개최 알림",
+      "category": "work",
+      "date": "2026-12-03",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363776"
+    },
+    {
+      "title": "2026 언더스탠드에비뉴 리테일샵, 사무공간 모집 공고",
+      "category": "life",
+      "date": "2026-12-03",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363771"
+    },
+    {
+      "title": "2026년 제27차 성동구 건축 전문위원회（굴토, 해체） 개최 알림",
+      "category": "work",
+      "date": "2026-12-03",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363763"
+    },
+    {
+      "title": "제21회 성동구립 소년소녀합창단 정기연주회 개최 안내",
+      "category": "life",
+      "date": "2026-12-02",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363731"
+    },
+    {
+      "title": "안전하고 편리한 본인서명사실확인서를 활용하세요",
+      "category": "life",
+      "date": "2026-12-02",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363727"
+    },
+    {
+      "title": "2026년 하반기 착한가격업소 인센티브 지원 신청 안내",
+      "category": "welfare",
+      "date": "2026-12-01",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363695"
+    },
+    {
+      "title": "2027년 상반기 스마트헬스케어센터 근력향상 프로그램 접수",
+      "category": "life",
+      "date": "2026-12-01",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363691"
+    },
+    {
+      "title": "2026년 제18차 건축위원회 개최 결과 알림",
+      "category": "work",
+      "date": "2026-12-01",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363672"
+    },
+    {
+      "title": "2026년 제26차 성동구 건축 전문위원회 (굴토, 해체) 심의결과 알림",
+      "category": "work",
+      "date": "2026-12-01",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363647"
+    },
+    {
+      "title": "성동형 스마트쉼터 실내광고 모집안내(2027년 2월 게재)",
+      "category": "life",
+      "date": "2026-11-30",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363608"
+    },
+    {
+      "title": "청년 창업가 법률 역량 강화 특강 개최",
+      "category": "life",
+      "date": "2026-11-30",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363602"
+    },
+    {
+      "title": "2026년 12월 찾아가는 칼갈이, 우산수리 서비스 연장 운영 안내",
+      "category": "life",
+      "date": "2026-11-27",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363574"
+    },
+    {
+      "title": "성동구 도시계획위원회 위원 공개모집 공고",
+      "category": "notice",
+      "date": "2026-11-27",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363565"
+    },
+    {
+      "title": "세계가 성동에 놀러왔다! 「2026 성동 글로벌 문화체험 축제」 개최 안내",
+      "category": "event",
+      "date": "2026-11-26",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363543"
+    },
+    {
+      "title": "＜2027년 성동구 원어민 화상영어 학습센터＞ 1기 수강생 모집",
+      "category": "life",
+      "date": "2026-11-26",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363524"
+    },
+    {
+      "title": "제6회 성동구립 시니어합창단 정기연주회 개최 안내",
+      "category": "life",
+      "date": "2026-11-25",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363472"
+    },
+    {
+      "title": "2026년 12월! 건강걷기로 활기차게 마무리 하세요^^",
+      "category": "life",
+      "date": "2026-11-25",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363463"
+    },
+    {
+      "title": "성동고향사랑기부제 기부 인증 이벤트",
+      "category": "life",
+      "date": "2026-11-25",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363455"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-24",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2026년 대부(중개)업자 준법교육 교재 배포",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363411"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "성동구립도서관 11월 25일 뚝섬역 북토리지 서비스 개시",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363371"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2026년 정기 제4차 안전성조사 리콜대상 제품 안내",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363369"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "'2026 AI 크리에이터 챌린지' 참가자 모집 안내",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363362"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2026년 독서동아리 연말 사업보고회 및 '김화진' 작가 초청 강연 개최 안내",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363356"
+    },
+    {
+      "category": "work",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "＜2026. 서울 지하철 파업 철회 및 정상 운행＞",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363354"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2027학년도 취학통지서 발급 안내",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363344"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-23",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2026년 성동 시니어모델 양성과정 성과공유회 개최",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363338"
+    },
+    {
+      "category": "event",
+      "date": "2026-11-20",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "[성수 글로벌 체험센터] 12월 프로그램 수강생 모집",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363316"
+    },
+    {
+      "category": "event",
+      "date": "2026-11-20",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "[금호 글로벌 체험센터] 12월 프로그램 수강생 모집",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363315"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-20",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "2차전지는 폐배터리 수거함에 안전하게 버려요!",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363311"
+    },
+    {
+      "category": "life",
+      "date": "2026-11-20",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "청년취업사관학교 성동캠퍼스 「전Z전능 데이터 분석 실전 과정」 교육생 모집",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363310"
+    },
+    {
+      "category": "event",
+      "date": "2026-11-20",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "title": "[용답 글로벌 체험센터] 12월 프로그램 모집안내",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=363295"
+    }
+  ],
+  "spots": [],
+  "note": "동네 소식 중심이다. 제목·날짜·원문 링크만 저장하고 본문은 복사하지 않는다. RSS 가져오기가 실패하면 기존 소식을 유지한다."
 }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-우동 자동 수집 스크립트 v0.10 (핵심: 동네 소식 자동 보기)
+우동 자동 수집 스크립트 v0.13 (핵심: 동네 소식 자동 보기)
 
 시범 1곳 + RSS 확인된 8곳 + 목록 HTML 파싱 확인된 13곳, 총 22개 지역을 돈다.
 (성동구는 data.json에 따로 있다.)
@@ -59,6 +59,74 @@
     중랑구: 동별 우리동소식 B0000262, menuNo 규칙 확인).
     두 구 파서 초안은 work/*/parser_note.md에만 있고, 실측 HTML 검증 전에는
     fetch.py 동 수집 루프에 연결하지 않는다. 제외: 용산구·강서구(목록 URL 미확인).
+  - 동 행정복지센터 (v0.11, 2026-11-21 확인): 22개 구 374개 동 -> data_dong.json.
+    중랑구 16개 동(동별 우리동소식 B0000262, parse_jungnang 신규).
+    옛 호스트 dong.jungnang.seoul.kr는 죽었고(DNS 조회 불가),
+    사이트가 https://www.jungnang.go.kr/dong/… 로 이전됐다.
+    menuNo는 실측값이다(500011+(code-1)*100 규칙이 아님 — 면목제2동은 500111이
+    아니라 500110, 이후 동도 500210/500310… 식으로 10 단위). 최신 글 등록일에
+    2026-11-20이 있어 라이브 확인됐다. 이 서버 직접 가져오기는 빈 응답으로
+    차단돼(curl 52 Empty reply, https/http 모두) 브라우저 경유로 채운다.
+    _merge_keep_old 키도 고쳤다: list-kind는 (url, title, date)로 판정한다.
+    detail-kind는 URL 기준 그대로다. 단, 제목+날짜까지 같은 실제 다른 글
+    2쌍(면목제4동 2026-08-20, 망우본동 2026-11-03)은 1건씩으로 합쳐져
+    중랑구 총 160건 중 158건이 된다(감수 — 번호 구분은 파서 추가 작업 필요).
+    제외: 용산구·강서구(목록 URL 미확인), 종로구(라이브 채우기 대기).
+  - 동 행정복지센터 (v0.12, 2026-11-23 확인): 24개 구 411개 동 -> data_dong.json.
+    총 4,074건(402개 동 3,963건 + 종로구 9개 동 90건 + 강서구 화곡1·4동
+    채움 18건 + 노원구 새 글 3건). 종로구 17개 동 170건, 강서구 20개 동
+    200건 완성. 2026-11-23 12:44 전체 실행으로 검증됨.
+    강서구 20개 동(동별 gs 코드 목록, parse_gangseo 신규 초안).
+    목록 URL: https://www.gangseo.seoul.kr/<gs_code>?srchStdg=<stdg>.
+  - 동 행정복지센터 (v0.13, 2026-12-10 확인): 인천·경기 87개 동 -> data_dong.json.
+    2026-12-03 저녁 라이브 검증 보고서(work/live_verify_20261203.md,
+    work/yongin/yongin_giheung_suji_live_20261203.md) 기준. 서울 24개 구
+    411개 동에 더해 수원 권선구 12개 동(동별 bbsplus 보드 tbl_bbs_dong_*,
+    보드 코드 불규칙 — 하드코딩), 수원 영통구 12개 동(동별 bbsplus 보드
+    tbl_bbs_sub<NN>0301 + dong_nm 매핑 — 구청 메인 메뉴에서 코드표 직접 추출),
+    인천 미추홀구 21개 동(공용 board_78 + dept_sq 287~314),
+    인천 서해구 16개 동(bbsMsgList.do + bcd=dongnotice, [공지] 고정행 제외,
+    1~2페이지 합산), 용인 기흥구 15개 동(동별 dong_XX03.asp, 간헐적 548B
+    오류 페이지 — 재시도 필수), 용인 수지구 11개 동(동별 06centerXX03.asp,
+    EUC-KR, 작성자 열 필터 — 풍덕천1동 페이지 타동 글 혼합, 고정 공지 제외).
+    부평구 22개 동은 봇 검사 페이지로 확인 불가해 이번 단계에서 제외.
+    총 30개 구 498개 동 목표. 미추홀구는 2026-12-10 수집 시점에도
+    www.michuhol.go.kr이 빈 응답(HTTP 000, http/https·메인/목록 전부)이라
+    파서·레지스트리는 12-03 검증 보고서 기준으로 연결하고 수집은 실패 시
+    해당 동을 건너뛰고 기록한다.
+    화곡5동·화곡7동은 없고 화곡본동이 있다. 상세 링크는
+    /<gs_code>/<숫자id>?srchCtgry=&srchStdg=<stdg>&curPage=... 형태
+    (방화1동 최신 글 gs101006/325895로 확인). 등촌2동은 첫 페이지 상단에
+    번호 없는 공지 2건이 먼저 노출되고, 여러 동에 [전체] 구청 공통 공지가
+    반복 노출된다. 단, 목록 HTML 구조는 아직 실측되지 않아(브라우저가
+    화면으로만 읽었고 HTML 소스를 주지 않음) 파서는 초안이고 라이브 HTML
+    확인 뒤 검증이 필요하다. 2026-11-23 12:44 전체 실행에서 프록시 경유
+    라이브 수집으로 20개 동 전부 10건씩 확인됨(200건).
+    이 서버 직접 가져오기는 curl로는 빈 응답으로 차단돼(curl 52 Empty reply,
+    https/http 모두) 브라우저 경유로 채웠으나, fetch.py는 프록시 경유로
+    라이브 수집이 동작한다.
+    종로구 17개 동(통합 게시판 1개 + 담당부서 구분, parse_jongno_dong 신규).
+    목록 URL: https://www.jongno.go.kr/portal/bbs/selectBoardList.do
+    ?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222 (전체 31,063건,
+    1페이지 20건). 동별 분리는 담당부서 검색(검색조건 '담당부서' + 동 표기,
+    부분일치)으로 하며, 담당부서 표기 매핑 17개 동 전부 라이브 확인됨
+    (종로1·2·3·4가동→종로1.2.3.4가동, 종로5·6가동→종로5.6가동,
+    창신제1동→창신1동, 창신제2동→창신2동, 창신제3동→창신3동,
+    숭인제1동→숭인1동, 숭인제2동→숭인2동). 제목 링크는
+    javascript:viewMove('nttId')이고 상세 URL은 selectBoardArticle.do
+    ?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222&nttId=... 이다.
+    목록 번호(31063 등)는 nttId가 아니다(31063번 = nttId 258245).
+    페이지 이동은 javascript:fn_egov_link_page(N) 폼 전송 방식이라 URL
+    파라미터로 페이지를 넘길 수 없고, 숨은 폼 필드명은 페이지에서 직접
+    확인하지 못해 URL 기반 페이지 순회는 구현하지 않았다. 담당부서 검색
+    파라미터명도 미확인이라 검색 URL을 만들지 않고, 파서가 목록 HTML에서
+    담당부서 열을 읽어 동별로 거른다. 이 서버 직접 가져오기는 curl로는
+    빈 응답으로 차단돼(curl 52 Empty reply, 2026-11-23 확인) 브라우저 경유로
+    채웠으나, fetch.py는 프록시 경유로 라이브 수집이 동작한다(2026-11-23
+    12:44 전체 실행에서 17개 동 전부 10건씩 확인됨, 170건).
+    강서구 fragment가 182건이었던 사유: 화곡1동·화곡4동은 최신 1건씩만
+    확인됐었다. 2026-11-23 전체 실행에서 라이브로 18건을 채워 200건이 됐다.
+    제외: 용산구(목록 URL 미확인).
 
 출처 (2026-11-18 확인):
   - 성동구청 새소식 RSS: https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=
@@ -98,6 +166,7 @@
   -> data.json (성동구, 기존과 동일), data_nationwide.json (성동 제외 21곳),
      data_dong.json (20개 구 343개 동)
 """
+import base64
 import html as html_lib
 import json
 import os
@@ -532,6 +601,282 @@ JUNGGU_DONGS = [
     ("중림동", "jungnim", "13331"),
 ]
 
+# 중랑구 동별 '우리동소식'(B0000262)
+#   2026-11-21 라이브 브라우저 실측. 옛 호스트 dong.jungnang.seoul.kr는 죽었고
+#   (DNS 조회 불가), https://www.jungnang.go.kr/dong/… 로 이전됐다.
+#   menuNo는 실측값이다: 500011+(code-1)*100 규칙이 아님.
+#   면목제2동은 500111이 아니라 500110, 이후 동도 500210/500310… 식으로 10 단위.
+#   이 서버 직접 가져오기는 빈 응답으로 차단돼(curl 52 Empty reply) 브라우저 경유로 채운다.
+# (동명, menu_no, dong_code)
+JUNGNANG_DONGS = [
+    ("면목본동", "500011", "01"),
+    ("면목제2동", "500110", "02"),
+    ("면목제3·8동", "500210", "03"),
+    ("면목제4동", "500310", "04"),
+    ("면목제5동", "500410", "05"),
+    ("면목제7동", "500510", "06"),
+    ("상봉제1동", "500610", "07"),
+    ("상봉제2동", "500710", "08"),
+    ("중화제1동", "500810", "09"),
+    ("중화제2동", "500910", "10"),
+    ("묵제1동", "501010", "11"),
+    ("묵제2동", "501110", "12"),
+    ("망우본동", "501210", "13"),
+    ("망우제3동", "501310", "14"),
+    ("신내1동", "501410", "15"),
+    ("신내2동", "501510", "16"),
+]
+
+# 강서구 동별 '우리동 소식'(새 gs 코드 방식)
+#   2026-11-23 라이브 브라우저 실측(화곡4동 gs101906?srchStdg=STDG_17,
+#   화곡1동 gs101606?srchStdg=STDG_14, 최신 글 2026-11-23자).
+#   옛 동 페이지(site/dong/index.jsp?dnum=9&dcode=HG4)는 빈 화면으로 폐기.
+#   구청 메인에 '우리동 소식' 위젯은 없다.
+#   화곡5동·화곡7동은 존재하지 않고 화곡본동이 있다(20개 동).
+#   목록 URL: https://www.gangseo.seoul.kr/<gs_code>?srchStdg=<stdg>.
+#   상세 링크: /<gs_code>/<숫자id>?srchCtgry=&srchStdg=<stdg>&curPage=...
+#   (방화1동 최신 글 gs101006/325895로 확인).
+#   목록 HTML 구조는 아직 실측되지 않아 parse_gangseo는 초안이다.
+#   이 서버 직접 가져오기는 빈 응답으로 차단돼(curl 52 Empty reply) 브라우저 경유로 채운다.
+# (동명, gs_code, stdg)
+GANGSEO_DONGS = [
+    ("가양1동", "gs100206", "STDG_1"),
+    ("가양2동", "gs100306", "STDG_2"),
+    ("가양3동", "gs100406", "STDG_3"),
+    ("공항동", "gs100506", "STDG_4"),
+    ("등촌1동", "gs100606", "STDG_5"),
+    ("등촌2동", "gs100706", "STDG_6"),
+    ("등촌3동", "gs100806", "STDG_7"),
+    ("발산1동", "gs100906", "STDG_8"),
+    ("방화1동", "gs101006", "STDG_9"),
+    ("방화2동", "gs101106", "STDG_10"),
+    ("방화3동", "gs101206", "STDG_11"),
+    ("염창동", "gs101406", "STDG_12"),
+    ("우장산동", "gs101306", "STDG_13"),
+    ("화곡1동", "gs101606", "STDG_14"),
+    ("화곡2동", "gs101706", "STDG_15"),
+    ("화곡3동", "gs101806", "STDG_16"),
+    ("화곡4동", "gs101906", "STDG_17"),
+    ("화곡6동", "gs102006", "STDG_18"),
+    ("화곡8동", "gs102106", "STDG_19"),
+    ("화곡본동", "gs101506", "STDG_20"),
+]
+
+# 종로구 동주민센터소식: 통합 게시판 1개 + 담당부서 열로 동 구분(노원구형).
+#   2026-11-23 라이브 브라우저 실측. 목록 URL:
+#   https://www.jongno.go.kr/portal/bbs/selectBoardList.do
+#   ?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222 (전체 31,063건,
+#   1페이지 20건). 동별 분리는 담당부서 검색(검색조건 '담당부서' + 동 표기,
+#   부분일치)으로 한다. 담당부서 표기 매핑 17개 동 전부 확인됨.
+#   하단 선택란의 공식 동명은 '종로1ㆍ2ㆍ3ㆍ4가동', '종로5ㆍ6가동',
+#   '창신제1동', '창신제2동', '창신제3동', '숭인제1동', '숭인제2동' 등이다.
+#   제목 링크는 javascript:viewMove('nttId')이고 상세 URL은
+#   selectBoardArticle.do?bbsId=BBSMSTR_000000000911&menuNo=400222
+#   &menuId=400222&nttId=<nttId> 이다. 목록 번호(31063 등)는 nttId가 아니다
+#   (31063번 = nttId 258245). 페이지 이동은 javascript:fn_egov_link_page(N)
+#   폼 전송 방식이라 URL 파라미터로 페이지를 넘길 수 없고, 숨은 폼 필드명은
+#   페이지에서 직접 확인하지 못했다 — URL 기반 페이지 순회는 구현하지 않았다.
+#   이 서버 직접 가져오기는 빈 응답으로 차단돼(curl 52 Empty reply,
+#   2026-11-23 확인) 브라우저 경유로 채운다.
+# (동명, 담당부서 표기)
+JONGNO_DONGS = [
+    ("청운효자동", "청운효자동"),
+    ("사직동", "사직동"),
+    ("삼청동", "삼청동"),
+    ("부암동", "부암동"),
+    ("평창동", "평창동"),
+    ("무악동", "무악동"),
+    ("교남동", "교남동"),
+    ("가회동", "가회동"),
+    ("종로1·2·3·4가동", "종로1.2.3.4가동"),
+    ("종로5·6가동", "종로5.6가동"),
+    ("이화동", "이화동"),
+    ("혜화동", "혜화동"),
+    ("창신제1동", "창신1동"),
+    ("창신제2동", "창신2동"),
+    ("창신제3동", "창신3동"),
+    ("숭인제1동", "숭인1동"),
+    ("숭인제2동", "숭인2동"),
+]
+
+JONGNO_DONG_BBS_ID = "BBSMSTR_000000000911"
+JONGNO_DONG_MENU_NO = 400222
+JONGNO_DONG_LIST_URL = (
+    "https://www.jongno.go.kr/portal/bbs/selectBoardList.do"
+    "?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222"
+)
+
+# 수원 권선구 동별 '우리동 소식' — 동별 bbsplus 게시판 12개.
+#   2026-12-03 라이브 검증. 통합 게시판이 아님(11-30 조사 정정).
+#   목록 URL: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=<보드코드>
+#   &skin_div=no (세류1·2·3동만 &dong=세류N동 추가). 15행/페이지,
+#   날짜 2026.12.01 형식. 상세 URL: /bbsplus/vw.asp?code=<보드코드>
+#   &skin_div=&no=<상세번호>&bd_gubn=1&page=1 (상세번호 ≠ 목록 번호).
+#   보드 코드 불규칙 — 하드코딩. 세류2·3은 'dong_' 없음, 호매실은
+#   gumho 철자 주의. 긴 제목은 목록에서 '...'으로 잘림 — 상세 페이지에서
+#   전체 제목을 채운다(<title>에서 추출).
+# (동명, 보드코드, dong 파라미터 — 세류1·2·3동만)
+SUWON_GWONSEON_DONGS = [
+    ("세류1동", "tbl_bbs_dong_seryu1", "세류1동"),
+    ("세류2동", "tbl_bbs_seryu2", "세류2동"),
+    ("세류3동", "tbl_bbs_seryu3", "세류3동"),
+    ("평동", "tbl_bbs_dong_pyeong", None),
+    ("서둔동", "tbl_bbs_dong_seodun", None),
+    ("구운동", "tbl_bbs_dong_guun", None),
+    ("호매실동", "tbl_bbs_dong_gumho", None),
+    ("권선1동", "tbl_bbs_dong_gwonseon1", None),
+    ("권선2동", "tbl_bbs_dong_gwonseon2", None),
+    ("곡선동", "tbl_bbs_dong_gokseon", None),
+    ("입북동", "tbl_bbs_dong_ipbuk", None),
+    ("금곡동", "tbl_bbs_dong_geumgok", None),
+]
+
+# 수원 영통구 동별 '동소식' — 동별 bbsplus 게시판 12개.
+#   2026-12-03 라이브 검증. 목록 URL:
+#   https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub<NN>0301
+#   &dong_gubun=Y&dong_div=1&dong_nm=<N>&dong_cn=1. 10행/페이지,
+#   날짜 2026.11.25 형식, 작성자 칸이 동 이름. 상세 URL의 no는 base64
+#   인코딩(예: MTI0NSAg = "1245 ") — href 그대로 쓴다.
+#   코드표는 2026-12-10 구청 메인(yt.suwon.go.kr) 메뉴 링크에서 직접 추출
+#   (12-03 보고서의 dong_nm 매핑과 일치: 1 매탄1, 2 매탄2, 3 매탄3,
+#   4 매탄4, 5 원천, 6 영통1, 7 영통2, 8 영통3, 9 망포1, 10 망포2,
+#   11 광교1, 12 광교2 — 코드 번호는 비순차적).
+# (동명, 보드코드, dong_nm)
+SUWON_YEONGTONG_DONGS = [
+    ("매탄1동", "tbl_bbs_sub080301", 1),
+    ("매탄2동", "tbl_bbs_sub090301", 2),
+    ("매탄3동", "tbl_bbs_sub100301", 3),
+    ("매탄4동", "tbl_bbs_sub110301", 4),
+    ("원천동", "tbl_bbs_sub120301", 5),
+    ("영통1동", "tbl_bbs_sub140301", 6),
+    ("영통2동", "tbl_bbs_sub150301", 7),
+    ("영통3동", "tbl_bbs_sub190301", 8),
+    ("망포1동", "tbl_bbs_sub200301", 9),
+    ("망포2동", "tbl_bbs_sub160301", 10),
+    ("광교1동", "tbl_bbs_sub170301", 11),
+    ("광교2동", "tbl_bbs_sub180301", 12),
+]
+
+# 인천 미추홀구 동네소식 — 공용 board_78 + dept_sq 필터, 21개 동.
+#   2026-12-03 라이브 검증(표본 3개 동 직접 확인, 최신 글 12-01~12-03).
+#   목록 URL: https://www.michuhol.go.kr/dongoffice/board/list.do
+#   ?board_code=board_78&dept_sq=<NNN>. dept_sq 누락 시 기본 동 목록이
+#   나오므로 파라미터 필수. 표(번호|제목|첨부|담당부서|작성일 YYYY-MM-DD|
+#   조회수), 10건/페이지. 상세 URL:
+#   /dongoffice/board/view.do?sq=<N>&board_code=board_78&dept_sq=<NNN>
+#   &search=<base64 JSON {"dept_sq":"<NNN>","board_code":"board_78"}>.
+#   구청 공통글은 sq가 동을 가로지르는 공유 키라 sq 기준 중복 제거가 통함.
+#   주의: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라
+#   라이브 확인이 안 됐다. 파서는 12-03 보고서 기준으로 연결한다.
+# (동명, dept_sq)
+MICHUHOL_DONGS = [
+    ("숭의1.3동", 287),
+    ("숭의2동", 288),
+    ("숭의4동", 289),
+    ("용현2동", 290),
+    ("용현3동", 291),
+    ("용현5동", 292),
+    ("학익1동", 293),
+    ("도화1동", 294),
+    ("도화2.3동", 295),
+    ("주안1동", 296),
+    ("주안2동", 297),
+    ("주안3동", 298),
+    ("주안4동", 299),
+    ("주안5동", 300),
+    ("주안6동", 301),
+    ("주안7동", 302),
+    ("주안8동", 303),
+    ("관교동", 304),
+    ("문학동", 305),
+    ("용현1.4동", 313),
+    ("학익2동", 314),
+]
+
+# 인천 서해구 동소식 — bbsMsgList.do + bcd=dongnotice, 16개 동.
+#   2026-12-03 라이브 검증(표본 3개 동 직접 확인, 최신 글 12-01~12-02).
+#   목록 URL: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do
+#   ?cate1=<동코드>&bcd=dongnotice&dong=<동코드>&pgno=1. 표(번호/[공지]|
+#   제목|첨부|담당부서|작성일 YYYY.MM.DD|조회수), 10건/페이지.
+#   상세 URL: /open_content/dong/bbs/bbsMsgDetail.do?msg_seq=<N>
+#   &cate1=<동코드>&bcd=dongnotice&dong=<동코드>&pgno=1.
+#   주의: 목록 상단 최대 5행이 [공지] 고정글이라 첫 행 날짜가 최신 글이
+#   아니다 — [공지]행은 제외하고 1~2페이지를 합쳐 상위 10건을 채운다.
+# (동명, 동코드)
+SEOHAE_DONGS = [
+    ("청라1동", "cheongna1"),
+    ("청라2동", "cheongna2"),
+    ("청라3동", "cheongna3"),
+    ("가정1동", "gajeong1"),
+    ("가정2동", "gajeong2"),
+    ("가정3동", "gajeong3"),
+    ("가좌1동", "gajwa1"),
+    ("가좌2동", "gajwa2"),
+    ("가좌3동", "gajwa3"),
+    ("가좌4동", "gajwa4"),
+    ("검암경서동", "gumam"),
+    ("석남1동", "seoknam1"),
+    ("석남2동", "seoknam2"),
+    ("석남3동", "seoknam3"),
+    ("신현원창동", "sinhyeon"),
+    ("연희동", "yoenhi"),
+]
+
+# 용인 기흥구 우리동 소식 — 동별 dong_XX03.asp, 15개 동.
+#   2026-12-03 라이브 검증(전수). 목록 URL:
+#   https://www.giheunggu.go.kr/_lmth/06_dong/dong_XX03.asp (XX=01~15).
+#   10건/페이지, 작성자=해당 동만. 상세 URL:
+#   dong_XX03.asp?mode=view&board_idx=<base64>&page=1 (board_idx는 숫자 ID의
+#   base64, HTML 주석에 평문 ID도 있음). 날짜 YYYY-MM-DD.
+#   주의: 동별 페이지가 간헐적으로 548바이트 오류 페이지("일시적인 오류가
+#   발생하였습니다")를 반환한다 — 재시도 로직 필수.
+# (동명, 동코드 XX)
+YONGIN_GIHEUNG_DONGS = [
+    ("신갈동", "01"),
+    ("영덕1동", "02"),
+    ("구갈동", "03"),
+    ("상갈동", "04"),
+    ("기흥동", "05"),
+    ("서농동", "06"),
+    ("구성동", "07"),
+    ("마북동", "08"),
+    ("동백2동", "09"),
+    ("상하동", "10"),
+    ("보정동", "11"),
+    ("영덕2동", "12"),
+    ("보라동", "13"),
+    ("동백1동", "14"),
+    ("동백3동", "15"),
+]
+
+# 용인 수지구 동소식 — 동별 06centerXX03.asp, 11개 동. EUC-KR.
+#   2026-12-03 라이브 검증(전수). 목록 URL:
+#   https://www.sujigu.go.kr/lmth/06centerXX03.asp (XX=01~11).
+#   15건/페이지, 작성자(동) 열로 분리. 상세 URL:
+#   06centerXX03.asp?no=<base64>&page=1&block=1 (no=는 숫자 뒤 공백 1개를
+#   포함한 base64, 예: '42568 ' → NDI1Njgg — href 그대로 쓸 것).
+#   날짜 YYYY.MM.DD. 주의: (1) 풍덕천1동 페이지만 15건 중 8건만 자가 글이고
+#   7건이 타동 글 — 작성자 열 필터 필수. (2) 2025-03-20 고정 공지
+#   ('기관추천 장애인 특별공급 안내 (모바일 알림신청 가능)') 제외.
+#   (3) 제목 끝 '새글' 배지 제거. (4) 인코딩 EUC-KR — _fetch_euckr 경유.
+# (동명, 동코드 XX)
+YONGIN_SUJI_DONGS = [
+    ("풍덕천1동", "01"),
+    ("풍덕천2동", "02"),
+    ("신봉동", "03"),
+    ("죽전1동", "04"),
+    ("죽전2동", "05"),
+    ("동천동", "06"),
+    ("상현1동", "07"),
+    ("상현2동", "08"),
+    ("성복동", "09"),
+    ("죽전3동", "10"),
+    ("상현3동", "11"),
+]
+
+# 수지구 고정 공지(2025-03-20, 통합 보드·상현1동 페이지 최상단) 제목.
+SUJI_FIXED_TITLE = "기관추천 장애인 특별공급 안내 (모바일 알림신청 가능)"
+
 
 def dong_sources():
     srcs = []
@@ -643,6 +988,34 @@ def dong_sources():
             "kind": "junggu",
             "list_url": (f"https://www.junggu.seoul.kr/dong/{slug}/content.do"
                          f"?cmsid={cmsid}"),
+            "timeout": 25,
+        })
+    for dong, menu_no, dong_cd in JUNGNANG_DONGS:
+        srcs.append({
+            "gu": "서울 중랑구", "dong": dong, "dong_cd": dong_cd,
+            "menu_no": menu_no,
+            "region": f"서울 중랑구 {dong}", "board": "우리동소식",
+            "kind": "jungnang",
+            "list_url": ("https://www.jungnang.go.kr/dong/bbs/list/B0000262.do"
+                         f"?menuNo={menu_no}&dong={dong_cd}"),
+            "timeout": 25,
+        })
+    for dong, gs_code, stdg in GANGSEO_DONGS:
+        srcs.append({
+            "gu": "서울 강서구", "dong": dong, "gs_code": gs_code,
+            "stdg": stdg,
+            "region": f"서울 강서구 {dong}", "board": "우리동 소식",
+            "kind": "gangseo",
+            "list_url": (f"https://www.gangseo.seoul.kr/{gs_code}"
+                         f"?srchStdg={stdg}"),
+            "timeout": 25,
+        })
+    for dong, dept in JONGNO_DONGS:
+        srcs.append({
+            "gu": "서울 종로구", "dong": dong, "dept": dept,
+            "region": f"서울 종로구 {dong}", "board": "동주민센터소식",
+            "kind": "jongno_dong",
+            "list_url": JONGNO_DONG_LIST_URL,
             "timeout": 25,
         })
     return srcs
@@ -1036,6 +1409,88 @@ def parse_jongno(html_text: str, src: dict):
     return notices[:10]
 
 
+def _norm_jongno_dept(name: str) -> str:
+    """종로구 담당부서 표기 정규화: 공백 제거, '.'·'ㆍ'를 '·'로 통일.
+    '종로1.2.3.4가동' → '종로1·2·3·4가동', '종로1ㆍ2ㆍ3ㆍ4가동'도 같다."""
+    n = re.sub(r"\s+", "", name or "")
+    return n.replace(".", "·").replace("ㆍ", "·")
+
+
+# 담당부서 표기(정규화) -> 동명. 담당부서 표기와 공식 동명이 다른 동
+# (창신제1동→창신1동 등)은 양쪽 표기 모두 키로 넣어, 담당부서 열이 어느
+# 쪽 표기로 나와도 매칭된다.
+JONGNO_DEPT_TO_DONG = {}
+for _dong, _dept in JONGNO_DONGS:
+    JONGNO_DEPT_TO_DONG[_norm_jongno_dept(_dept)] = _dong
+    JONGNO_DEPT_TO_DONG[_norm_jongno_dept(_dong)] = _dong
+
+
+def parse_jongno_dong(html_text: str, src: dict):
+    """종로구 동주민센터소식(BBSMSTR_000000000911, menuNo=400222) — 통합 게시판 1개.
+    2026-11-23 라이브 브라우저 실측 기준. 행 구조는 번호 | 제목 | 구분(공지/행사) |
+    첨부파일 | 담당부서 | 등록일(YYYY년MM월DD일) | 조회수. 제목 링크는
+    javascript:viewMove('<nttId>')이고 상세 URL은 selectBoardArticle.do
+    ?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222&nttId=<nttId> 이다.
+    목록 번호는 nttId가 아니므로 식별자로 쓰지 않는다(31063번 = nttId 258245).
+
+    한계 (실측 HTML 미확보 — 라이브 HTML 확인 뒤 검증 필요):
+    - 담당부서 열의 <td> 위치는 화면으로 읽은 행 구조(5번째 열) 기준이다.
+      실측 HTML의 열 순서가 다를 수 있어, 문서상 위치(cells[4])를 먼저 보고
+      안 맞으면 모든 셀을 스캔해 담당부서 표기와 일치하는 셀을 찾는다.
+    - 페이지 이동은 javascript:fn_egov_link_page(N) 폼 전송 방식이라 URL
+      파라미터로 페이지를 넘길 수 없고, 숨은 폼 필드명(pageIndex 등)은
+      페이지에서 직접 확인하지 못했다. 그래서 노원구 fetch_nowon형 URL 기반
+      페이지 순회는 구현하지 않았다. 동별 소스는 목록 URL 1개 + 이 파서의
+      담당부서 필터로 동작한다(1페이지 20행 범위 내의 해당 동 글만 잡힌다).
+    - 목록에 담당부서 검색(검색조건 '담당부서' + 동 표기, 부분일치)이 있으나
+      검색 파라미터명도 페이지 소스에서 확인하지 못해 검색 URL을 만들지 않았다.
+    - 이 서버 직접 가져오기는 빈 응답으로 차단돼(curl 52 Empty reply,
+      2026-11-23 확인) 브라우저 경유로 채운다. 검증 전에는 fragment 데이터가 우선이다.
+    이름 주의: 구청 공지 게시판(bbsId=BBSMSTR_000000000201, menuNo=1752)용
+    parse_jongno와는 별개 함수이다. "jongno" kind는 구청 공지 파서가 이미
+    쓰고 있어(LIST_SOURCES 211행) 동 파서는 kind "jongno_dong"으로 등록한다."""
+    notices, seen = [], set()
+    want_dong = src["dong"]
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        # 번호가 <th scope="row">에 있는 경우(중랑구형) 고정글도 본다.
+        th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S | re.I)
+        if th and _strip_tags(th.group(1)) in ("공지", ""):
+            continue
+        m = re.search(r"viewMove\('(\d+)'\)", row)
+        if not m:
+            continue
+        ntt_id = m.group(1)
+        if ntt_id in seen:
+            continue
+        seen.add(ntt_id)
+        cells = _td_cells(row)
+        # 담당부서 열: 문서상 위치(cells[4])를 먼저 보고, 안 맞으면 전 셀 스캔.
+        row_dong = ""
+        if len(cells) > 4:
+            row_dong = JONGNO_DEPT_TO_DONG.get(
+                _norm_jongno_dept(_strip_tags(cells[4])), "")
+        if not row_dong:
+            for c in cells:
+                row_dong = JONGNO_DEPT_TO_DONG.get(
+                    _norm_jongno_dept(_strip_tags(c)), "")
+                if row_dong:
+                    break
+        if row_dong != want_dong:
+            continue
+        am = re.search(r"<a[^>]*viewMove[^>]*>(.*?)</a>", row, re.S)
+        title = _clean_title(am.group(1)) if am else ""
+        if not title:
+            continue
+        date = _extract_date(row, cells)
+        url = ("https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do"
+               f"?bbsId={JONGNO_DONG_BBS_ID}&menuNo={JONGNO_DONG_MENU_NO}"
+               f"&menuId={JONGNO_DONG_MENU_NO}&nttId={ntt_id}")
+        notices.append(_notice(src["region"], src["board"], title, date, url))
+    return notices[:10]
+
+
 def parse_mapo(html_text: str, src: dict):
     """마포구. 제목 <a>의 href가 /site/main/board/notice/<숫자> 형태이다."""
     notices, seen = [], set()
@@ -1127,6 +1582,352 @@ def parse_junggu_dong_list(html_text: str, src: dict):
         date = _extract_date(row, _td_cells(row))
         item = _notice(src["region"], src["board"], title, date, url)
         item["url_kind"] = url_kind
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_jungnang(html_text: str, src: dict):
+    """중랑구 동별 '우리동소식'(B0000262).
+    목록 1페이지에 최신 10개가 있다. 행 구조는 번호 | 제목(td.tit 안 <a>) |
+    담당부서 | 파일 | 등록일(YYYY-MM-DD) | 조회수.
+    상세 링크는 /dong/bbs/view/B0000262/<id>.do?menuNo=…&dong=… 형태이고
+    id가 있으면 상세 URL을 쓰고(url_kind="detail"), 없으면 목록 URL로 기록한다
+    (url_kind="list" — 중구 방식). (제목, 날짜)로 중복 판정한다.
+    2026-11-21 라이브 브라우저 실측(최신 글 등록일 2026-11-20 포함)."""
+    notices, seen = [], set()
+    menu_no = str(src["menu_no"])
+    dong_cd = str(src["dong_cd"])
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        # 중랑구 행은 번호가 <th scope="row">에 있다. 고정글은 번호 셀에
+        # '공지'가 들어가는데 _td_cells에는 잡히지 않으니 <th>도 본다.
+        th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S | re.I)
+        if th and _strip_tags(th.group(1)) in ("공지", ""):
+            continue
+        m = re.search(r"/dong/bbs/view/B0000262/(\d+)\.do", row)
+        title = ""
+        url = src["list_url"]
+        url_kind = "list"
+        if m:
+            am = re.search(
+                r'<a[^>]*view/B0000262/\d+\.do[^>]*>(.*?)</a>', row, re.S | re.I)
+            title = _clean_title(am.group(1)) if am else ""
+            if title:
+                url = (f"https://www.jungnang.go.kr/dong/bbs/view/B0000262/"
+                       f"{m.group(1)}.do?menuNo={menu_no}&dong={dong_cd}")
+                url_kind = "detail"
+        else:
+            # 상세 id가 없으면 제목 셀 텍스트만으로 기록한다.
+            # 중랑구 행은 번호가 <th>라 제목 셀(td.tit)이 첫 번째 <td>이다
+            # (중구와 달리 cells[1]이 아니라 cells[0]).
+            cells = _td_cells(row)
+            if len(cells) < 1:
+                continue
+            title = _clean_title(cells[0])
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        key = (title, date)
+        if key in seen:
+            continue
+        seen.add(key)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = url_kind
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_gangseo(html_text: str, src: dict):
+    """강서구 동별 '우리동 소식'(새 gs 코드 방식) — 초안, HTML 구조 미실측.
+    목록은 페이지당 10건, 각 글은 제목·등록일(YYYY-MM-DD) 노출이 확인됐다.
+    상세 링크는 /<gs_code>/<숫자id>?srchCtgry=&srchStdg=<stdg>&curPage=...
+    형태이다(방화1동 최신 글 gs101006/325895로 확인).
+    등촌2동은 첫 페이지 상단에 번호 없는 공지 2건이 먼저 노출된다.
+    여러 동에 [전체] 구청 공통 공지가 반복 노출된다.
+    단, 이 파서는 실측된 사실만 반영한 초안이다. 목록 HTML 구조
+    (행이 <tr>인지 <li>인지, 제목 링크·날짜 셀 위치, 고정글 구분)는
+    아직 실측되지 않았다 — 브라우저가 화면으로만 읽었고 HTML 소스를
+    주지 않았다. 라이브 HTML 확인 뒤 검증이 필요하고, 검증 전에는
+    fragment 데이터가 우선이다. parse_jungnang 패턴(_tr_rows 행 분리,
+    _is_fixed_row 제외, 상세 id가 있으면 상세 URL·없으면 목록 URL,
+    (제목, 날짜) 중복 판정, 상위 10건)을 따른다."""
+    notices, seen = [], set()
+    gs_code = str(src["gs_code"])
+    stdg = str(src["stdg"])
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        # 번호 없는 상단 공지 행(등촌2동 2건)은 _is_fixed_row의
+        # '첫 셀 빈 문자열' 규칙에 걸리지 않을 수 있어 <th>도 본다.
+        th = re.search(r"<th[^>]*>(.*?)</th>", row, re.S | re.I)
+        if th and _strip_tags(th.group(1)) in ("공지", ""):
+            continue
+        m = re.search(rf"/{re.escape(gs_code)}/(\d+)\?", row)
+        title = ""
+        url = src["list_url"]
+        url_kind = "list"
+        if m:
+            am = re.search(
+                rf'<a[^>]*{re.escape(gs_code)}/\d+\?[^>]*>(.*?)</a>',
+                row, re.S | re.I)
+            title = _clean_title(am.group(1)) if am else ""
+            if title:
+                url = (f"https://www.gangseo.seoul.kr/{gs_code}/"
+                       f"{m.group(1)}?srchCtgry=&srchStdg={stdg}")
+                url_kind = "detail"
+        else:
+            # 상세 id가 없으면 제목 셀 텍스트만으로 기록한다.
+            cells = _td_cells(row)
+            if len(cells) < 1:
+                continue
+            title = _clean_title(cells[0])
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        key = (title, date)
+        if key in seen:
+            continue
+        seen.add(key)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = url_kind
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_suwon_gwonseon(html_text: str, src: dict):
+    """수원 권선구 동별 bbsplus 게시판(lst.asp). 2026-12-10 라이브 실측.
+    행 구조는 <th scope="row" class="num">번호</th> | <td class="file"> |
+    <td class="subject"><a href="vw.asp?code=<코드>&skin_div=&no=<번호>
+    &bd_gubn=1&page=1">제목</a></td> | 담당부서(동명) | 등록일(YYYY.MM.DD) |
+    조회수. 15행/페이지.
+    주의: _is_fixed_row을 쓰지 않는다 — 번호가 <th>에 있어 첫 <td>가
+    파일 셀이라 첨부 없는 행의 첫 셀이 빈 문자열이 되어 고정글로 오인된다.
+    고정글 행은 이 게시판에 없다. 긴 제목은 목록에서 '...'으로 잘리므로
+    '_truncated': True로 표시해 호출자가 상세 페이지에서 전체 제목을 채운다
+    (서대문구 fetch_seodaemun 패턴)."""
+    notices, seen = [], set()
+    code = str(src["code"])
+    for row in _tr_rows(html_text):
+        m = re.search(
+            r'<a[^>]*href="([^"]*vw\.asp\?[^"]*code=' + re.escape(code) +
+            r'[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        atitle = m.group(2)
+        no = re.search(r"[?&]no=(\d+)", href)
+        if not no or no.group(1) in seen:
+            continue
+        seen.add(no.group(1))
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        item["_truncated"] = title.endswith("...") or title.endswith("…")
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_suwon_yeongtong(html_text: str, src: dict):
+    """수원 영통구 동별 bbsplus 게시판(list.asp). 2026-12-10 라이브 실측.
+    행 구조는 <th class="num">번호</th> |
+    <td class="subject"><a href="view.asp?code=tbl_bbs_sub<NN>0301
+    &bd_gubn=1&bd_gubn_code=all&bd_chek=&skin_div=&no=<base64>&page=1
+    &dong_gubun=Y&dong_div=1&dong_cn=1">제목</a></td> | 파일 |
+    작성자(동명) | 작성일(YYYY.MM.DD) | 조회수. 10행/페이지.
+    no는 base64 인코딩(예: MTI0NSAg = "1245 ") — href 그대로 쓴다.
+    목록 제목이 '...'으로 잘릴 수 있다(매탄3동 등). '_truncated'로 표시해
+    호출자가 상세 페이지에서 채우게 한다."""
+    notices, seen = [], set()
+    code = str(src["code"])
+    for row in _tr_rows(html_text):
+        m = re.search(
+            r'<a[^>]*href="([^"]*view\.asp\?[^"]*code=' + re.escape(code) +
+            r'[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        atitle = m.group(2)
+        no = re.search(r"[?&]no=([^&]+)", href)
+        if not no or no.group(1) in seen:
+            continue
+        seen.add(no.group(1))
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        item["_truncated"] = title.endswith("...") or title.endswith("…")
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_michuhol(html_text: str, src: dict):
+    """인천 미추홀구 동네소식(board_78 + dept_sq). 2026-12-03 라이브 검증
+    보고서 기준 — 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답이라
+    실측 HTML로 검증하지 못했다. 표 구조는 번호 | 제목 | 첨부 | 담당부서 |
+    작성일(YYYY-MM-DD) | 조회수, 10건/페이지. 제목 링크는
+    /dongoffice/board/view.do?sq=<N>&board_code=board_78&dept_sq=<NNN>
+    &search=<base64 JSON> 형태이다. search는
+    {"dept_sq":"<NNN>","board_code":"board_78"}의 base64로 동별 재구성한다.
+    sq는 동을 가로지르는 공유 키라 sq 기준 중복 제거가 통한다."""
+    notices, seen = [], set()
+    dept_sq = str(src["dept_sq"])
+    search_json = json.dumps({"dept_sq": dept_sq, "board_code": "board_78"},
+                             separators=(",", ":"))
+    search_b64 = base64.b64encode(search_json.encode("utf-8")).decode("ascii")
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*view\.do\?[^"]*?sq=(\d+)[^"]*)"[^>]*>(.*?)</a>',
+            row, re.S | re.I)
+        if not m:
+            continue
+        sq, atitle = m.group(2), m.group(3)
+        if sq in seen:
+            continue
+        seen.add(sq)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = ("https://www.michuhol.go.kr/dongoffice/board/view.do"
+               f"?sq={sq}&board_code=board_78&dept_sq={dept_sq}"
+               f"&search={urllib.parse.quote(search_b64, safe='')}")
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_seohae(html_text: str, src: dict):
+    """인천 서해구 동소식(bbsMsgList.do + bcd=dongnotice).
+    2026-12-10 라이브 실측. 표 구조는 번호/[공지] | 제목 | 첨부 |
+    담당부서 | 작성일(YYYY.MM.DD) | 조회수, 10건/페이지. 제목 링크는
+    /open_content/dong/bbs/bbsMsgDetail.do?msg_seq=<N>&cate1=<동코드>
+    &bcd=dongnotice&dong=<동코드>&pgno=1 형태이다.
+    주의: 목록 상단 최대 5행이 [공지] 고정글이라 첫 행 날짜가 최신 글이
+    아니다. [공지]행은 구청 공통 공지로 전 동에 반복 노출되므로 제외한다
+    (_is_fixed_row은 "[공지]"를 잡지 못해 별도 검사).
+    주의: 당일 글은 날짜 대신 'HH:MM:SS' 시각만 표시된다(가좌4동 실측).
+    시각만 있으면 날짜를 수집일(KST 오늘)로 채운다."""
+    notices, seen = [], set()
+    code = str(src["dong_code"])
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        cells = _td_cells(row)
+        if cells and "[공지]" in _strip_tags(cells[0]):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*bbsMsgDetail\.do\?[^"]*msg_seq=(\d+)[^"]*)"'
+            r'[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        seq, atitle = m.group(2), m.group(3)
+        if seq in seen:
+            continue
+        seen.add(seq)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, cells)
+        if not date and re.search(
+                r"\d{2}:\d{2}:\d{2}",
+                " ".join(_strip_tags(c) for c in cells)):
+            date = datetime.now(KST).date().isoformat()
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def parse_yongin_giheung(html_text: str, src: dict):
+    """용인 기흥구 우리동 소식(동별 dong_XX03.asp). 2026-12-10 라이브 실측.
+    행 구조는 <th scope="row" class="num">번호</th> |
+    <td class="subject"><a href="/_lmth/06_dong/dong_XX03.asp?mode=view
+    &board_idx=<base64>&page=1">제목</a> <!-- 평문ID --></td> | 파일 |
+    작성자(동명) | 등록일(YYYY-MM-DD) | 조회수. 10건/페이지.
+    board_idx는 숫자 ID의 base64 — href 그대로 쓴다.
+    목록 제목이 '...'으로 잘릴 수 있다(47건 실측). '_truncated'로 표시해
+    호출자가 상세 페이지에서 채우게 한다."""
+    notices, seen = [], set()
+    xx = str(src["dong_code"])
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*dong_' + re.escape(xx) + r'03\.asp\?[^"]*'
+            r'board_idx=([^&"]+)[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        idx, atitle = m.group(2), m.group(3)
+        if idx in seen:
+            continue
+        seen.add(idx)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        item["_truncated"] = title.endswith("...") or title.endswith("…")
+        notices.append(item)
+    return notices[:10]
+
+
+def parse_yongin_suji(html_text: str, src: dict):
+    """용인 수지구 동소식(동별 06centerXX03.asp, EUC-KR).
+    2026-12-10 라이브 실측(EUC-KR 디코드 후). 행 구조는
+    <th class="num">번호</th> |
+    <td class="subject"><a href="/lmth/06centerXX03.asp?no=<base64>
+    &page=1&block=1">제목<span class="new">새글</span></a></td> | 파일 |
+    작성자(동) | 작성일(YYYY.MM.DD) | 조회수. 15건/페이지.
+    no=는 숫자 뒤 공백 1개를 포함한 base64(예: '42568 ' → NDI1Njgg) —
+    href 그대로 쓴다. 제목 끝 '새글' 배지는 _clean_title이 제거한다.
+    주의: 풍덕천1동 페이지는 15건 중 8건만 자가 글이고 7건이 타동 글이라
+    작성자 열이 해당 동인 행만 취한다. 2025-03-20 고정 공지
+    ('기관추천 장애인 특별공급 안내 (모바일 알림신청 가능)')는 제외한다."""
+    notices, seen = [], set()
+    xx = str(src["dong_code"])
+    want = src["dong"]
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*06center' + re.escape(xx) + r'03\.asp\?[^"]*'
+            r'no=([^&"]+)[^"]*)"[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        no, atitle = m.group(2), m.group(3)
+        if no in seen:
+            continue
+        seen.add(no)
+        cells = _td_cells(row)
+        writer = _strip_tags(cells[2]) if len(cells) > 2 else ""
+        if writer != want:
+            continue
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, cells)
+        if title == SUJI_FIXED_TITLE:
+            continue
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
         notices.append(item)
     return notices[:10]
 
@@ -1622,6 +2423,248 @@ def fetch_gangbuk():
     return per_dong, status
 
 
+def fetch_suwon_gwonseon():
+    """수원 권선구 12개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    목록 제목이 '...'으로 잘린 글은 상세 페이지를 직접 가져와 <title>에서
+    전체 제목으로 바꾼다(서대문구 fetch_seodaemun 패턴)."""
+    per_dong, status = {}, "ok"
+    for dong, code, dong_param in SUWON_GWONSEON_DONGS:
+        list_url = ("https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag="
+                    f"&code={code}&skin_div=no")
+        if dong_param:
+            list_url += f"&dong={urllib.parse.quote(dong_param)}"
+        src = {"region": f"경기 수원시 권선구 {dong}", "board": "우리동 소식",
+               "kind": "suwon_gwonseon", "code": code, "list_url": list_url}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 수원시 권선구 {dong}: {st} notices=0")
+            continue
+        items = parse_suwon_gwonseon(html_text, src)
+        for n in items:
+            if n.pop("_truncated", False):
+                vt, vst = fetch_html(n["url"], timeout=25)
+                if vt is not None:
+                    # 상세 페이지 <title>은
+                    # "행정복지센터 > 동소식 > 세류1동 동소식 > <전체 제목> 게시물 상세보기"
+                    # 형태이다. 마지막 " > " 뒤가 전체 제목이다.
+                    tm = re.search(r"<title>(.*?)</title>", vt, re.S | re.I)
+                    if tm:
+                        full = html_lib.unescape(tm.group(1)).strip()
+                        if " > " in full:
+                            full = full.rsplit(" > ", 1)[-1]
+                        full = re.sub(r"\s*게시물 상세보기\s*$", "",
+                                      full).strip()
+                        if full:
+                            n["title"] = full
+                            n["category"] = classify(n["title"])
+                time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 수원시 권선구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_suwon_yeongtong():
+    """수원 영통구 12개 동을 돌아 {dong: [notices]}와 상태를 돌려준다."""
+    per_dong, status = {}, "ok"
+    for dong, code, dong_nm in SUWON_YEONGTONG_DONGS:
+        list_url = ("https://yt.suwon.go.kr/_bbsplus/list.asp"
+                    f"?code={code}&dong_gubun=Y&dong_div=1&dong_nm={dong_nm}&dong_cn=1")
+        src = {"region": f"경기 수원시 영통구 {dong}", "board": "동소식",
+               "kind": "suwon_yeongtong", "code": code, "list_url": list_url}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 수원시 영통구 {dong}: {st} notices=0")
+            continue
+        items = parse_suwon_yeongtong(html_text, src)
+        for n in items:
+            if n.pop("_truncated", False):
+                vt, vst = fetch_html(n["url"], timeout=25)
+                if vt is not None:
+                    # 상세 페이지 <title>은
+                    # "영통구청 > 구정정보 > 새소식 > 행정복지센터소식 > <전체 제목>"
+                    # 형태이다. 마지막 " > " 뒤가 전체 제목이다.
+                    # 주의: <title>은 동명과 제목을 붙여 놓는다
+                    # (예: '매탄3동「고양창릉...」...'). 동명은 떼고 저장한다.
+                    tm = re.search(r"<title>(.*?)</title>", vt, re.S | re.I)
+                    if tm:
+                        full = html_lib.unescape(tm.group(1)).strip()
+                        if " > " in full:
+                            full = full.rsplit(" > ", 1)[-1]
+                        full = re.sub(r"\s*게시물 상세보기\s*$", "",
+                                      full).strip()
+                        if full.startswith(dong):
+                            full = full[len(dong):].strip()
+                        if full:
+                            n["title"] = full
+                            n["category"] = classify(n["title"])
+                time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 수원시 영통구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_michuhol():
+    """인천 미추홀구 21개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답이라 실패 시도가
+    1회당 10~20초씩 걸린다. 그래서 첫 동으로 1회만 프로브하고, 프로브가
+    실패하면 21개 동을 전부 재시도 없이 건너뛴다(빈 리스트, 호출자가
+    기존 소식을 유지 — 신규 동이라 0건으로 남는다). 프로브가 성공하면
+    동별로 최대 2회까지 재시도한다."""
+    per_dong, status = {}, "ok"
+    probe_url = ("https://www.michuhol.go.kr/dongoffice/board/list.do"
+                 "?board_code=board_78&dept_sq=287")
+    probe_html, probe_st = fetch_html(probe_url, timeout=15)
+    if probe_html is None:
+        status = probe_st
+        for dong, _dept_sq in MICHUHOL_DONGS:
+            per_dong[dong] = []
+            print(f"  인천 미추홀구 {dong}: {probe_st} (site probe failed) notices=0")
+        return per_dong, status
+    for dong, dept_sq in MICHUHOL_DONGS:
+        list_url = ("https://www.michuhol.go.kr/dongoffice/board/list.do"
+                    f"?board_code=board_78&dept_sq={dept_sq}")
+        src = {"region": f"인천 미추홀구 {dong}", "board": "동네소식",
+               "kind": "michuhol", "dept_sq": dept_sq, "list_url": list_url}
+        html_text, st = None, ""
+        for _try in range(2):
+            html_text, st = fetch_html(list_url, timeout=20)
+            if html_text is not None:
+                break
+            if _try < 1:
+                time.sleep(1.0)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  인천 미추홀구 {dong}: {st} notices=0")
+            continue
+        items = parse_michuhol(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  인천 미추홀구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_seohae():
+    """인천 서해구 16개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    [공지] 고정행을 제외하면 1페이지 일반글이 10건에 못 미칠 수 있어
+    pgno=1~2를 합쳐 날짜순 상위 10건을 채운다."""
+    per_dong, status = {}, "ok"
+    for dong, code in SEOHAE_DONGS:
+        list_url = ("https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do"
+                    f"?cate1={code}&bcd=dongnotice&dong={code}&pgno=1")
+        src = {"region": f"인천 서해구 {dong}", "board": "동소식",
+               "kind": "seohae", "dong_code": code, "list_url": list_url}
+        items = []
+        for pgno in (1, 2):
+            page_url = ("https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do"
+                        f"?cate1={code}&bcd=dongnotice&dong={code}&pgno={pgno}")
+            html_text, st = fetch_html(page_url, timeout=25)
+            if html_text is None:
+                status = st
+                break
+            page_items = parse_seohae(html_text, src)
+            if not page_items:
+                break
+            items.extend(page_items)
+            if len(items) >= 10:
+                break
+            time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  인천 서해구 {dong}: {status if items else st} "
+              f"notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_yongin_giheung():
+    """용인 기흥구 15개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    동별 페이지가 간헐적으로 548바이트 오류 페이지("일시적인 오류가
+    발생하였습니다", HTTP 200)를 반환하므로 오류 페이지·빈 결과면
+    최대 3회 재시도한다."""
+    per_dong, status = {}, "ok"
+    for dong, xx in YONGIN_GIHEUNG_DONGS:
+        list_url = f"https://www.giheunggu.go.kr/_lmth/06_dong/dong_{xx}03.asp"
+        src = {"region": f"경기 용인시 기흥구 {dong}", "board": "우리동 소식",
+               "kind": "yongin_giheung", "dong_code": xx, "list_url": list_url}
+        items, st = [], ""
+        for _try in range(3):
+            html_text, st = fetch_html(list_url, timeout=25)
+            if html_text is None:
+                break
+            if "일시적인 오류" in html_text:
+                st = "fetch_failed:temp_error_page"
+                html_text = None
+                if _try < 2:
+                    time.sleep(1.0)
+                continue
+            items = parse_yongin_giheung(html_text, src)
+            if items:
+                break
+            if _try < 2:
+                time.sleep(1.0)
+        if html_text is None and not items:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 용인시 기흥구 {dong}: {st} notices=0")
+            continue
+        for n in items:
+            if n.pop("_truncated", False):
+                vt, vst = fetch_html(n["url"], timeout=25)
+                if vt is not None:
+                    # 상세 페이지 <div class="view"> 안
+                    # <div class="title">전체 제목</div> 에 전체 제목이 있다.
+                    # (<title>은 '우리동 소식 - 기흥구청'으로 고정이라 쓸 수 없다.)
+                    tm = re.search(
+                        r'<div class="view">.*?<div class="title">(.*?)</div>',
+                        vt, re.S | re.I)
+                    if tm:
+                        full = _strip_tags(
+                            html_lib.unescape(tm.group(1))).strip()
+                        if full:
+                            n["title"] = full
+                            n["category"] = classify(n["title"])
+                time.sleep(0.3)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 용인시 기흥구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_yongin_suji():
+    """용인 수지구 11개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    사이트가 EUC-KR이라 _fetch_euckr 경유. 작성자 열 필터와 고정 공지
+    제외는 파서(parse_yongin_suji)에서 처리한다."""
+    per_dong, status = {}, "ok"
+    for dong, xx in YONGIN_SUJI_DONGS:
+        list_url = f"https://www.sujigu.go.kr/lmth/06center{xx}03.asp"
+        src = {"region": f"경기 용인시 수지구 {dong}", "board": "동소식",
+               "kind": "yongin_suji", "dong_code": xx, "dong": dong,
+               "list_url": list_url}
+        html_text, st = _fetch_euckr(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  경기 용인시 수지구 {dong}: {st} notices=0")
+            continue
+        items = parse_yongin_suji(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  경기 용인시 수지구 {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
 def _norm_dong_name(name: str) -> str:
     """노원구 동명 표기 정규화: 공백·'.'·'·'를 통일한다. '상계3.4동' → '상계3·4동'."""
     n = re.sub(r"\s+", "", name or "")
@@ -1737,9 +2780,18 @@ LIST_PARSERS = {
     "paju": parse_paju,
     "icheon": parse_icheon,
     "jongno": parse_jongno,
+    "jongno_dong": parse_jongno_dong,
     "mapo": parse_mapo,
     "gangnam": parse_gangnam,
     "junggu": parse_junggu_dong_list,
+    "jungnang": parse_jungnang,
+    "gangseo": parse_gangseo,
+    "suwon_gwonseon": parse_suwon_gwonseon,
+    "suwon_yeongtong": parse_suwon_yeongtong,
+    "michuhol": parse_michuhol,
+    "seohae": parse_seohae,
+    "yongin_giheung": parse_yongin_giheung,
+    "yongin_suji": parse_yongin_suji,
 }
 
 
@@ -1767,16 +2819,97 @@ def fetch_list(src: dict, timeout: int = 25):
                      "status": "ok", "url": src["list_url"], "count": len(notices)}
 
 
+def _norm_url(url):
+    """URL 정규화: 빈 값인 쿼리 파라미터를 버리고 나머지를 정렬한다.
+    같은 글의 상세 URL이 수집 경로마다 쿼리 길이가 달라지는 경우
+    (예: 강서구 fragment의 긴 쿼리
+    ?srchCtgry=&srchStdg=STDG_9&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=
+    vs 라이브의 짧은 쿼리 ?srchCtgry=&srchStdg=STDG_9)를 같은 키로 묶는다.
+    값이 있는 파라미터(예: 종로구 nttId, 노원구 q_bbscttSn)는 그대로 두어
+    같은 제목·날짜의 다른 글은 여전히 구분된다."""
+    try:
+        from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+        parts = urlsplit(url or "")
+        if not parts.query:
+            return url
+        kept = sorted((k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if v != "")
+        return urlunsplit((parts.scheme, parts.netloc, parts.path, urlencode(kept), ""))
+    except Exception:
+        return url
+
+
+def _merge_key(n):
+    """합집합 중복 판정 키. detail-kind(또는 url_kind 없음)는 URL만으로 판정해
+    기존 동작을 그대로 유지한다. list-kind는 동별 10건이 모두 같은 목록 URL을
+    공유하므로 (url, title, date) 조합으로 판정한다 — 그렇지 않으면 10건이
+    1건으로 뭉개진다. 단, 제목+날짜까지 같은 실제 다른 글(예: 중랑구 면목제4동
+    '주민등록 직권조치(거주불명등록) 결과 공고' 2026-08-20 2건,
+    망우본동 '주민등록 직권거주불명등록 조치 및 공고' 2026-11-03 2건)은
+    이 키로도 1건으로 합쳐진다. 번호 셀까지 구분하려면 파서가 번호도 뽑아야 한다.
+    URL은 _norm_url로 정규화한다: 빈 쿼리 파라미터만 다른 같은 글의
+    상세 URL(강서구 방화1동 gs101006/325895 긴 쿼리 vs 짧은 쿼리)이
+    2건으로 남는 것을 막는다. nttId처럼 값이 있는 파라미터는 그대로라
+    같은 제목·날짜의 다른 글(가회동 nttId 258138/258137)은 구분된다."""
+    url = _norm_url(n.get("url") or n.get("title", ""))
+    if n.get("url_kind") == "list":
+        return (url, n.get("title", ""), n.get("date", ""))
+    return url
+
+
+def _norm_title(title):
+    """제목의 모든 공백 문자 제거. list 버전과 detail 버전 간 표기 차이
+    (예: 강서구 '[화곡6동] [제1012호] ...' vs '[화곡6동][제1012호] ...',
+    ']' 뒤 공백 하나 차이)만으로 같은 글이 달라 보이지 않게 한다."""
+    return "".join((title or "").split())
+
+
+def _cross_kind_key(n):
+    """교차 종류 중복 판정 키 (공백 제거 제목, 날짜). 정규화 제목이 비어
+    있으면 None을 반환해 이 규칙을 적용하지 않는다."""
+    title = _norm_title(n.get("title", ""))
+    if not title:
+        return None
+    return (title, n.get("date", ""))
+
+
 def _merge_keep_old(new_items, old_items, limit=10):
-    """새 수집 결과와 기존 소식을 URL 기준으로 합집합해 날짜순 상위 limit개로 자른다.
+    """새 수집 결과와 기존 소식을 합집합해 날짜순 상위 limit개로 자른다.
     부분 수집으로 새 건수가 기존보다 적어도 기존 글이 통째로 날아가지 않는다.
-    동별 상한 밖으로 밀린 오래된 글은 합집합에서도 잘린다."""
-    by_url = {}
+    동별 상한 밖으로 밀린 오래된 글은 합집합에서도 잘린다.
+    중복 판정은 _merge_key를 쓴다(detail은 URL 기준, list는 url+제목+날짜 기준).
+    여기에 교차 종류 규칙이 하나 더 있다: 같은 동 안에서 list-kind 항목과
+    detail-kind 항목의 (공백 제거 제목, 날짜)가 같으면 같은 글이므로
+    detail 버전을 남기고 list 버전을 버린다. 강서구에서 같은 글이 목록 URL
+    버전(list-kind, fragment)과 상세 URL 버전(detail-kind, 라이브 수집)으로
+    따로 들어가 200건 중 73개 슬롯이 중복된 문제를 막는다. 이 규칙은
+    limit 자르기 전에 적용해 중복 슬롯이 오래된 글을 밀어내지 않게 한다.
+    경계: detail끼리는 여전히 URL 기준으로만 판정한다 — 제목+날짜가 같은
+    진짜 다른 글(예: 가회동 nttId 258138/258137 2건)은 둘 다 유지된다.
+    list끼리도 기존 (url, title, date) 규칙 그대로이다. 한계: 진짜 다른
+    글인데 제목+날짜가 같으면 list/detail 쌍은 이 규칙으로 합쳐질 수 있다
+    (예: 같은 제목·날짜의 별도 공고가 목록 버전과 상세 버전으로 각각
+    들어온 경우). 번호까지 구분하려면 파서가 번호도 뽑아야 한다."""
+    by_key = {}
     for n in (old_items or []):
-        by_url[n.get("url") or n.get("title", "")] = n
+        by_key[_merge_key(n)] = n
     for n in (new_items or []):
-        by_url[n.get("url") or n.get("title", "")] = n
-    merged = sorted(by_url.values(), key=lambda n: n.get("date", ""), reverse=True)
+        by_key[_merge_key(n)] = n
+    merged = list(by_key.values())
+    # 교차 종류 중복 제거: detail-kind 항목들의 (정규화 제목, 날짜) 집합을
+    # 먼저 만들고, 같은 키를 가진 list-kind 항목만 버린다. detail끼리는
+    # 건드리지 않고, url_kind이 없는 항목은 _merge_key와 마찬가지로
+    # detail로 취급한다.
+    detail_keys = set()
+    for n in merged:
+        if n.get("url_kind") != "list":
+            k = _cross_kind_key(n)
+            if k is not None:
+                detail_keys.add(k)
+    merged = [
+        n for n in merged
+        if n.get("url_kind") != "list" or _cross_kind_key(n) not in detail_keys
+    ]
+    merged = sorted(merged, key=lambda n: n.get("date", ""), reverse=True)
     return merged[:limit]
 
 
@@ -1961,6 +3094,8 @@ def main() -> int:
             entry["office"] = src["office"]
         if src.get("cmsid"):
             entry["cmsid"] = src["cmsid"]
+        if src.get("dept"):
+            entry["dept"] = src["dept"]
         # 브라우저 경유로 채운 동(성동구)은 확인 시점·URL 주의사항을 유지한다.
         _old_entry = old_dongs.get((src["gu"], src["dong"]), {})
         for _k in ("note", "url_note", "checked_at_kst", "crawled_at_kst"):
@@ -2167,6 +3302,139 @@ def main() -> int:
         })
     gu_map["서울 강북구"] = gangbuk_entries
 
+    # --- 수원 권선구 (동별 bbsplus 보드, 잘린 제목은 상세에서 채움) ---
+    gwonseon_notices, gwonseon_status = fetch_suwon_gwonseon()
+    gwonseon_entries = []
+    for dong, code, dong_param in SUWON_GWONSEON_DONGS:
+        old_items = old_dongs.get(("경기 수원시 권선구", dong), {}).get("notices", [])
+        items = gwonseon_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 수원시 권선구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        list_url = ("https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag="
+                    f"&code={code}&skin_div=no")
+        if dong_param:
+            list_url += f"&dong={urllib.parse.quote(dong_param)}"
+        gwonseon_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": list_url,
+            "method": "html_list",
+            "status": gwonseon_status if items else f"no_items:{gwonseon_status}",
+            "count": len(items), "notices": items,
+            "code": code,
+        })
+    gu_map["경기 수원시 권선구"] = gwonseon_entries
+
+    # --- 수원 영통구 (동별 bbsplus 보드 + dong_nm) ---
+    yeongtong_notices, yeongtong_status = fetch_suwon_yeongtong()
+    yeongtong_entries = []
+    for dong, code, dong_nm in SUWON_YEONGTONG_DONGS:
+        old_items = old_dongs.get(("경기 수원시 영통구", dong), {}).get("notices", [])
+        items = yeongtong_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 수원시 영통구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        yeongtong_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": ("https://yt.suwon.go.kr/_bbsplus/list.asp"
+                         f"?code={code}&dong_gubun=Y&dong_div=1&dong_nm={dong_nm}&dong_cn=1"),
+            "method": "html_list",
+            "status": yeongtong_status if items else f"no_items:{yeongtong_status}",
+            "count": len(items), "notices": items,
+            "code": code, "dong_nm": dong_nm,
+        })
+    gu_map["경기 수원시 영통구"] = yeongtong_entries
+
+    # --- 인천 미추홀구 (공용 board_78 + dept_sq) ---
+    michuhol_notices, michuhol_status = fetch_michuhol()
+    michuhol_entries = []
+    for dong, dept_sq in MICHUHOL_DONGS:
+        old_items = old_dongs.get(("인천 미추홀구", dong), {}).get("notices", [])
+        items = michuhol_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "인천 미추홀구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        michuhol_entries.append({
+            "dong": dong, "board": "동네소식",
+            "list_url": ("https://www.michuhol.go.kr/dongoffice/board/list.do"
+                         f"?board_code=board_78&dept_sq={dept_sq}"),
+            "method": "html_list",
+            "status": michuhol_status if items else f"no_items:{michuhol_status}",
+            "count": len(items), "notices": items,
+            "dept_sq": dept_sq,
+        })
+    gu_map["인천 미추홀구"] = michuhol_entries
+
+    # --- 인천 서해구 (bbsMsgList.do + bcd=dongnotice, 1~2페이지) ---
+    seohae_notices, seohae_status = fetch_seohae()
+    seohae_entries = []
+    for dong, code in SEOHAE_DONGS:
+        old_items = old_dongs.get(("인천 서해구", dong), {}).get("notices", [])
+        items = seohae_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "인천 서해구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        seohae_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": ("https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do"
+                         f"?cate1={code}&bcd=dongnotice&dong={code}&pgno=1"),
+            "method": "html_list",
+            "status": seohae_status if items else f"no_items:{seohae_status}",
+            "count": len(items), "notices": items,
+            "dong_code": code,
+        })
+    gu_map["인천 서해구"] = seohae_entries
+
+    # --- 용인 기흥구 (동별 dong_XX03.asp, 간헐적 오류 재시도) ---
+    giheung_notices, giheung_status = fetch_yongin_giheung()
+    giheung_entries = []
+    for dong, xx in YONGIN_GIHEUNG_DONGS:
+        old_items = old_dongs.get(("경기 용인시 기흥구", dong), {}).get("notices", [])
+        items = giheung_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 용인시 기흥구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        giheung_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": f"https://www.giheunggu.go.kr/_lmth/06_dong/dong_{xx}03.asp",
+            "method": "html_list",
+            "status": giheung_status if items else f"no_items:{giheung_status}",
+            "count": len(items), "notices": items,
+            "dong_code": xx,
+        })
+    gu_map["경기 용인시 기흥구"] = giheung_entries
+
+    # --- 용인 수지구 (동별 06centerXX03.asp, EUC-KR, 작성자 필터) ---
+    suji_notices, suji_status = fetch_yongin_suji()
+    suji_entries = []
+    for dong, xx in YONGIN_SUJI_DONGS:
+        old_items = old_dongs.get(("경기 용인시 수지구", dong), {}).get("notices", [])
+        items = suji_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 용인시 수지구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        suji_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": f"https://www.sujigu.go.kr/lmth/06center{xx}03.asp",
+            "method": "html_list",
+            "status": suji_status if items else f"no_items:{suji_status}",
+            "count": len(items), "notices": items,
+            "dong_code": xx,
+        })
+    gu_map["경기 용인시 수지구"] = suji_entries
+
     gus = [{"gu": gu, "dongs": dongs} for gu, dongs in gu_map.items()]
     dong_data = {
         "service": "udong",
@@ -2179,8 +3447,17 @@ def main() -> int:
                  "한 동 가져오기가 실패하면 그 동의 기존 소식을 유지한다. "
                  "성동구는 이 서버에서 직접 가져오기가 끊겨 브라우저 경유가 필요하다. "
                  "동 소식은 주민등록 공시송달·최고공고 비중이 높아 선별이 필요할 수 있다. "
-                 "종로구·중랑구는 목록 URL 확인됐으나 라이브 소식 채우기가 대기 중이고, "
-                 "용산구·강서구는 동 게시판 목록 URL 미확인으로 제외했다."),
+                 "종로구는 v0.12 파서 연결(통합 게시판 1개 + 담당부서 매핑 17개 동, "
+                 "fn_egov_link_page 폼 방식이라 URL 페이지 순회 불가, 브라우저 경유, "
+                 "검증 전에는 fragment 데이터가 우선)이고, "
+                 "강서구는 v0.12 파서 초안 연결(목록 HTML 구조 미실측, 검증 전에는 "
+                 "fragment 데이터가 우선)이며, 용산구는 동 게시판 목록 URL 미확인으로 제외했다. "
+                 "v0.13에서 인천·경기 87개 동 추가: 수원 권선구 12개 동·영통구 12개 동"
+                 "(bbsplus 동별 보드), 인천 미추홀구 21개 동(board_78 + dept_sq) ·"
+                 "서해구 16개 동(bbsMsgList.do + bcd=dongnotice), 용인 기흥구 15개 동 ·"
+                 "수지구 11개 동(동별 lmth 보드, 수지는 EUC-KR). 부평구 22개 동은 봇 검사"
+                 "페이지로 확인 불가해 제외했다. 미추홀구는 2026-12-10 수집 시점에도"
+                 "사이트가 빈 응답이라 해당 동은 0건으로 남는다."),
     }
     OUT_DONG.write_text(json.dumps(dong_data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {OUT_DONG} dongs={dong_data['total_dongs']} total_notices={dong_total}")

@@ -1,8 +1,8 @@
-version: '0.5'
-updated: '2026-11-20'
-note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.9가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 21개 구 358개 동(2026-11-20
+version: '0.9'
+updated: '2026-12-10'
+note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.12가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 24개 구 411개 동(2026-11-23
   기준). 성동구는 이 서버에서 직접 가져오기가 끊겨 브라우저 경유가 필요하고, 크롤 복사본이 수일 낡을 수 있다. 송파구는 26개가 아니라 27개 동이다(위례동 포함. 잠실1동·잠실5동은 없음). 동 소식은 주민등록
-  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 용산구·강서구는 동 게시판 목록 URL 미확인으로 제외했고, 종로구·중랑구는 목록 URL 확인됐으나 라이브 소식 채우기가 대기 중이라 아래 pending에 기록했다. 사유는 아래 excluded·pending에 기록돼 있다.
+  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 강서구는 2026-11-23 라이브 브라우저 확인으로 excluded에서 활성으로 이동했다(20개 동, 소식 200건 — 2026-11-23 전체 실행에서 라이브로 화곡1·4동 18건 채움 완료). 종로구는 2026-11-23 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(17개 동, 소식 170건 — 2026-11-23 9개 동 90건 추가 병합 완료). 중랑구는 2026-11-21 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(16개 동, 소식 160건). pending에는 용산구만 남았고 excluded에는 부평구가 있다. v0.9(2026-12-10) 인천·경기 87개 동 추가 — 수원 권선구 12·영통구 12, 인천 미추홀구 21·서해구 16, 용인 기흥구 15·수지구 11 → 30개 구 498개 동, 소식 4,738건(2026-12-10 수집 기준). 미추홀구 21개 동은 사이트 빈 응답으로 0건(파서·레지스트리는 12-03 검증 보고서 기준 연결, 사이트 복구 시 재수집). 부평구 22개 동은 봇 검사로 확인 불가해 excluded에 둔다. 사유는 아래 pending/excluded에 기록돼 있다.
 gus:
 - gu: 서울 성동구
   board: 우리동 소식
@@ -3136,341 +3136,1287 @@ gus:
     verified_latest:
       title: 2026년 민방위 집합교육 보충2차 통지서 반송분 공시송달 공고
       date: '2026-11-16'
-pending:
-- gu: 서울 종로구
-  board: 동주민센터소식
-  direct_fetch: blocked
-  direct_fetch_note: 이 서버에서 jongno.go.kr로 직접 가져오면 연결이 끊긴다(curl Empty reply, HTTP 000).
-    2026-11-19 21:00경 ERR_EMPTY_RESPONSE와 같은 상태이다. 브라우저 경유가 필요하다.
-  dong_board_menu: 행정정보 > 구정소식 > 동주민센터소식
-  dong_split: dept_column
-  dong_split_note: 통합 게시판 1개 + 담당부서 열로 동을 구분하는 노원구형 구조이다. 동별 게시판이 아니고, 목록에 동 카테고리
-    필터도 확인되지 않았다(스냅샷의 필터 옵션은 구분 항목 공지/행사만 있다). 동별 최신 10건을 모으려면 목록을 페이지 순회하며 담당부서로
-    나눠야 한다(노원구 fetch_nowon 방식).
-  bbs_id: BBSMSTR_000000000911
-  menu_no: 400222
-  list_url: http://jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuId=400222&menuNo=400222
-  detail_url_pattern: https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222&nttId=<nttId>
-  detail_url_verified: nttId=255500 상세 페이지 1건이 동주민센터소식 게시판으로 열람됨(2026-04-02 크롤). 단,
-    해당 글의 제목은 스냅샷 본문에서 확인되지 않아 어느 글인지 특정하지 않았다.
-  list_columns: 번호 | 제목 | 구분(공지/행사) | 첨부파일 | 담당부서 | 등록일(YYYY년MM월DD일) | 조회수
-  snapshot_crawled: '2026-05-27'
-  snapshot_age_days: 176
-  snapshot_note: browser.open 목록 스냅샷이 2026-05-27 크롤이라 최신 행은 2026-05-21~27이다. 더 새로운
-    스냅샷은 검색에서 찾지 못했다.
-  dept_note: '담당부서 열 표기는 공식 동명과 다를 수 있다. 확인된 예: 창신제1동 → ''창신1동''. ''제'' 유무·공백·''·''
-    표기를 정규화해야 한다(노원구 _norm_dong_name 방식 참조). 종로1·2·3·4가동·종로5·6가동·창신제2동·창신제3동·숭인제1동·숭인제2동의
-    담당부서 표기는 미확인이다.'
-  gu_board_note: 구청 공지 게시판(bbsId=BBSMSTR_000000000201, menuNo=1752)은 별개 게시판이다. 동 소식이
-    아니므로 동 수집에 쓰지 않는다.
-  dongs:
-  - dong: 청운효자동
-    dept_verified: 청운효자동
-    snapshot_rows: 3
-    verified_latest:
-      title: 신규 주민등록증 발급 통지서 반송자 공고(2026년 5월)
-      date: '2026-05-27'
-  - dong: 사직동
-    dept_verified: 사직동
-    snapshot_rows: 2
-    verified_latest:
-      title: 주민등록 신고의무 지연자에 대한 최고 공고
-      date: '2026-05-27'
-  - dong: 삼청동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기 미확인.
-  - dong: 부암동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기 미확인.
-  - dong: 평창동
-    dept_verified: 평창동
-    snapshot_rows: 1
-    verified_latest:
-      title: 직권조치결과공고문
-      date: '2026-05-27'
-  - dong: 무악동
-    dept_verified: 무악동
-    snapshot_rows: 8
-    verified_latest:
-      title: 맞춤형 위반건축물 양성화 상담센터 운영 안내
-      date: '2026-05-27'
-  - dong: 교남동
-    dept_verified: 교남동
-    snapshot_rows: 1
-    verified_latest:
-      title: 국세청 체납관리단 기간제 근로자 채용
-      date: '2026-05-21'
-  - dong: 가회동
-    dept_verified: 가회동
-    snapshot_rows: 2
-    verified_latest:
-      title: 서울 동행일자리사업(빗물받이 전담관리자) 참여자 모집 재공고
-      date: '2026-05-27'
-  - dong: 종로1·2·3·4가동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기 미확인.
-  - dong: 종로5·6가동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기 미확인.
-  - dong: 이화동
-    dept_verified: 이화동
-    snapshot_rows: 2
-    verified_latest:
-      title: 주민등록 무단전출자 직권조치 결과 공고
-      date: '2026-05-27'
-  - dong: 혜화동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기 미확인.
-  - dong: 창신제1동
-    alias: 창신1동
-    dept_verified: 창신1동
-    snapshot_rows: 1
-    verified_latest:
-      title: 창신제1동주민센터 청사 이전 안내(2026.5.26.)
-      date: '2026-05-21'
-  - dong: 창신제2동
-    alias: 창신2동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기는 '창신2동'일 것으로 보이나 미확인이라 기록하지 않았다.
-  - dong: 창신제3동
-    alias: 창신3동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기는 '창신3동'일 것으로 보이나 미확인이라 기록하지 않았다.
-  - dong: 숭인제1동
-    alias: 숭인1동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기는 '숭인1동'일 것으로 보이나 미확인이라 기록하지 않았다.
-  - dong: 숭인제2동
-    alias: 숭인2동
-    dept_verified: null
-    snapshot_rows: 0
-    note: 스냅샷 1페이지에 행 없음. 담당부서 표기는 '숭인2동'일 것으로 보이나 미확인이라 기록하지 않았다.
-  status: pending_live_fill
-  pending_reason: 목록 URL(통합 게시판 1개 + 담당부서 구분)은 2026-05-27 크롤 스냅샷으로 확인됐으나 스냅샷이 176일
-    낡아 최신 소식이 아니다. 라이브 브라우저로 최신 목록을 다시 읽어 채워야 한다. 파서 초안은 work/jongno/parser_note.md에만
-    있고 실측 HTML 검증 전에는 fetch.py에 연결하지 않는다.
 - gu: 서울 중랑구
   board: 우리동소식
   bbs_no: B0000262
   direct_fetch: blocked
-  direct_fetch_note: 이 서버에서 dong.jungnang.seoul.kr·jungnang.go.kr·community.jungnang.go.kr
-    모두 연결 실패(curl HTTP 000, jungnang.go.kr는 타임아웃). browser.open도 네트워크 오류로 실패. DNS는
-    198.18.101.161/162(CGNAT 대역)로 잡힌다. 라이브 브라우저 경유 확인 필요.
-  list_url_pattern: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo={menu_no}&dong={dong_code}
-  detail_url_pattern: http://dong.jungnang.seoul.kr/dong/bbs/view/B0000262/{ntt_id}.do?menuNo={menu_no}&dong={dong_code}
-  menu_no_rule: '500011 + (동 코드 - 1) * 100. 예: dong=01 -> 500011, dong=14 -> 501311.
-    GNB 메뉴 링크는 이 값보다 1 작은 값(500010, 501310...)이나, 우리동소식 섹션 제목·상세 링크는 위 값을 쓴다. 목록 URL에는
-    위 값(…011)을 쓸 것.'
-  https_note: 스냅샷에 기록된 URL은 http이다. https 접속 여부는 라이브 브라우저에서 확인할 것.
+  direct_fetch_note: 이 서버에서 jungnang.go.kr로 직접 가져오면 연결이 끊긴다(curl HTTP 000, 타임아웃). 옛 주소
+    dong.jungnang.seoul.kr는 DNS 조회가 안 돼 죽은 주소이다. 사이트가 https://www.jungnang.go.kr/dong/… 로 이전됐다.
+    라이브 소식을 읽으려면 라이브 브라우저 경유가 필요하다.
+  list_url_pattern: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo={menu_no}&dong={dong_code}
+  detail_url_pattern: https://www.jungnang.go.kr/dong/bbs/view/B0000262/{ntt_id}.do?menuNo={menu_no}&dong={dong_code}
+  menu_no_rule: '면목본동(dong 01)만 500011, dong 02~16은 500010 + (동 코드 - 1) * 100. 면목제2동은 500111이
+    아니라 500110이다(스냅샷에서 추측한 500011 + (동 코드 - 1) * 100 규칙과 다름). 목록 URL에는 실측값을 쓸 것.'
+  live_check_2026_11_21: 2026-11-21 08:26~10:30 KST 라이브 브라우저로 16개 동 우리동소식(B0000262) 목록을
+    모두 라이브로 읽었다. 네이버 경유로 사이트에 진입한 뒤 사이트 안에서 동별 목록으로 이동해 확인했다. 동별 최신 10건씩
+    소식 160건을 채웠다. 2019년 글만 있던 옛 스냅샷(2025-08-05 Wayback 기준)은 더 이상 쓰지 않는다.
+  notices_total: 160
   dongs:
   - dong: 면목본동
     dong_code: '01'
     menu_no: '500011'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500011&dong=01
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500011&dong=01
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 세대주 신고에 의한 주민등록 거주불명등록 공고
-      date: '2019-10-10'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 면목제2동
     dong_code: '02'
-    menu_no: '500111'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500111&dong=02
+    menu_no: '500110'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500110&dong=02
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 주민등록 신고의무 지연자 최고공고
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
-  - dong: 면목제3.8동
+  - dong: 면목제3·8동
     dong_code: '03'
-    menu_no: '500211'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500211&dong=03
+    menu_no: '500210'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500210&dong=03
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 도움이 필요한 복지위기가구를 알려주세요.
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 면목제4동
     dong_code: '04'
-    menu_no: '500311'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500311&dong=04
+    menu_no: '500310'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500310&dong=04
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 거주불명등록자 행정상 관리주소 이전 공고(2차)
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 면목제5동
     dong_code: '05'
-    menu_no: '500411'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500411&dong=05
+    menu_no: '500410'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500410&dong=05
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 주민등록 실거주 불일치자 최고 후 공고
-      date: '2019-10-18'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 면목제7동
     dong_code: '06'
-    menu_no: '500511'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500511&dong=06
+    menu_no: '500510'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500510&dong=06
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 면목7동 직권조치결과 공고 27호
-      date: '2019-10-22'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 상봉제1동
     dong_code: '07'
-    menu_no: '500611'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500611&dong=07
+    menu_no: '500610'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500610&dong=07
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 복지 사각지대 발굴
-      date: '2019-10-22'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 상봉제2동
-    dong_code: 08
-    menu_no: '500711'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500711&dong=08
+    dong_code: '08'
+    menu_no: '500710'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500710&dong=08
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 2019년 제 23회 경로의달 행사 개최 안내
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 중화제1동
-    dong_code: 09
-    menu_no: '500811'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500811&dong=09
+    dong_code: '09'
+    menu_no: '500810'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500810&dong=09
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 2019년 기초연금 미신청 대상을 위한 안내
-      date: '2019-10-15'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 중화제2동
     dong_code: '10'
-    menu_no: '500911'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=500911&dong=10
+    menu_no: '500910'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=500910&dong=10
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 「중랑구 거리가게 상생정책위원회」주민대표 위원 모집계획
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 묵제1동
     dong_code: '11'
-    menu_no: '501011'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501011&dong=11
+    menu_no: '501010'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501010&dong=11
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 새마을부녀회 사랑의 김장 나누기 행사 개최
-      date: '2019-11-18'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 묵제2동
     dong_code: '12'
-    menu_no: '501111'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501111&dong=12
+    menu_no: '501110'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501110&dong=12
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 거주불명등록자 행정상 관리주소 이전 공고문(2차)
-      date: '2019-10-16'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 망우본동
     dong_code: '13'
-    menu_no: '501211'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501211&dong=13
+    menu_no: '501210'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501210&dong=13
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 주민등록신고 불이행자 직권조치결과 공고
-      date: '2019-10-22'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 망우제3동
     dong_code: '14'
-    menu_no: '501311'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501311&dong=14
+    menu_no: '501310'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501310&dong=14
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 신규주민등록증 발급 공고 (2002.9월생)
-      date: '2019-10-07'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 신내1동
     dong_code: '15'
-    menu_no: '501411'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501411&dong=15
+    menu_no: '501410'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501410&dong=15
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 복지사각지대 발굴 및 지원
-      date: '2019-10-21'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
   - dong: 신내2동
     dong_code: '16'
-    menu_no: '501511'
-    list_url: http://dong.jungnang.seoul.kr/dong/bbs/list/B0000262.do?menuNo=501511&dong=16
+    menu_no: '501510'
+    list_url: https://www.jungnang.go.kr/dong/bbs/list/B0000262.do?menuNo=501510&dong=16
+    page_unit: 10
     board: 우리동소식
-    verified_latest:
-      title: 2019년도 4분기 거주불명등록자 행정상 관리주소 이전공고(1차)
-      date: '2019-10-07'
-      note: 2025-08-05 스냅샷 기준(2019년 글). 라이브 미확인.
-  status: pending_live_fill
-  pending_reason: 목록 URL(동별 우리동소식 B0000262)은 2025-08-05 Wayback 스냅샷으로 확인됐으나 소식은 2019년
-    글이라 최신이 아니다. 라이브 브라우저로 목록 1페이지 최신 10건을 읽어 채워야 한다. 파서 초안은 work/jungnang/parser_note.md에만
-    있고 실측 HTML 검증 전에는 fetch.py에 연결하지 않는다.
-
-excluded:
 - gu: 서울 강서구
-  status: excluded_board_unconfirmed
-  reason: 동 게시판(목록 URL)을 확인할 수 없어 동별 소식을 수집하지 않았다. 구청 메인 페이지의 '우리동 소식' 위젯 데이터 출처를 정적 파일에서 찾지 못했다. 2026-11-20 재확인에서도 직접 가져오기(curl HTTP 000)·browser.open(101일 된 캐시 복사본만 반환)·동 페이지 네트워크 오류로 같은 지점에서 막혔다. 마곡 통합신청사 이전 중이고 2026-11-05 서버 이관 중단 안내가 있어 이관 완료 후 재확인이 필요하다. 강서 자치회관 게시판은 프로그램 안내 위주라 이번 작업 대상이 아니다.
-  next_step: 라이브 브라우저로 구청 메인 페이지를 열어 '우리동 소식' 위젯의 네트워크 요청(데이터 endpoint)을 확인하거나, 동별 센터 게시판 URL을 구청 사이트 검색·사이트맵에서 찾는다. 서울시 열린데이터광장의
-    강서구 동 단위 데이터셋 유무도 재확인한다. 정부24 지자체 소식은 공고·고시 위주라 보조용으로만 기록한다.
-  dongs_confirmed:
-  - 가양1동
-  - 가양2동
-  - 가양3동
-  - 공항동
-  - 등촌1동
-  - 등촌2동
-  - 등촌3동
-  - 발산1동
-  - 방화1동
-  - 방화2동
-  - 방화3동
-  - 염창동
-  - 우장산동
-  - 화곡1동
-  - 화곡2동
-  - 화곡3동
-  - 화곡4동
-  - 화곡6동
-  - 화곡8동
-  - 화곡본동
+  board: 우리동 소식
+  direct_fetch: blocked
+  direct_fetch_note: 이 서버에서 gangseo.seoul.kr로 직접 가져오면 빈 응답으로 끊긴다(curl 52 Empty reply, https/http 모두). 라이브 브라우저 경유가 필요하다.
+  list_url_pattern: https://www.gangseo.seoul.kr/{gs_code}?srchStdg={stdg}
+  detail_url_pattern: https://www.gangseo.seoul.kr/{gs_code}/{숫자id}?srchCtgry=&srchStdg={stdg}
+  live_check_2026_11_23: 2026-11-23 11:20~11:28 KST 라이브 브라우저로 20개 동 '우리동 소식' 목록을 모두 라이브로 읽었다. 화곡5동·화곡7동은 없고 화곡본동이 있다. 동별 최신 10건씩 소식 182건을 채웠다(화곡1동·화곡4동은 최신 1건씩만 확인돼 나머지 9건씩 총 18건 미포함). 2026-11-23 전체 실행(fetch.py)에서 라이브로 화곡1·4동 18건을 채워 200건 완성.
+  notices_total: 200
+  note: 2026-11-23 전체 실행 기준 200건 중 상세 URL 197건, 목록 URL 3건(공항동·등촌2동·화곡2동 각 1건, 상세 id 미확인). 등촌2동은 첫 페이지 상단에 번호 없는 공지 2건이 먼저 노출되고, 여러 동에 [전체] 구청 공통 공지가 반복 노출된다. 목록 HTML 구조는 아직 실측되지 않아 fetch.py parse_gangseo는 초안이다.
+  dongs:
+  - dong: 가양1동
+    gs_code: gs100206
+    stdg: STDG_1
+    list_url: https://www.gangseo.seoul.kr/gs100206?srchStdg=STDG_1
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2128
+    verified_latest:
+      title: "[가양1동]찾아가는 재활기구 무상대여 사업 안내"
+      date: '2026-11-20'
+  - dong: 가양2동
+    gs_code: gs100306
+    stdg: STDG_2
+    list_url: https://www.gangseo.seoul.kr/gs100306?srchStdg=STDG_2
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2105
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 가양3동
+    gs_code: gs100406
+    stdg: STDG_3
+    list_url: https://www.gangseo.seoul.kr/gs100406?srchStdg=STDG_3
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2179
+    verified_latest:
+      title: "[가양3동]강서구 구정소식 문자알림 서비스 신청 안내"
+      date: '2026-11-16'
+  - dong: 공항동
+    gs_code: gs100506
+    stdg: STDG_4
+    list_url: https://www.gangseo.seoul.kr/gs100506?srchStdg=STDG_4
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2180
+    verified_latest:
+      title: "[공항동][제1012호] 주간 강서까치뉴스"
+      date: '2026-11-23'
+  - dong: 등촌1동
+    gs_code: gs100606
+    stdg: STDG_5
+    list_url: https://www.gangseo.seoul.kr/gs100606?srchStdg=STDG_5
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2101
+    verified_latest:
+      title: "[등촌1동]2027년 상반기 동행일자리 사업 참여자 모집"
+      date: '2026-11-22'
+  - dong: 등촌2동
+    gs_code: gs100706
+    stdg: STDG_6
+    list_url: https://www.gangseo.seoul.kr/gs100706?srchStdg=STDG_6
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2107
+    verified_latest:
+      title: "[공지]2026년 하반기 자치회관 프로그램 설문조사(수요조사)"
+      date: '2026-11-18'
+  - dong: 등촌3동
+    gs_code: gs100806
+    stdg: STDG_7
+    list_url: https://www.gangseo.seoul.kr/gs100806?srchStdg=STDG_7
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2135
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 발산1동
+    gs_code: gs100906
+    stdg: STDG_8
+    list_url: https://www.gangseo.seoul.kr/gs100906?srchStdg=STDG_8
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2154
+    verified_latest:
+      title: "[발산1동]저소득 취약계층 디딤씨앗통장 개설업무"
+      date: '2026-11-17'
+  - dong: 방화1동
+    gs_code: gs101006
+    stdg: STDG_9
+    list_url: https://www.gangseo.seoul.kr/gs101006?srchStdg=STDG_9
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2114
+    verified_latest:
+      title: "[방화1동]방화제1동 민방위 대피시설 안내 (2026. 10. 31. 기준)"
+      date: '2026-11-20'
+  - dong: 방화2동
+    gs_code: gs101106
+    stdg: STDG_10
+    list_url: https://www.gangseo.seoul.kr/gs101106?srchStdg=STDG_10
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2188
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 방화3동
+    gs_code: gs101206
+    stdg: STDG_11
+    list_url: https://www.gangseo.seoul.kr/gs101206?srchStdg=STDG_11
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2145
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 염창동
+    gs_code: gs101406
+    stdg: STDG_12
+    list_url: https://www.gangseo.seoul.kr/gs101406?srchStdg=STDG_12
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2147
+    verified_latest:
+      title: "[염창동](SPP-2611-0929050)화환을 고의적으로 버리고감"
+      date: '2026-11-16'
+  - dong: 우장산동
+    gs_code: gs101306
+    stdg: STDG_13
+    list_url: https://www.gangseo.seoul.kr/gs101306?srchStdg=STDG_13
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2230
+    verified_latest:
+      title: "[우장산동][제1012호] 주간 강서까치뉴스"
+      date: '2026-11-23'
+  - dong: 화곡1동
+    gs_code: gs101606
+    stdg: STDG_14
+    list_url: https://www.gangseo.seoul.kr/gs101606?srchStdg=STDG_14
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2178
+    verified_latest:
+      title: "[화곡1동][제1012호] 주간 강서까치뉴스"
+      date: '2026-11-23'
+  - dong: 화곡2동
+    gs_code: gs101706
+    stdg: STDG_15
+    list_url: https://www.gangseo.seoul.kr/gs101706?srchStdg=STDG_15
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2222
+    verified_latest:
+      title: "[화곡2동]화곡2동 마을 공동우산 대여 사업 안내"
+      date: '2026-11-23'
+  - dong: 화곡3동
+    gs_code: gs101806
+    stdg: STDG_16
+    list_url: https://www.gangseo.seoul.kr/gs101806?srchStdg=STDG_16
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2142
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 화곡4동
+    gs_code: gs101906
+    stdg: STDG_17
+    list_url: https://www.gangseo.seoul.kr/gs101906?srchStdg=STDG_17
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2198
+    verified_latest:
+      title: "[화곡4동][제1012호]주간강서까치뉴스"
+      date: '2026-11-23'
+  - dong: 화곡6동
+    gs_code: gs102006
+    stdg: STDG_18
+    list_url: https://www.gangseo.seoul.kr/gs102006?srchStdg=STDG_18
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2311
+    verified_latest:
+      title: "[화곡6동] [제1012호] 주간 강서까치뉴스"
+      date: '2026-11-22'
+  - dong: 화곡8동
+    gs_code: gs102106
+    stdg: STDG_19
+    list_url: https://www.gangseo.seoul.kr/gs102106?srchStdg=STDG_19
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2126
+    verified_latest:
+      title: "[전체]2026년 개인택시 비조합원 환경관리 실태 점검 안내"
+      date: '2026-11-16'
+  - dong: 화곡본동
+    gs_code: gs101506
+    stdg: STDG_20
+    list_url: https://www.gangseo.seoul.kr/gs101506?srchStdg=STDG_20
+    page_unit: 10
+    board: 우리동 소식
+    total_posts: 2089
+    verified_latest:
+      title: "[화곡본동]찾아가는 재활기구 무상대여 사업 안내"
+      date: '2026-11-17'
+- gu: 서울 종로구
+  board: 동주민센터소식
+  direct_fetch: blocked
+  direct_fetch_note: 이 서버에서 jongno.go.kr로 직접 가져오면 빈 응답으로 끊긴다(curl 52 Empty reply, 2026-11-23 확인). 브라우저 경유가 필요하다.
+  bbs_id: BBSMSTR_000000000911
+  menu_no: 400222
+  list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+  detail_url_pattern: https://www.jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222&nttId=<nttId>
+  dong_split: dept_column
+  dong_split_note: 통합 게시판 1개 + 담당부서 열로 동을 구분하는 노원구형 구조이다. 담당부서 표기 매핑 17개 동 전부 2026-11-23 라이브 브라우저로 확인됐다(종로1·2·3·4가동→종로1.2.3.4가동, 종로5·6가동→종로5.6가동, 창신제1동→창신1동, 창신제2동→창신2동, 창신제3동→창신3동, 숭인제1동→숭인1동, 숭인제2동→숭인2동). 제목 링크는 javascript:viewMove('nttId')이고 상세 URL은 selectBoardArticle.do?nttId=... 이다. 목록 번호(31063 등)는 nttId가 아니다. 페이지 이동은 javascript:fn_egov_link_page(N) 폼 전송 방식이라 URL 파라미터로 페이지를 넘길 수 없다.
+  list_columns: 번호 | 제목 | 구분(공지/행사) | 첨부파일 | 담당부서 | 등록일(YYYY년MM월DD일) | 조회수
+  live_check_2026_11_23: 2026-11-23 11:07~11:20 KST 라이브 브라우저로 8개 동 최신 10건씩 소식 80건을 채웠다(전부 nttId 상세 URL). 11:20~11:29 KST 나머지 9개 동 최신 10건씩 90건을 추가 확인해 17개 동 170건 완성.
+  notices_total: 170
+  completed_note: 2026-11-23 9개 동 90건 추가 병합으로 17개 동 170건 완성. 2026-11-23 전체 실행(fetch.py)에서 라이브 17개 동 전부 10건씩 확인됨.
+  dongs:
+  - dong: 청운효자동
+    dept: 청운효자동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 주민등록 신고의무 지연자 직권조치 결과 통지 반송에 따른 공고
+      date: '2026-12-08'
+  - dong: 사직동
+    dept: 사직동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 2027년 1분기(1~3월) 사직동 자치회관 프로그램 신청 안내
+      date: '2026-12-09'
+  - dong: 삼청동
+    dept: 삼청동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "2026년 주민등록 사실조사에 따른 장기 거주불명자 최고공고"
+      date: '2026-11-18'
+  - dong: 부암동
+    dept: 부암동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "2026년 장기거주불명자 주민등록 직권말소 조치 공고"
+      date: '2026-11-20'
+  - dong: 평창동
+    dept: 평창동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 평창동 자치회관 프로그램(스포츠댄스) 강사 공개 모집 공고
+      date: '2026-12-08'
+  - dong: 무악동
+    dept: 무악동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 겨울 스포츠 안전수칙!
+      date: '2026-12-01'
+  - dong: 교남동
+    dept: 교남동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 주민등록 신고 지연자에 대한 최고 공고
+      date: '2026-11-26'
+  - dong: 가회동
+    dept: 가회동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 가회동 자치회관 자치프로그램 안내
+      date: '2026-11-20'
+  - dong: 종로1·2·3·4가동
+    dept: 종로1.2.3.4가동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "거주불명등록자 행정상 관리 주소 이전 공고(1차)"
+      date: '2026-11-18'
+  - dong: 종로5·6가동
+    dept: 종로5.6가동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "2026년 주민등록 사실조사 무단전출자 신고의무 지연자에 대한 최고공고"
+      date: '2026-11-20'
+  - dong: 이화동
+    dept: 이화동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 2026년 12월 안전점검의 날 홍보
+      date: '2026-12-09'
+  - dong: 혜화동
+    dept: 혜화동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "2026년 민방위 사이버교육 통지서 반송에 따른 공시송달 공고"
+      date: '2026-11-17'
+  - dong: 창신제1동
+    dept: 창신1동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 최고공고(최O수)
+      date: '2026-12-07'
+  - dong: 창신제2동
+    dept: 창신2동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "창신제2동 제9통장 공개모집 공고"
+      date: '2026-11-23'
+  - dong: 창신제3동
+    dept: 창신3동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "창신제3동 10통장 공개모집 공고"
+      date: '2026-09-07'
+  - dong: 숭인제1동
+    dept: 숭인1동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: "「2026 주민등록 사실조사」에 따른 무단전출자 최고공고"
+      date: '2026-11-16'
+  - dong: 숭인제2동
+    dept: 숭인2동
+    list_url: https://www.jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000911&menuNo=400222&menuId=400222
+    page_unit: 10
+    board: 동주민센터소식
+    verified_latest:
+      title: 장기 거주불명자 직권조치 결과 공고
+      date: '2026-12-03'
+- gu: 경기 수원시 권선구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: 동별 bbsplus 보드 12개(tbl_bbs_dong_* 계열). 통합 게시판이 아니라 동별 보드이고 보드 코드가 불규칙이라 하드코딩했다(2026-12-03 라이브 검증, 2026-12-10 수집 12개 동 120건).
+  dongs:
+  - dong: 세류1동
+    code: tbl_bbs_dong_seryu1
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_seryu1&skin_div=no&dong=세류1동
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 거주불명등록자 행정상 관리주소 이전 공고(2차)
+      date: '2026-12-01'
+    note: 목록 제목이 '...'으로 잘린 글은 상세 페이지 <title>에서 전체 제목을 채운다. 세류1·2·3동만 &dong=세류N동 파라미터가 필요하다.
+  - dong: 세류2동
+    code: tbl_bbs_seryu2
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_seryu2&skin_div=no&dong=세류2동
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: '[2026년 장애인연금 신청 안내]'
+      date: '2026-12-07'
+    note: 목록 제목이 '...'으로 잘린 글은 상세 페이지 <title>에서 전체 제목을 채운다. 세류1·2·3동만 &dong=세류N동 파라미터가 필요하다.
+  - dong: 세류3동
+    code: tbl_bbs_seryu3
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_seryu3&skin_div=no&dong=세류3동
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 본인서명사실확인제도 활성화 홍보
+      date: '2026-11-26'
+    note: 목록 제목이 '...'으로 잘린 글은 상세 페이지 <title>에서 전체 제목을 채운다. 세류1·2·3동만 &dong=세류N동 파라미터가 필요하다.
+  - dong: 평동
+    code: tbl_bbs_dong_pyeong
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_pyeong&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: '[평동] 서울식품공업(주), 지역 복지시설에 쌀 23포 후원'
+      date: '2026-12-10'
+  - dong: 서둔동
+    code: tbl_bbs_dong_seodun
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_seodun&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록증 발급 촉구 공고(2008년 12월생)
+      date: '2026-12-04'
+  - dong: 구운동
+    code: tbl_bbs_dong_guun
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_guun&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 기관추천 특별공급 고양창릉 S-2블록안내(다문화가족)
+      date: '2026-12-09'
+  - dong: 호매실동
+    code: tbl_bbs_dong_gumho
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_gumho&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 인천 [송도 대광로제비앙 모아엘카] 기관추천 장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 권선1동
+    code: tbl_bbs_dong_gwonseon1
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_gwonseon1&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 기초생활수급 기준 중위소득 안내
+      date: '2026-11-28'
+  - dong: 권선2동
+    code: tbl_bbs_dong_gwonseon2
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_gwonseon2&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 권선2동 통장(42통) 공개모집 공고
+      date: '2026-12-07'
+  - dong: 곡선동
+    code: tbl_bbs_dong_gokseon
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_gokseon&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 신규 주민등록증 발급통지서 반송자 공고(2000년 11월생)
+      date: '2026-11-30'
+  - dong: 입북동
+    code: tbl_bbs_dong_ipbuk
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_ipbuk&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: '[GH 매입임대주택 예비 입주자 모집 안내]'
+      date: '2026-12-01'
+  - dong: 금곡동
+    code: tbl_bbs_dong_geumgok
+    list_url: https://ksun.suwon.go.kr/bbsplus/lst.asp?mnuflag=&code=tbl_bbs_dong_geumgok&skin_div=no
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 수원새빛돌봄 초등 저학년 등하교 동행돌봄 서비스 안내
+      date: '2026-11-24'
+- gu: 경기 수원시 영통구
+  board: 동소식
+  direct_fetch: ok
+  note: 동별 bbsplus 보드 12개(tbl_bbs_sub<NN>0301 + dong_nm 매핑). 구청 메인 메뉴 링크에서 코드표 직접 추출(2026-12-10 실측, 2026-12-10 수집 12개 동 120건). 목록 제목이 '...'으로 잘린 글은 상세 페이지 <title>에서 전체 제목을 채운다.
+  dongs:
+  - dong: 매탄1동
+    code: tbl_bbs_sub080301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub080301&dong_gubun=Y&dong_div=1&dong_nm=1&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 장애인연금 신청 안내
+      date: '2026-12-09'
+  - dong: 매탄2동
+    code: tbl_bbs_sub090301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub090301&dong_gubun=Y&dong_div=1&dong_nm=2&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 다문화가족 대상 고양창릉 S-2블록 공공분양주택 특별공급 안내
+      date: '2026-12-08'
+  - dong: 매탄3동
+    code: tbl_bbs_sub100301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub100301&dong_gubun=Y&dong_div=1&dong_nm=3&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 「고양창릉 S-2블록」공공분양주택 기관추천 특별공급 대상자 신청 안내(다문화가족)
+      date: '2026-12-10'
+    note: 상세 페이지 <title>은 동명과 제목을 붙여 놓는다('매탄3동「고양창릉...」'). 동명을 떼고 저장한다.
+  - dong: 매탄4동
+    code: tbl_bbs_sub110301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub110301&dong_gubun=Y&dong_div=1&dong_nm=4&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 도시가스 캐시백 신청 안내
+      date: '2026-12-04'
+  - dong: 원천동
+    code: tbl_bbs_sub120301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub120301&dong_gubun=Y&dong_div=1&dong_nm=5&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 수원당수 B-3블록 장애인 특별공급 안내
+      date: '2026-12-03'
+  - dong: 영통1동
+    code: tbl_bbs_sub140301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub140301&dong_gubun=Y&dong_div=1&dong_nm=6&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027년 기준중위소득 인상 관련 안내
+      date: '2026-11-27'
+    note: 상세 페이지 <title>은 동명과 제목을 붙여 놓는다('매탄3동「고양창릉...」'). 동명을 떼고 저장한다.
+  - dong: 영통2동
+    code: tbl_bbs_sub150301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub150301&dong_gubun=Y&dong_div=1&dong_nm=7&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 겨울방학 대비 아동급식 지원 대상자 집중 발굴
+      date: '2026-12-03'
+  - dong: 영통3동
+    code: tbl_bbs_sub190301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub190301&dong_gubun=Y&dong_div=1&dong_nm=8&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027년 기준중위소득 6.70% 인상(4인가구 기준)
+      date: '2026-11-17'
+  - dong: 망포1동
+    code: tbl_bbs_sub200301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub200301&dong_gubun=Y&dong_div=1&dong_nm=9&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년도 겨울방학 중 급식지원 신청 안내
+      date: '2026-12-06'
+  - dong: 망포2동
+    code: tbl_bbs_sub160301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub160301&dong_gubun=Y&dong_div=1&dong_nm=10&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 수원새빛돌봄「초등 저학년 등하교 동행돌봄」서비스 안내
+      date: '2026-11-26'
+    note: 상세 페이지 <title>은 동명과 제목을 붙여 놓는다('매탄3동「고양창릉...」'). 동명을 떼고 저장한다.
+  - dong: 광교1동
+    code: tbl_bbs_sub170301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub170301&dong_gubun=Y&dong_div=1&dong_nm=11&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026 장애인 이동용 보조기기 수리 지원 사업안내
+      date: '2026-11-17'
+  - dong: 광교2동
+    code: tbl_bbs_sub180301
+    list_url: https://yt.suwon.go.kr/_bbsplus/list.asp?code=tbl_bbs_sub180301&dong_gubun=Y&dong_div=1&dong_nm=12&dong_cn=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027년 기준 중위소득 인상 안내
+      date: '2026-12-01'
+- gu: 인천 미추홀구
+  board: 동네소식
+  direct_fetch: blocked
+  note: 공용 board_78 + dept_sq 287~314(21개 동). dept_sq가 없으면 기본 동 목록이 나온다. 2026-12-03 라이브 검증 완료했으나 2026-12-10 수집 시점 사이트가 빈 응답이라 21개 동 0건.
+  dongs:
+  - dong: 숭의1.3동
+    dept_sq: 287
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=287
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 숭의2동
+    dept_sq: 288
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=288
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 숭의4동
+    dept_sq: 289
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=289
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 용현2동
+    dept_sq: 290
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=290
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 용현3동
+    dept_sq: 291
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=291
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 용현5동
+    dept_sq: 292
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=292
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 학익1동
+    dept_sq: 293
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=293
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 도화1동
+    dept_sq: 294
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=294
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 도화2.3동
+    dept_sq: 295
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=295
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안1동
+    dept_sq: 296
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=296
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안2동
+    dept_sq: 297
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=297
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안3동
+    dept_sq: 298
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=298
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안4동
+    dept_sq: 299
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=299
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안5동
+    dept_sq: 300
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=300
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안6동
+    dept_sq: 301
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=301
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안7동
+    dept_sq: 302
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=302
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 주안8동
+    dept_sq: 303
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=303
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 관교동
+    dept_sq: 304
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=304
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 문학동
+    dept_sq: 305
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=305
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 용현1.4동
+    dept_sq: 313
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=313
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+  - dong: 학익2동
+    dept_sq: 314
+    list_url: https://www.michuhol.go.kr/dongoffice/board/list.do?board_code=board_78&dept_sq=314
+    page_unit: 10
+    board: 동네소식
+    verified_latest: null
+    note: 2026-12-10 수집 시점 www.michuhol.go.kr이 빈 응답(HTTP 000)이라 0건. 파서·레지스트리는 2026-12-03 라이브 검증 보고서 기준 연결. 사이트 복구 시 재수집해야 한다. 미추홀 파서는 실측 HTML로 검증되지 않았다.
+- gu: 인천 서해구
+  board: 동소식
+  direct_fetch: ok
+  note: bbsMsgList.do + bcd=dongnotice(16개 동). 목록 상단 [공지] 고정행(구청 공통 공고, 전 동 반복)은 제외하고 pgno=1~2를 합쳐 10건을 채운다. 당일 글은 날짜 대신 'HH:MM:SS' 시각만 표시돼 수집일로 채운다(가좌4동 실측, 2026-12-10 수집 16개 동 160건).
+  dongs:
+  - dong: 청라1동
+    dong_code: cheongna1
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=cheongna1&bcd=dongnotice&dong=cheongna1&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 직권조치 결과 공고
+      date: '2026-12-10'
+  - dong: 청라2동
+    dong_code: cheongna2
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=cheongna2&bcd=dongnotice&dong=cheongna2&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 최고공고
+      date: '2026-12-09'
+  - dong: 청라3동
+    dong_code: cheongna3
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=cheongna3&bcd=dongnotice&dong=cheongna3&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 (검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 가정1동
+    dong_code: gajeong1
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajeong1&bcd=dongnotice&dong=gajeong1&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 찾아가는 마을세무사 세무상담실 운영 안내
+      date: '2026-12-03'
+  - dong: 가정2동
+    dong_code: gajeong2
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajeong2&bcd=dongnotice&dong=gajeong2&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026 풍수해보험 안내
+      date: '2026-12-07'
+  - dong: 가정3동
+    dong_code: gajeong3
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajeong3&bcd=dongnotice&dong=gajeong3&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 「인천광역시 서해구 구민고충처리위원회」 위원 공개모집
+      date: '2026-12-04'
+  - dong: 가좌1동
+    dong_code: gajwa1
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajwa1&bcd=dongnotice&dong=gajwa1&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 의료·요양 통합돌봄 안내
+      date: '2026-12-10'
+  - dong: 가좌2동
+    dong_code: gajwa2
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajwa2&bcd=dongnotice&dong=gajwa2&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 제8차 미세먼지 계절관리제 홍보
+      date: '2026-12-03'
+  - dong: 가좌3동
+    dong_code: gajwa3
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajwa3&bcd=dongnotice&dong=gajwa3&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 장기거주불명자 주민등록 직권말소 공고
+      date: '2026-12-04'
+  - dong: 가좌4동
+    dong_code: gajwa4
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gajwa4&bcd=dongnotice&dong=gajwa4&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 기관추천대상 안내 (검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 검암경서동
+    dong_code: gumam
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=gumam&bcd=dongnotice&dong=gumam&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 최고 공고
+      date: '2026-12-10'
+  - dong: 석남1동
+    dong_code: seoknam1
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=seoknam1&bcd=dongnotice&dong=seoknam1&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 직권조치 결과 공고
+      date: '2026-12-03'
+  - dong: 석남2동
+    dong_code: seoknam2
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=seoknam2&bcd=dongnotice&dong=seoknam2&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 거주불명등록자 행정상 관리주소 이전 직권조치 결과 공고
+      date: '2026-12-09'
+  - dong: 석남3동
+    dong_code: seoknam3
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=seoknam3&bcd=dongnotice&dong=seoknam3&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 무단전출자의 최고장 반송에 따른 최고공고
+      date: '2026-12-10'
+  - dong: 신현원창동
+    dong_code: sinhyeon
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=sinhyeon&bcd=dongnotice&dong=sinhyeon&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 그냥 드림 사업 안내
+      date: '2026-10-30'
+  - dong: 연희동
+    dong_code: yoenhi
+    list_url: https://www.seohae.go.kr/open_content/dong/bbs/bbsMsgList.do?cate1=yoenhi&bcd=dongnotice&dong=yoenhi&pgno=1
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양) 장애인특별공급 기관추천(구리갈매역세권 우미 린 더 시그니처)
+      date: '2026-12-09'
+- gu: 경기 용인시 기흥구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: 동별 dong_XX03.asp(15개 동). 간헐적 548B 오류 페이지('일시적인 오류가 발생하였습니다', HTTP 200)라 최대 3회 재시도한다. 목록 제목이 '...'으로 잘린 글은 상세 페이지 <div class="title">에서 전체 제목을 채운다(2026-12-10 수집 15개 동 150건).
+  dongs:
+  - dong: 신갈동
+    dong_code: '01'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0103.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 영덕1동
+    dong_code: '02'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0203.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: '[홍보] 장애인 보도(점자블록) 이용방해 금지 및 과태료 부과 관련 홍보'
+      date: '2026-12-10'
+  - dong: 구갈동
+    dong_code: '03'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0303.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 상갈동
+    dong_code: '04'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0403.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 상갈동 행정복지센터 청사 청소 기간제근로자 채용 공고
+      date: '2026-12-08'
+  - dong: 기흥동
+    dong_code: '05'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0503.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 서농동
+    dong_code: '06'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0603.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록 최고 공고(이O민 외 1)
+      date: '2026-12-03'
+  - dong: 구성동
+    dong_code: '07'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0703.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 【 아동급식지원 플랫폼 나비얌 오픈 안내 】
+      date: '2026-12-09'
+  - dong: 마북동
+    dong_code: 08
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0803.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 2차「GH 매입임대주택 예비입주자 모집」공고
+      date: '2026-12-01'
+  - dong: 동백2동
+    dong_code: 09
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_0903.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 ‘든든용인’ 의료·요양 통합돌봄 돌봄파트너 모집 안내
+      date: '2026-12-10'
+  - dong: 상하동
+    dong_code: '10'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1003.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록 무단전출자 최고장 반송에 따른 최고 공고(남○진)
+      date: '2026-12-09'
+  - dong: 보정동
+    dong_code: '11'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1103.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 보정동 12월소식지(1) 및 통장협의회 회의자료
+      date: '2026-12-07'
+  - dong: 영덕2동
+    dong_code: '12'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1203.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 「2026 정신건강 심리상담 바우처사업」신규 신청 접수 재개 안내
+      date: '2026-12-10'
+  - dong: 보라동
+    dong_code: '13'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1303.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 동백1동
+    dong_code: '14'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1403.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양창릉 S-2블록 공공분양주택 기관추천 특별공급(다문화가족) 안내
+      date: '2026-12-06'
+  - dong: 동백3동
+    dong_code: '15'
+    list_url: https://www.giheunggu.go.kr/_lmth/06_dong/dong_1503.asp
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+- gu: 경기 용인시 수지구
+  board: 동소식
+  direct_fetch: ok
+  note: 동별 06centerXX03.asp(11개 동, EUC-KR). 작성자 열 필터 필수(풍덕천1동 페이지 15건 중 8건만 자가 글). 고정 공지 1건 제외(2026-12-10 수집 11개 동 108건 — 상현3동은 수집 중 1회 끊겼다가 재시도 성공).
+  dongs:
+  - dong: 풍덕천1동
+    dong_code: '01'
+    list_url: https://www.sujigu.go.kr/lmth/06center0103.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+    note: 페이지에 타동 글이 섞여 있어 작성자 열이 해당 동인 행만 취한다. 2025-03-20 고정 공지('기관추천 장애인 특별공급 안내 (모바일 알림신청 가능)')는 제외한다.
+  - dong: 풍덕천2동
+    dong_code: '02'
+    list_url: https://www.sujigu.go.kr/lmth/06center0203.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 풍덕천2동 통장모집공고(7, 12, 38통)
+      date: '2026-12-08'
+  - dong: 신봉동
+    dong_code: '03'
+    list_url: https://www.sujigu.go.kr/lmth/06center0303.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년 정신건강 심리상담 바우처 사업 신청 접수 재개 안내
+      date: '2026-12-08'
+  - dong: 죽전1동
+    dong_code: '04'
+    list_url: https://www.sujigu.go.kr/lmth/06center0403.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 신규주민등록증 발급통지서 반송공고 (2009년 11월생)
+      date: '2026-12-10'
+  - dong: 죽전2동
+    dong_code: '05'
+    list_url: https://www.sujigu.go.kr/lmth/06center0503.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 주민등록 사실조사에 따른 장기 거주불명자 최고 공고
+      date: '2026-12-10'
+  - dong: 동천동
+    dong_code: '06'
+    list_url: https://www.sujigu.go.kr/lmth/06center0603.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 상현1동
+    dong_code: '07'
+    list_url: https://www.sujigu.go.kr/lmth/06center0703.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026 정신건강 심리상담 바우처사업 신규 신청 접수 재개 안내
+      date: '2026-12-08'
+  - dong: 상현2동
+    dong_code: 08
+    list_url: https://www.sujigu.go.kr/lmth/06center0803.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 성복동
+    dong_code: 09
+    list_url: https://www.sujigu.go.kr/lmth/06center0903.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 죽전3동
+    dong_code: '10'
+    list_url: https://www.sujigu.go.kr/lmth/06center1003.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년 <정신건강 심리상담 바우처사업> 재개 안내
+      date: '2026-12-08'
+  - dong: 상현3동
+    dong_code: '11'
+    list_url: https://www.sujigu.go.kr/lmth/06center1103.asp
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양창릉 S-2블록 공공분양주택 기관추천 특별공급(다문화가족)
+      date: '2026-12-07'
+pending:
 - gu: 서울 용산구
-  status: excluded_list_url_unverified
-  reason: 16개 행정동은 공식 출처로 대조 완료했고 동별 서브사이트 패턴(/site/dc/index.jsp?sitecdv=)과 7개 동의
-    sitecdv를 확인했으나, 서브사이트 안의 동별 게시판 목록 URL을 확인할 수 없어 동 소식 0건으로 제외한다. yongsan.go.kr은
-    이 서버 직접 가져오기와 browser.open fetch가 둘 다 실패해 목록 자체를 가져올 수 없었다(이전 기록의 '직접 가져오기 끊김,
-    스냅샷 66일 전'과 동일하게 재확인됨). B0000041 게시판은 구청 공지 게시판으로 확인돼 동 소식 경로가 아니다. 2026-11-20 재확인 결과, 확인된 sitecdv 7곳 서브사이트·구청 메인·B0000041 목록 전부 직접 가져오기 HTTP 000(서버 측 IP/대역 차단으로 보임), browser.open도 실패. 나머지 9개 동 sitecdv는 검색에서 나오지 않았다.
-  next_step: 라이브 브라우저로 동 서브사이트(확인된 sitecdv 7곳부터)를 열어 '우리동 소식/공지사항' 게시판의 목록 URL·목록
-    구조(제목 링크 형태)·직접 가져오기 가능 여부를 확인한다. 게시판 URL이 확인되면 yongsan_parser.py의 parse_yongsan_dong_list를
-    실측 HTML로 검증하고, 나머지 9개 동의 sitecdv도 구청 동 목록 페이지에서 확인한다.
-  administrative_dongs: 16
-  administrative_dong_list:
-  - 후암동
-  - 용산2가동
-  - 남영동
-  - 청파동
-  - 원효로제1동
-  - 원효로제2동
-  - 효창동
-  - 용문동
-  - 한강로동
-  - 이촌제1동
-  - 이촌제2동
-  - 이태원제1동
-  - 이태원제2동
-  - 한남동
-  - 서빙고동
-  - 보광동
+  board: 새소식
+  board_menu: 우리동소식
+  bbs_id: B0000126
+  direct_fetch: blocked
+  direct_fetch_note: 이 서버에서 yongsan.go.kr로 직접 가져오면 HTTP 000으로 끊긴다(서버 측 IP/대역 차단으로 보임).
+    2026-11-20 재확인에서도 동 목록 URL·서브사이트·구청 메인 전부 HTTP 000이었다. browser.open은 라이브 페이지를
+    주지 않고 66~73일 전 크롤 스냅샷만 반환한다.
+  dong_cd_rule: dongCd는 01~16 순번이다. 후암동=01, 용산2가동=02, 남영동=03, 청파동=04, 원효로제1동=05,
+    원효로제2동=06, 효창동=07, 용문동=08, 한강로동=09, 이촌제1동=10, 이촌제2동=11, 이태원제1동=12,
+    이태원제2동=13, 한남동=14, 서빙고동=15, 보광동=16. 16개 전원의 dongCd를 색인된 yongsan.go.kr URL로
+    확인했다(추측 아님).
+  list_url_pattern: http(s)://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=<NN>&menuNo=600<NN><suffix>
+  menu_no_note: 새소식 메뉴는 동마다 접미사 09 또는 11 두 가지로 관측된다. 남영동 목록 600309와 상세 600311,
+    청파동 목록 600409와 상세 600411이 그 예이다. 두 메뉴 모두 같은 B0000126 게시판을 렌더링한다(총 건수 일치로
+    확인). 라이브 브라우저에서 동 사이트 '새소식' 메뉴가 실제로 어떤 menuNo를 쓰는지 대조가 필요하다.
+  list_structure: 목록은 테이블이다. 새소식 열은 번호 | 제목 | 첨부파일 | 작성일 | 조회수. 페이지당 10행.
+    제목 링크의 href 형태(정적 href/JS)는 텍스트 fetch에서 노출되지 않아 미확인이다.
+  other_boards: 고시/공고 B0000127(접미사 12), 행사/교육 B0000128(접미사 13), 포토앨범 B0000129(접미사 14).
+    B0000041은 구청 공지 게시판이라 동 소식 경로가 아니다.
+  sitecdv_note: 동별 서브사이트(/site/dc/index.jsp?sitecdv=) 7곳 확인(후암동 S0000455, 용산2가동 S0000456,
+    남영동 S0000403, 원효로제1동 S0000459, 이태원제1동 S0000406, 한강로동 S0000409, 청파동 S0000458).
+    수집에는 sitecdv가 더 이상 필요 없다(dongCd로 충분).
+  dongs:
+  - dong: 후암동
+    dong_cd: '01'
+    list_url: https://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=01&menuNo=600016
+    list_url_confirmed: true
+  - dong: 용산2가동
+    dong_cd: '02'
+    list_url: http://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=02&menuNo=600211
+    list_url_confirmed: true
+  - dong: 남영동
+    dong_cd: '03'
+    list_url: http://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=03&menuNo=600309
+    list_url_confirmed: true
+  - dong: 청파동
+    dong_cd: '04'
+    list_url: https://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=04&menuNo=600409
+    list_url_confirmed: true
+  - dong: 원효로제1동
+    dong_cd: '05'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 원효로제2동
+    dong_cd: '06'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 효창동
+    dong_cd: '07'
+    list_url: https://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=07&menuNo=600711
+    list_url_confirmed: true
+  - dong: 용문동
+    dong_cd: '08'
+    list_url: http://www.yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=08&menuNo=600811
+    list_url_confirmed: true
+  - dong: 한강로동
+    dong_cd: '09'
+    list_url: http://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=09&menuNo=600916
+    list_url_confirmed: true
+  - dong: 이촌제1동
+    dong_cd: '10'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 이촌제2동
+    dong_cd: '11'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 이태원제1동
+    dong_cd: '12'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 이태원제2동
+    dong_cd: '13'
+    list_url: null
+    note: 목록 URL 미확인. 동 사이트 '우리동소식 > 새소식' 메뉴 클릭으로 직접 확인해야 한다.
+  - dong: 한남동
+    dong_cd: '14'
+    list_url: https://www.yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=14&menuNo=601416
+    list_url_confirmed: true
+  - dong: 서빙고동
+    dong_cd: '15'
+    list_url: https://yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=15&menuNo=601516
+    list_url_confirmed: true
+  - dong: 보광동
+    dong_cd: '16'
+    list_url: http://market.yongsan.go.kr/dong/bbs/B0000126/list.do?dongCd=16&menuNo=601611
+    list_url_confirmed: true
+  status: pending_live_fill
+  pending_reason: 동 소식 게시판이 /site/dc/ 서브사이트 안이 아니라 /dong/bbs/B0000126(새소식)에 있음을
+    2026-11-20에 확인했다. 10개 동 목록 URL은 색인된 URL로 확정했고 dongCd 01~16 전원을 확인했다. 다만 라이브
+    최신 소식을 읽지 못했다(직접 가져오기 HTTP 000, browser.open은 66~73일 전 스냅샷만 반환). 라이브 브라우저로
+    확인된 목록 URL 10곳의 첫 페이지 상위 10건을 읽어 채워야 한다. 미확인 6개 동은 목록 URL부터 직접 확인해야 한다.
+excluded:
+- gu: 인천 부평구
+  board: 동소식
+  dongs: 22
+  reason: 2026-11-30 사전 조사에서 URL 패턴(bbsMsgList.do + bcd=dongnotice 계열)은 확인했으나 2026-12-03 라이브 검증에서 봇 검사 페이지(HTTP 200, 474B)가 나와 확인 불가했고, 2026-12-08에는 400 Request Blocked로 바뀌었다. 라이브 브라우저 경유 또는 다른 날 재시도가 필요하다. 이번 단계에서는 포함하지 않았다.
