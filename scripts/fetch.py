@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-우동 자동 수집 스크립트 v0.14 (핵심: 동네 소식 자동 보기)
+우동 자동 수집 스크립트 v0.15 (핵심: 동네 소식 자동 보기)
 
 시범 1곳 + RSS 확인된 8곳 + 목록 HTML 파싱 확인된 13곳, 총 22개 지역을 돈다.
 (성동구는 data.json에 따로 있다.)
@@ -81,6 +81,14 @@
   - 동 행정복지센터 (v0.13, 2026-12-10 확인): 인천·경기 87개 동 -> data_dong.json.
   - 동 행정복지센터 (v0.14, 2026-12-10 확인): 수원 장안구 10개 동·팔달구 10개 동
     -> data_dong.json. 미추홀구 21개 동은 사이트 복구 시 재수집.
+  - 동 행정복지센터 (v0.15, 2026-12-10 확인): 인천·경기 178개 동 추가 — 고양시
+    덕양구 21·일산동구 12·일산서구 11(통합 보드 q_bbsCode=1071 + q_clCode),
+    화성시 16(통합 보드 q_bbsCode=1048 + q_deptCode), 안산시 상록구 13·단원구 12
+    (동별 보드 bbs_code D0001~D0025), 평택시 17(bcIdx=41 + 동별 mid),
+    부천시 원미구 20·소사구 10·오정구 7(basicboard + boardtypeid·menuid),
+    인천 연수구 15(.asp dongnews.asp + dong_idx), 제물포구 18(JSP notice.jsp,
+    연안동만 bbsMsgList.do), 영종구 6(pst/list.do + dong_sn) -> 45개 구 696개 동.
+    미추홀구 21개 동은 사이트 복구 시 재수집.
     2026-12-03 저녁 라이브 검증 보고서(work/live_verify_20261203.md,
     work/yongin/yongin_giheung_suji_live_20261203.md) 기준. 서울 24개 구
     411개 동에 더해 수원 권선구 12개 동(동별 bbsplus 보드 tbl_bbs_dong_*,
@@ -924,6 +932,148 @@ YONGIN_SUJI_DONGS = [
 
 # 수지구 고정 공지(2025-03-20, 통합 보드·상현1동 페이지 최상단) 제목.
 SUJI_FIXED_TITLE = "기관추천 장애인 특별공급 안내 (모바일 알림신청 가능)"
+
+
+# ---------------------------------------------------------------- v0.15
+# 고양시 3개 구: 시청 통합 보드 1개(BD_selectBbsList.do?q_bbsCode=1071).
+# (동명, q_clCode) — 2026-12-10 통합 목록 페이지의 fnCtgrySearch 카테고리표에서
+# 라이브로 전수 확인(44개 동). 동별 필터 q_clCode로 분리하고 담당부서 셀로 교차 검증.
+GOYANG_DEOGYANG_DONGS = [
+    ("주교동", "9"), ("원신동", "8"), ("흥도동", "19"), ("성사1동", "5"),
+    ("성사2동", "6"), ("효자동", "18"), ("삼송1동", "7"), ("삼송2동", "40"),
+    ("창릉동", "10"), ("고양동", "1"), ("관산동", "2"), ("능곡동", "3"),
+    ("화정1동", "16"), ("화정2동", "17"), ("행주동", "14"),
+    ("행신1동", "11"), ("행신2동", "12"), ("행신3동", "13"),
+    ("행신4동", "41"), ("화전동", "15"), ("대덕동", "4"),
+]
+GOYANG_ILSANDONG_DONGS = [
+    ("식사동", "25"), ("중산1동", "29"), ("중산2동", "42"),
+    ("정발산동", "28"), ("풍산동", "30"), ("백석1동", "23"),
+    ("백석2동", "24"), ("마두1동", "21"), ("마두2동", "22"),
+    ("장항1동", "26"), ("장항2동", "27"), ("고봉동", "20"),
+]
+GOYANG_ILSANSEO_DONGS = [
+    ("일산1동", "34"), ("일산2동", "35"), ("일산3동", "36"),
+    ("탄현1동", "39"), ("탄현2동", "43"), ("주엽1동", "37"),
+    ("주엽2동", "38"), ("대화동", "31"), ("송포동", "33"),
+    ("덕이동", "32"), ("가좌동", "44"),
+]
+
+# 화성시 16개 동: 통합 보드(BD_selectBbsList.do?q_bbsCode=1048) + q_deptCode 필터.
+# (동명, dept_code) — 2026-12-10 통합 목록 페이지의 town_go 메뉴에서 라이브로
+# 전수 확인하고 동별 페이지 담당부서 셀로 재검증. 읍 4·면 9는 제외(동만).
+HWASEONG_DONGS = [
+    ("동탄1동", "57700100000"), ("동탄2동", "57700110000"),
+    ("동탄3동", "57700120000"), ("동탄4동", "57700130000"),
+    ("동탄5동", "57700140000"), ("동탄6동", "57700150000"),
+    ("동탄7동", "57700160000"), ("동탄8동", "57700170000"),
+    ("동탄9동", "57700180000"), ("병점1동", "57600090000"),
+    ("병점2동", "57600100000"), ("진안동", "57600080000"),
+    ("반월동", "57600110000"), ("화산동", "57600120000"),
+    ("기배동", "57500120000"), ("새솔동", "57400220000"),
+]
+
+# 안산시 25개 동: /common/bbs/selectPageListBbs.do + bbs_code.
+# (동명, bbs_code) — 2026-12-10 상록 D0001·단원 D0014 페이지의 메뉴/푸터 링크에서
+# 라이브로 전수 확인하고 각 보드 페이지에서 동 이름으로 재확인.
+ANSAN_SANGNOK_DONGS = [
+    ("일동", "D0001"), ("이동", "D0002"), ("사동", "D0003"),
+    ("사이동", "D0004"), ("해양동", "D0005"), ("본오1동", "D0006"),
+    ("본오2동", "D0007"), ("본오3동", "D0008"), ("부곡동", "D0009"),
+    ("월피동", "D0010"), ("성포동", "D0011"), ("반월동", "D0012"),
+    ("안산동", "D0013"),
+]
+ANSAN_DANWON_DONGS = [
+    ("와동", "D0014"), ("고잔동", "D0015"), ("중앙동", "D0016"),
+    ("호수동", "D0017"), ("원곡동", "D0018"), ("백운동", "D0019"),
+    ("신길동", "D0020"), ("초지동", "D0021"), ("선부1동", "D0022"),
+    ("선부2동", "D0023"), ("선부3동", "D0024"), ("대부동", "D0025"),
+]
+
+# 평택시 17개 동: /org/board/post/list.do?bcIdx=41 + 동별 mid.
+# (동명, mid) — 2026-12-10 신장2동 목록 페이지 네비에서 동 base mid 17개를
+# 라이브로 열거하고 각 동 contents 페이지에서 '공지사항' mid를 직접 확인.
+# 15개 동은 base+0400이나 고덕1동(0104260300)·고덕2동(0104250800)은 패턴과
+# 다름(확인값 그대로 기록). 읍 4·면 5는 제외(동만). 비공개글('N')은 제외.
+PYEONGTAEK_DONGS = [
+    ("중앙동", "0104100400"), ("서정동", "0104110400"),
+    ("송탄동", "0104120400"), ("지산동", "0104130400"),
+    ("송북동", "0104140400"), ("신장1동", "0104150400"),
+    ("신장2동", "0104160400"), ("신평동", "0104170400"),
+    ("원평동", "0104180400"), ("통복동", "0104190400"),
+    ("비전1동", "0104200400"), ("비전2동", "0104210400"),
+    ("세교동", "0104220400"), ("용이동", "0104230400"),
+    ("동삭동", "0104240400"), ("고덕1동", "0104260300"),
+    ("고덕2동", "0104250800"),
+]
+
+# 부천시 3개 구 37개 동: basicboard/list, 동별 boardtypeid + menuid.
+# (동명, boardtypeid, menuid 순번 NN) — 2026-12-10 구청 내비게이션에서
+# 라이브로 전수 추출하고 페이지 <title> 동명으로 재검증.
+# 원미 boardid=1000492, menuid 1700050NN005001 / 소사 boardid=995445,
+# menuid 1710050NN005001 / 오정 boardid=1003213, menuid 1690050NN005001.
+BUCHEON_WONMI_DONGS = [
+    ("심곡1동", 28114, "02"), ("심곡2동", 28126, "03"),
+    ("심곡3동", 28138, "04"), ("원미1동", 28150, "05"),
+    ("원미2동", 28162, "06"), ("소사동", 28174, "07"),
+    ("역곡1동", 28186, "08"), ("역곡2동", 28198, "09"),
+    ("춘의동", 28210, "10"), ("도당동", 28222, "11"),
+    ("약대동", 28234, "12"), ("중동", 28246, "13"),
+    ("중1동", 28258, "14"), ("중2동", 28270, "15"),
+    ("중3동", 28282, "16"), ("중4동", 28294, "17"),
+    ("상동", 28306, "18"), ("상1동", 28318, "19"),
+    ("상2동", 28330, "20"), ("상3동", 28342, "21"),
+]
+BUCHEON_SOSA_DONGS = [
+    ("심곡본1동", 28364, "02"), ("심곡본동", 28376, "03"),
+    ("소사본동", 28388, "04"), ("소사본1동", 28400, "05"),
+    ("범박동", 28412, "06"), ("옥길동", 28424, "07"),
+    ("괴안동", 28436, "08"), ("역곡3동", 28448, "09"),
+    ("송내1동", 28460, "10"), ("송내2동", 28472, "11"),
+]
+BUCHEON_OJEONG_DONGS = [
+    ("성곡동", 28020, "02"), ("원종1동", 28032, "03"),
+    ("원종2동", 28044, "04"), ("고강본동", 28056, "05"),
+    ("고강1동", 28068, "06"), ("오정동", 28080, "07"),
+    ("신흥동", 28092, "08"),
+]
+
+# 인천 연수구 15개 동: 동별 서브사이트 .asp 보드 dong/sub/dongnews.asp.
+# (동명, dong_idx) — 2026-12-10 연수구청 메인 푸터 '행정복지센터'
+# 네비게이션에서 라이브로 전수 확인.
+YEONSU_DONGS = [
+    ("옥련1동", 17), ("옥련2동", 18), ("선학동", 19), ("연수1동", 20),
+    ("연수2동", 21), ("연수3동", 22), ("청학동", 23), ("동춘1동", 24),
+    ("동춘2동", 25), ("동춘3동", 26), ("송도1동", 39), ("송도2동", 53),
+    ("송도3동", 64), ("송도4동", 70), ("송도5동", 77),
+]
+
+# 인천 제물포구 18개 동: JSP notice.jsp + bcd=notice(연안동만 bbsMsgList.do).
+# (동명, dong 코드, 패턴) — 2026-12-10 신포동 공지사항 페이지 네비게이션에서
+# 라이브로 전수 확인하고 동별로 패턴 직접 검증.
+JEMULPO_DONGS = [
+    ("신포동", "sinpo", "notice.jsp"), ("연안동", "yeonan", "bbsMsgList.do"),
+    ("신흥동", "sinheung", "notice.jsp"), ("도원동", "dowon", "notice.jsp"),
+    ("율목동", "yulmok", "notice.jsp"), ("동인천동", "dongincheon", "notice.jsp"),
+    ("개항동", "gaehang", "notice.jsp"), ("만석동", "manseok", "notice.jsp"),
+    ("화수1·화평동", "hwasu1_hwapyeong", "notice.jsp"),
+    ("화수2동", "hwasu2", "notice.jsp"),
+    ("송현1·2동", "songhyeon1_2", "notice.jsp"),
+    ("송현3동", "songhyeon3", "notice.jsp"),
+    ("송림1동", "songnim1", "notice.jsp"),
+    ("송림2동", "songnim2", "notice.jsp"),
+    ("송림3·5동", "songnim3_5", "notice.jsp"),
+    ("송림4동", "songnim4", "notice.jsp"),
+    ("송림6동", "songnim6", "notice.jsp"),
+    ("금창동", "geumchang", "notice.jsp"),
+]
+
+# 인천 영종구 6개 동: pst/list.do + pst_id=dong_tidings.
+# (동명, dong_sn) — 2026-12-10 영종동 목록 페이지 네비게이션에서 라이브로 확인.
+YEONGJONG_DONGS = [
+    ("영종동", 1), ("영종1동", 2), ("영종2동", 3),
+    ("운서1동", 4), ("운서2동", 5), ("용유동", 6),
+]
 
 
 def dong_sources():
@@ -2051,6 +2201,267 @@ def parse_yongin_suji(html_text: str, src: dict):
     return notices[:10]
 
 
+# ---------------------------------------------------------------- v0.15
+def parse_goyang(html_text: str, src: dict):
+    """고양시 통합 보드 1페이지. 제목 링크는 fnView('1071','<seq>')이다.
+    담당부서 셀(인덱스 2)이 해당 동과 일치하는 행만 수집한다. 제목 셀의
+    카테고리 span([동명])과 HTML 주석을 제거한다. 날짜가 비어 있으면
+    q_bbscttSn 앞 8자리(YYYYMMDD)에서 파생한다(노원구 패턴과 동일)."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(r"fnView\('1071','(\d+)'", row)
+        if not m:
+            continue
+        seq = m.group(1)
+        if seq in seen:
+            continue
+        seen.add(seq)
+        cells = _td_cells(row)
+        if len(cells) < 4:
+            continue
+        dept = _strip_tags(cells[2])
+        if dept != src["dong"]:
+            continue
+        cell = re.sub(r"<!--.*?-->", " ", cells[1], flags=re.S)
+        cell = re.sub(r'<span class="category">.*?</span>', " ", cell,
+                      flags=re.S | re.I)
+        title = _clean_title(cell)
+        if not title:
+            continue
+        date = _extract_date(row, cells)
+        if not date:
+            if len(seq) >= 8 and seq[:8].isdigit():
+                date = f"{seq[0:4]}-{seq[4:6]}-{seq[6:8]}"
+            else:
+                continue
+        url = (f"https://www.goyang.go.kr/dong/user/bbs/BD_selectBbs.do"
+               f"?q_bbsCode=1071&q_bbscttSn={seq}")
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def parse_hwaseong(html_text: str, src: dict):
+    """화성시 통합 보드 1페이지. 제목 링크는 BD_selectBbs.do?q_bbscttSn=<sn>.
+    담당부서 셀(인덱스 2)이 해당 동과 일치하는 행만 수집한다."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r'<a[^>]*href="([^"]*BD_selectBbs\.do\?[^"]*q_bbscttSn=(\d+)[^"]*)"'
+            r'[^>]*>(.*?)</a>', row, re.S | re.I)
+        if not m:
+            continue
+        href, sn, atitle = m.group(1), m.group(2), m.group(3)
+        if sn in seen:
+            continue
+        seen.add(sn)
+        cells = _td_cells(row)
+        if len(cells) < 4:
+            continue
+        dept = _strip_tags(cells[2])
+        if dept != src["dong"]:
+            continue
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        date = _extract_date(row, cells)
+        if not date:
+            continue
+        url = "https://www.hscity.go.kr" + href.strip().replace("&amp;", "&")
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def parse_ansan(html_text: str, src: dict):
+    """안산시 동별 보드 1페이지. 제목 링크는 fnGoDetail(<bbs_seq>)이다.
+    고정 공지([공지] 행)는 _is_fixed_row으로 제외한다. 상세 URL은 페이지 내
+    JS 패턴에서 확인한 GET selectBbsDetail.do?bbs_code=..&bbs_seq=.. 로 만든다
+    (2026-12-10 라이브 검증: 200, 제목 본문 확인)."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(r"fnGoDetail\(\s*(\d+)\s*\)", row)
+        if not m:
+            continue
+        seq = m.group(1)
+        if seq in seen:
+            continue
+        seen.add(seq)
+        am = re.search(r"<a[^>]*>(.*?)</a>", row, re.S | re.I)
+        title = _clean_title(am.group(1)) if am else ""
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        if not date:
+            continue
+        url = (f"https://www.ansan.go.kr/{src['gu_path']}/common/bbs/"
+               f"selectBbsDetail.do?bbs_code={src['bbs_code']}&bbs_seq={seq}")
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def parse_pyeongtaek(html_text: str, src: dict):
+    """평택시 동별 보드 1페이지. 제목 링크는 boardViewRenewal('listForm',
+    ..., '<Y|N>', '41', '<idx>', ...)이다. 비공개글('N')은 열람 불가라 제외.
+    상세 URL은 페이지 내 JS 패턴에서 확인한
+    /org/board/post/view.do?bcIdx=41&mid=..&idx=.. 로 만든다
+    (2026-12-10 라이브 검증: 200, 제목 본문 확인)."""
+    notices, seen = [], set()
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(
+            r"boardViewRenewal\('listForm', '[^']*', '(Y|N)', '41', "
+            r"'(\d+)', '(\d+)', '1'\)", row)
+        if not m:
+            continue
+        if m.group(1) != "Y":
+            continue
+        idx = m.group(2)
+        if idx in seen:
+            continue
+        seen.add(idx)
+        am = re.search(r"<a[^>]*>(.*?)</a>", row, re.S | re.I)
+        title = _clean_title(am.group(1)) if am else ""
+        if not title:
+            continue
+        date = _extract_date(row, _td_cells(row))
+        if not date:
+            continue
+        url = (f"https://www.pyeongtaek.go.kr/org/board/post/view.do"
+               f"?bcIdx=41&mid={src['mid']}&idx={idx}")
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def parse_bucheon(html_text: str, src: dict):
+    """부천시 basicboard div 목록. <ul class="tbody list"><li> 단위이며
+    제목 링크는 ./view?menuid=..&boardtypeid=..&boardid=<글번호>이다.
+    날짜는 <div class="cell date">에서 읽는다."""
+    notices, seen = [], set()
+    m = re.search(r'<ul class="tbody list">(.*?)</ul>', html_text, re.S | re.I)
+    if not m:
+        return notices
+    for li in re.findall(r"<li>(.*?)</li>", m.group(1), re.S | re.I):
+        am = re.search(
+            r'<a[^>]*href="([^"]*basicboard/view\?[^"]*boardid=(\d+)[^"]*)"[^>]*>(.*?)</a>',
+            li, re.S | re.I)
+        if not am:
+            am = re.search(
+                r'<a[^>]*href="(\./view\?[^"]*boardid=(\d+)[^"]*)"[^>]*>(.*?)</a>',
+                li, re.S | re.I)
+        if not am:
+            continue
+        href = html_lib.unescape(am.group(1))
+        postid, atitle = am.group(2), am.group(3)
+        if postid in seen:
+            continue
+        seen.add(postid)
+        title = _clean_title(atitle)
+        if not title:
+            continue
+        dm = re.search(r'<div class="cell date">(.*?)</div>', li, re.S | re.I)
+        date = _extract_date(dm.group(1)) if dm else ""
+        if not date:
+            date = _extract_date(li)
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+    return notices
+
+
+def _parse_incheon3_table(html_text: str, src: dict, link_re: str,
+                          dept_idx=None, title_check=None):
+    """연수·제물포·영종 공통 표 파서. link_re는 (href, key, title_html) 그룹을
+    뽑는다. dept_idx가 주어지면 해당 셀(담당부서)이 동명과 일치하는지 교차
+    검증하고, title_check가 주어지면 페이지 <title>에 동명이 있는지 확인한다.
+    당일 글은 날짜 대신 시각(HH:MM:SS)만 표시되므로 수집일(오늘)로 채운다
+    (서해구 패턴과 동일)."""
+    notices, seen = [], set()
+    dept_ok = dept_idx is None
+    for row in _tr_rows(html_text):
+        if _is_fixed_row(row):
+            continue
+        m = re.search(link_re, row, re.S | re.I)
+        if not m:
+            continue
+        href = html_lib.unescape(m.group(1))
+        key, atitle = m.group(2), m.group(3)
+        if key in seen:
+            continue
+        seen.add(key)
+        title = _clean_title(atitle)
+        title = re.sub(r"\s*(NEW\s*)?(새로운 글|새 글)\s*$", "", title)
+        title = re.sub(r"\s*NEW\s*$", "", title, flags=re.I).strip()
+        if not title:
+            continue
+        cells = _td_cells(row)
+        if dept_idx is not None and cells and len(cells) > dept_idx:
+            if _strip_tags(cells[dept_idx]) == src["dong"]:
+                dept_ok = True
+        date = _extract_date(row, cells)
+        if not date and re.search(r"\d{2}:\d{2}:\d{2}",
+                                  " ".join(_strip_tags(c) for c in cells)):
+            date = datetime.now(KST).date().isoformat()
+        if not date:
+            continue
+        url = urllib.parse.urljoin(src["list_url"], href)
+        item = _notice(src["region"], src["board"], title, date, url)
+        item["url_kind"] = "detail"
+        notices.append(item)
+        if len(notices) >= 10:
+            break
+    if title_check:
+        mt = re.search(r"<title>(.*?)</title>", html_text, re.S | re.I)
+        title_ok = bool(mt) and title_check in _strip_tags(mt.group(1))
+    else:
+        title_ok = True
+    return notices, dept_ok and title_ok
+
+
+def parse_yeonsu(html_text: str, src: dict):
+    """연수구 .asp 보드. 상세 링크는 dongnews.asp?page=v&seq=<N>이다."""
+    link_re = (r'<a[^>]*href="([^"]*dongnews\.asp\?page=v[^"]*?seq=(\d+)'
+               r'[^"]*)"[^>]*>(.*?)</a>')
+    notices, ok = _parse_incheon3_table(html_text, src, link_re, dept_idx=3)
+    return notices if ok else []
+
+
+def parse_jemulpo(html_text: str, src: dict):
+    """제물포구 JSP 보드. 상세 링크는 bbsMsgDetail.do?msg_seq=<N>이다.
+    페이지 <title>에 동명이 있는지와 상세 링크의 dong 파라미터가 해당 동
+    코드인지도 확인한다."""
+    link_re = (r'<a[^>]*href="([^"]*bbsMsgDetail\.do\?[^"]*?msg_seq=(\d+)'
+               r'[^"]*)"[^>]*>(.*?)</a>')
+    notices, ok = _parse_incheon3_table(html_text, src, link_re,
+                                        title_check=src["dong"])
+    if notices and not all(f"dong={src['dong_code']}" in n["url"]
+                           for n in notices):
+        return []
+    return notices if ok else []
+
+
+def parse_yeongjong(html_text: str, src: dict):
+    """영종구 pst 보드. 상세 링크는 view.do?pst_id=dong_tidings&pst_sn=<N>이다."""
+    link_re = (r'<a[^>]*href="([^"]*view\.do\?pst_id=dong_tidings'
+               r'[^"]*?pst_sn=(\d+)[^"]*)"[^>]*>(.*?)</a>')
+    notices, ok = _parse_incheon3_table(html_text, src, link_re, dept_idx=3)
+    return notices if ok else []
+
+
 def parse_gwanak(html_text: str, src: dict):
     """관악구 우리동소식(cbIdx=366). 제목 링크는 onclick doBbsFView(...)이다.
     목록 1페이지에 최신 10개가 있다. 작성일은 행의 날짜 셀(YYYY.MM.DD)에서 읽는다."""
@@ -2886,6 +3297,253 @@ def fetch_yongin_suji():
     return per_dong, status
 
 
+# ---------------------------------------------------------------- v0.15
+GOYANG_LIST_URL = ("https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do"
+                    "?q_bbsCode=1071")
+HWASEONG_LIST_URL = ("https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do"
+                     "?q_bbsCode=1048")
+
+
+def fetch_goyang(gu, dongs):
+    """고양시 한 구(덕양·일산동·일산서)의 동들을 돌아 {dong: [notices]}와
+    상태를 돌려준다. 통합 보드 1개에 q_clCode 필터를 건다. 동별 목록이
+    10건 미만이면 다음 페이지(q_currPage)까지 최대 5페이지 본다."""
+    per_dong, status = {}, "ok"
+    for dong, cl in dongs:
+        list_url = f"{GOYANG_LIST_URL}&q_clCode={cl}"
+        src = {"region": f"{gu} {dong}", "board": "동행정복지센터공지",
+               "kind": "goyang", "dong": dong, "list_url": list_url,
+               "q_clCode": cl}
+        items, seen, st = [], set(), "ok"
+        for page in range(1, 6):
+            if len(items) >= 10:
+                break
+            url = list_url + (f"&q_currPage={page}" if page > 1 else "")
+            html_text, st = fetch_html(url, timeout=25)
+            if html_text is None:
+                break
+            got = parse_goyang(html_text, src)
+            new = [n for n in got if n["url"] not in seen]
+            for n in new:
+                seen.add(n["url"])
+            items.extend(new)
+            time.sleep(0.3)
+            if len(got) < 10:
+                break
+        if not items and st != "ok":
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_hwaseong():
+    """화성시 16개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    통합 보드 1개에 q_deptCode 필터를 건다. 동별 목록이 10건 미만이면
+    2페이지까지 본다."""
+    gu = "경기 화성시"
+    per_dong, status = {}, "ok"
+    for dong, code in HWASEONG_DONGS:
+        list_url = f"{HWASEONG_LIST_URL}&q_deptCode={code}"
+        src = {"region": f"{gu} {dong}", "board": "우리마을새소식",
+               "kind": "hwaseong", "dong": dong, "list_url": list_url,
+               "dept_code": code}
+        items, seen, st = [], set(), "ok"
+        for page in range(1, 3):
+            if len(items) >= 10:
+                break
+            url = list_url + (f"&q_currPage={page}" if page > 1 else "")
+            html_text, st = fetch_html(url, timeout=25)
+            if html_text is None:
+                break
+            got = parse_hwaseong(html_text, src)
+            new = [n for n in got if n["url"] not in seen]
+            for n in new:
+                seen.add(n["url"])
+            items.extend(new)
+            time.sleep(0.3)
+            if len(got) < 10:
+                break
+        if not items and st != "ok":
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_ansan(gu, gu_path, dongs):
+    """안산시 한 구(상록·단원)의 동들을 돌아 {dong: [notices]}와 상태를
+    돌려준다. 동별 보드는 selectPageListBbs.do?bbs_code=<D코드>이다."""
+    per_dong, status = {}, "ok"
+    for dong, code in dongs:
+        list_url = (f"https://www.ansan.go.kr/{gu_path}/common/bbs/"
+                    f"selectPageListBbs.do?bbs_code={code}")
+        src = {"region": f"{gu} {dong}", "board": "우리동 소식",
+               "kind": "ansan", "dong": dong, "list_url": list_url,
+               "bbs_code": code, "gu_path": gu_path}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items = parse_ansan(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_pyeongtaek():
+    """평택시 17개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    공통게시판 bcIdx=41 + 동별 mid이다."""
+    gu = "경기 평택시"
+    per_dong, status = {}, "ok"
+    for dong, mid in PYEONGTAEK_DONGS:
+        list_url = (f"https://www.pyeongtaek.go.kr/org/board/post/list.do"
+                    f"?bcIdx=41&mid={mid}")
+        src = {"region": f"{gu} {dong}", "board": "공지사항",
+               "kind": "pyeongtaek", "dong": dong, "list_url": list_url,
+               "mid": mid}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items = parse_pyeongtaek(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_bucheon(gu, host, boardid, menu_prefix, dongs):
+    """부천시 한 구(원미·소사·오정)의 동들을 돌아 {dong: [notices]}와
+    상태를 돌려준다. 동별 basicboard(list)?boardid=..&boardtypeid=..&menuid=..
+    이다. 페이지 <title>에 해당 동명이 없으면 매핑 불일치로 0건 처리한다."""
+    per_dong, status = {}, "ok"
+    for dong, boardtypeid, nn in dongs:
+        menuid = f"{menu_prefix}{nn}005001"
+        list_url = (
+            f"https://{host}.bucheon.go.kr/site/program/board/basicboard/list"
+            f"?boardid={boardid}&boardtypeid={boardtypeid}&menuid={menuid}"
+            f"&pagesize=10")
+        src = {"region": f"{gu} {dong}", "board": "동소식",
+               "kind": "bucheon", "dong": dong, "list_url": list_url,
+               "boardid": boardid, "boardtypeid": boardtypeid,
+               "menuid": menuid}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        title_m = re.search(r"<title>(.*?)</title>", html_text, re.S | re.I)
+        page_title = _strip_tags(title_m.group(1)) if title_m else ""
+        if dong not in page_title:
+            status = "verify_failed:title_mismatch"
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: verify_failed:title_mismatch "
+                  f"title={page_title!r} notices=0")
+            continue
+        items = parse_bucheon(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_yeonsu():
+    """인천 연수구 15개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    동별 서브사이트 .asp 보드 dong/sub/dongnews.asp?dong_idx=<N>이다."""
+    gu = "인천 연수구"
+    per_dong, status = {}, "ok"
+    for dong, idx in YEONSU_DONGS:
+        list_url = f"https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx={idx}"
+        src = {"region": f"{gu} {dong}", "board": "동소식",
+               "kind": "yeonsu", "dong": dong, "list_url": list_url,
+               "dong_idx": idx}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items = parse_yeonsu(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_jemulpo():
+    """인천 제물포구 18개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    JSP notice.jsp + bcd=notice(연안동만 bbsMsgList.do)이다."""
+    gu = "인천 제물포구"
+    per_dong, status = {}, "ok"
+    for dong, code, pattern in JEMULPO_DONGS:
+        if pattern == "notice.jsp":
+            list_url = f"https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong={code}"
+        else:
+            list_url = ("https://www.jemulpo.go.kr/dong/bbs/bbsMsgList.do"
+                        f"?bcd=notice&dong={code}")
+        src = {"region": f"{gu} {dong}", "board": "공지사항",
+               "kind": "jemulpo", "dong": dong, "list_url": list_url,
+               "dong_code": code, "pattern": pattern}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items = parse_jemulpo(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
+def fetch_yeongjong():
+    """인천 영종구 6개 동을 돌아 {dong: [notices]}와 상태를 돌려준다.
+    pst/list.do + pst_id=dong_tidings&dong_sn=<N>이다."""
+    gu = "인천 영종구"
+    per_dong, status = {}, "ok"
+    for dong, sn in YEONGJONG_DONGS:
+        list_url = ("https://www.yeongjong.go.kr/dong/pst/list.do"
+                    f"?pst_id=dong_tidings&dong_sn={sn}")
+        src = {"region": f"{gu} {dong}", "board": "우리동 소식",
+               "kind": "yeongjong", "dong": dong, "list_url": list_url,
+               "dong_sn": sn}
+        html_text, st = fetch_html(list_url, timeout=25)
+        if html_text is None:
+            status = st
+            per_dong[dong] = []
+            print(f"  {gu} {dong}: {st} notices=0")
+            continue
+        items = parse_yeongjong(html_text, src)
+        items.sort(key=lambda n: n.get("date", ""), reverse=True)
+        per_dong[dong] = items[:10]
+        print(f"  {gu} {dong}: ok notices={len(per_dong[dong])}")
+        time.sleep(0.3)
+    return per_dong, status
+
+
 def _norm_dong_name(name: str) -> str:
     """노원구 동명 표기 정규화: 공백·'.'·'·'를 통일한다. '상계3.4동' → '상계3·4동'."""
     n = re.sub(r"\s+", "", name or "")
@@ -3013,6 +3671,14 @@ LIST_PARSERS = {
     "seohae": parse_seohae,
     "yongin_giheung": parse_yongin_giheung,
     "yongin_suji": parse_yongin_suji,
+    "goyang": parse_goyang,
+    "hwaseong": parse_hwaseong,
+    "ansan": parse_ansan,
+    "pyeongtaek": parse_pyeongtaek,
+    "bucheon": parse_bucheon,
+    "yeonsu": parse_yeonsu,
+    "jemulpo": parse_jemulpo,
+    "yeongjong": parse_yeongjong,
 }
 
 
@@ -3699,6 +4365,305 @@ def main() -> int:
             "dong_code": xx,
         })
     gu_map["경기 용인시 수지구"] = suji_entries
+
+    # --- 고양시 덕양구 (시청 통합 보드 q_bbsCode=1071 + q_clCode 필터) ---
+    goyang_dy_notices, goyang_dy_status = fetch_goyang(
+        "경기 고양시 덕양구", GOYANG_DEOGYANG_DONGS)
+    goyang_dy_entries = []
+    for dong, cl in GOYANG_DEOGYANG_DONGS:
+        old_items = old_dongs.get(("경기 고양시 덕양구", dong), {}).get("notices", [])
+        items = goyang_dy_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 고양시 덕양구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        goyang_dy_entries.append({
+            "dong": dong, "board": "동행정복지센터공지",
+            "list_url": f"{GOYANG_LIST_URL}&q_clCode={cl}",
+            "method": "html_list",
+            "status": goyang_dy_status if items else f"no_items:{goyang_dy_status}",
+            "count": len(items), "notices": items,
+            "q_clCode": cl,
+        })
+    gu_map["경기 고양시 덕양구"] = goyang_dy_entries
+
+    # --- 고양시 일산동구 (시청 통합 보드 q_bbsCode=1071 + q_clCode 필터) ---
+    goyang_id_notices, goyang_id_status = fetch_goyang(
+        "경기 고양시 일산동구", GOYANG_ILSANDONG_DONGS)
+    goyang_id_entries = []
+    for dong, cl in GOYANG_ILSANDONG_DONGS:
+        old_items = old_dongs.get(("경기 고양시 일산동구", dong), {}).get("notices", [])
+        items = goyang_id_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 고양시 일산동구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        goyang_id_entries.append({
+            "dong": dong, "board": "동행정복지센터공지",
+            "list_url": f"{GOYANG_LIST_URL}&q_clCode={cl}",
+            "method": "html_list",
+            "status": goyang_id_status if items else f"no_items:{goyang_id_status}",
+            "count": len(items), "notices": items,
+            "q_clCode": cl,
+        })
+    gu_map["경기 고양시 일산동구"] = goyang_id_entries
+
+    # --- 고양시 일산서구 (시청 통합 보드 q_bbsCode=1071 + q_clCode 필터) ---
+    goyang_is_notices, goyang_is_status = fetch_goyang(
+        "경기 고양시 일산서구", GOYANG_ILSANSEO_DONGS)
+    goyang_is_entries = []
+    for dong, cl in GOYANG_ILSANSEO_DONGS:
+        old_items = old_dongs.get(("경기 고양시 일산서구", dong), {}).get("notices", [])
+        items = goyang_is_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 고양시 일산서구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        goyang_is_entries.append({
+            "dong": dong, "board": "동행정복지센터공지",
+            "list_url": f"{GOYANG_LIST_URL}&q_clCode={cl}",
+            "method": "html_list",
+            "status": goyang_is_status if items else f"no_items:{goyang_is_status}",
+            "count": len(items), "notices": items,
+            "q_clCode": cl,
+        })
+    gu_map["경기 고양시 일산서구"] = goyang_is_entries
+
+    # --- 화성시 (통합 보드 q_bbsCode=1048 + q_deptCode 필터) ---
+    hwaseong_notices, hwaseong_status = fetch_hwaseong()
+    hwaseong_entries = []
+    for dong, code in HWASEONG_DONGS:
+        old_items = old_dongs.get(("경기 화성시", dong), {}).get("notices", [])
+        items = hwaseong_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 화성시")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        hwaseong_entries.append({
+            "dong": dong, "board": "우리마을새소식",
+            "list_url": f"{HWASEONG_LIST_URL}&q_deptCode={code}",
+            "method": "html_list",
+            "status": hwaseong_status if items else f"no_items:{hwaseong_status}",
+            "count": len(items), "notices": items,
+            "dept_code": code,
+        })
+    gu_map["경기 화성시"] = hwaseong_entries
+
+    # --- 안산시 상록구 (동별 보드 selectPageListBbs.do + bbs_code) ---
+    ansan_sn_notices, ansan_sn_status = fetch_ansan(
+        "경기 안산시 상록구", "sangnokgu", ANSAN_SANGNOK_DONGS)
+    ansan_sn_entries = []
+    for dong, code in ANSAN_SANGNOK_DONGS:
+        old_items = old_dongs.get(("경기 안산시 상록구", dong), {}).get("notices", [])
+        items = ansan_sn_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 안산시 상록구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        ansan_sn_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": ("https://www.ansan.go.kr/sangnokgu/common/bbs/"
+                         f"selectPageListBbs.do?bbs_code={code}"),
+            "method": "html_list",
+            "status": ansan_sn_status if items else f"no_items:{ansan_sn_status}",
+            "count": len(items), "notices": items,
+            "bbs_code": code, "gu_path": "sangnokgu",
+        })
+    gu_map["경기 안산시 상록구"] = ansan_sn_entries
+
+    # --- 안산시 단원구 (동별 보드 selectPageListBbs.do + bbs_code) ---
+    ansan_dw_notices, ansan_dw_status = fetch_ansan(
+        "경기 안산시 단원구", "danwongu", ANSAN_DANWON_DONGS)
+    ansan_dw_entries = []
+    for dong, code in ANSAN_DANWON_DONGS:
+        old_items = old_dongs.get(("경기 안산시 단원구", dong), {}).get("notices", [])
+        items = ansan_dw_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 안산시 단원구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        ansan_dw_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": ("https://www.ansan.go.kr/danwongu/common/bbs/"
+                         f"selectPageListBbs.do?bbs_code={code}"),
+            "method": "html_list",
+            "status": ansan_dw_status if items else f"no_items:{ansan_dw_status}",
+            "count": len(items), "notices": items,
+            "bbs_code": code, "gu_path": "danwongu",
+        })
+    gu_map["경기 안산시 단원구"] = ansan_dw_entries
+
+    # --- 평택시 (공통게시판 bcIdx=41 + 동별 mid) ---
+    pyeongtaek_notices, pyeongtaek_status = fetch_pyeongtaek()
+    pyeongtaek_entries = []
+    for dong, mid in PYEONGTAEK_DONGS:
+        old_items = old_dongs.get(("경기 평택시", dong), {}).get("notices", [])
+        items = pyeongtaek_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 평택시")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        pyeongtaek_entries.append({
+            "dong": dong, "board": "공지사항",
+            "list_url": ("https://www.pyeongtaek.go.kr/org/board/post/list.do"
+                         f"?bcIdx=41&mid={mid}"),
+            "method": "html_list",
+            "status": pyeongtaek_status if items else f"no_items:{pyeongtaek_status}",
+            "count": len(items), "notices": items,
+            "mid": mid,
+        })
+    gu_map["경기 평택시"] = pyeongtaek_entries
+
+    # --- 부천시 원미구 (basicboard + boardtypeid·menuid) ---
+    bucheon_wm_notices, bucheon_wm_status = fetch_bucheon(
+        "경기 부천시 원미구", "wonmi", 1000492, "1700050", BUCHEON_WONMI_DONGS)
+    bucheon_wm_entries = []
+    for dong, boardtypeid, nn in BUCHEON_WONMI_DONGS:
+        old_items = old_dongs.get(("경기 부천시 원미구", dong), {}).get("notices", [])
+        items = bucheon_wm_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 부천시 원미구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        menuid = f"1700050{nn}005001"
+        bucheon_wm_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": ("https://wonmi.bucheon.go.kr/site/program/board/basicboard/list"
+                         f"?boardid=1000492&boardtypeid={boardtypeid}&menuid={menuid}"
+                         f"&pagesize=10"),
+            "method": "html_list",
+            "status": bucheon_wm_status if items else f"no_items:{bucheon_wm_status}",
+            "count": len(items), "notices": items,
+            "boardid": 1000492, "boardtypeid": boardtypeid, "menuid": menuid,
+        })
+    gu_map["경기 부천시 원미구"] = bucheon_wm_entries
+
+    # --- 부천시 소사구 (basicboard + boardtypeid·menuid) ---
+    bucheon_ss_notices, bucheon_ss_status = fetch_bucheon(
+        "경기 부천시 소사구", "sosa", 995445, "1710050", BUCHEON_SOSA_DONGS)
+    bucheon_ss_entries = []
+    for dong, boardtypeid, nn in BUCHEON_SOSA_DONGS:
+        old_items = old_dongs.get(("경기 부천시 소사구", dong), {}).get("notices", [])
+        items = bucheon_ss_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 부천시 소사구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        menuid = f"1710050{nn}005001"
+        bucheon_ss_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": ("https://sosa.bucheon.go.kr/site/program/board/basicboard/list"
+                         f"?boardid=995445&boardtypeid={boardtypeid}&menuid={menuid}"
+                         f"&pagesize=10"),
+            "method": "html_list",
+            "status": bucheon_ss_status if items else f"no_items:{bucheon_ss_status}",
+            "count": len(items), "notices": items,
+            "boardid": 995445, "boardtypeid": boardtypeid, "menuid": menuid,
+        })
+    gu_map["경기 부천시 소사구"] = bucheon_ss_entries
+
+    # --- 부천시 오정구 (basicboard + boardtypeid·menuid) ---
+    bucheon_oj_notices, bucheon_oj_status = fetch_bucheon(
+        "경기 부천시 오정구", "ojeong", 1003213, "1690050", BUCHEON_OJEONG_DONGS)
+    bucheon_oj_entries = []
+    for dong, boardtypeid, nn in BUCHEON_OJEONG_DONGS:
+        old_items = old_dongs.get(("경기 부천시 오정구", dong), {}).get("notices", [])
+        items = bucheon_oj_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "경기 부천시 오정구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        menuid = f"1690050{nn}005001"
+        bucheon_oj_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": ("https://ojeong.bucheon.go.kr/site/program/board/basicboard/list"
+                         f"?boardid=1003213&boardtypeid={boardtypeid}&menuid={menuid}"
+                         f"&pagesize=10"),
+            "method": "html_list",
+            "status": bucheon_oj_status if items else f"no_items:{bucheon_oj_status}",
+            "count": len(items), "notices": items,
+            "boardid": 1003213, "boardtypeid": boardtypeid, "menuid": menuid,
+        })
+    gu_map["경기 부천시 오정구"] = bucheon_oj_entries
+
+    # --- 인천 연수구 (동별 .asp 보드 dongnews.asp + dong_idx) ---
+    yeonsu_notices, yeonsu_status = fetch_yeonsu()
+    yeonsu_entries = []
+    for dong, idx in YEONSU_DONGS:
+        old_items = old_dongs.get(("인천 연수구", dong), {}).get("notices", [])
+        items = yeonsu_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "인천 연수구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        yeonsu_entries.append({
+            "dong": dong, "board": "동소식",
+            "list_url": f"https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx={idx}",
+            "method": "html_list",
+            "status": yeonsu_status if items else f"no_items:{yeonsu_status}",
+            "count": len(items), "notices": items,
+            "dong_idx": idx,
+        })
+    gu_map["인천 연수구"] = yeonsu_entries
+
+    # --- 인천 제물포구 (JSP notice.jsp + bcd=notice, 연안동만 bbsMsgList.do) ---
+    jemulpo_notices, jemulpo_status = fetch_jemulpo()
+    jemulpo_entries = []
+    for dong, code, pattern in JEMULPO_DONGS:
+        old_items = old_dongs.get(("인천 제물포구", dong), {}).get("notices", [])
+        items = jemulpo_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "인천 제물포구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        if pattern == "notice.jsp":
+            list_url = f"https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong={code}"
+        else:
+            list_url = ("https://www.jemulpo.go.kr/dong/bbs/bbsMsgList.do"
+                        f"?bcd=notice&dong={code}")
+        jemulpo_entries.append({
+            "dong": dong, "board": "공지사항",
+            "list_url": list_url,
+            "method": "html_list",
+            "status": jemulpo_status if items else f"no_items:{jemulpo_status}",
+            "count": len(items), "notices": items,
+            "dong_code": code, "pattern": pattern,
+        })
+    gu_map["인천 제물포구"] = jemulpo_entries
+
+    # --- 인천 영종구 (pst/list.do + pst_id=dong_tidings & dong_sn) ---
+    yeongjong_notices, yeongjong_status = fetch_yeongjong()
+    yeongjong_entries = []
+    for dong, sn in YEONGJONG_DONGS:
+        old_items = old_dongs.get(("인천 영종구", dong), {}).get("notices", [])
+        items = yeongjong_notices.get(dong, [])
+        items = _merge_keep_old(items, old_items) if items else old_items
+        for n in items:
+            n.setdefault("gu", "인천 영종구")
+            n.setdefault("dong", dong)
+        dong_total += len(items)
+        yeongjong_entries.append({
+            "dong": dong, "board": "우리동 소식",
+            "list_url": ("https://www.yeongjong.go.kr/dong/pst/list.do"
+                         f"?pst_id=dong_tidings&dong_sn={sn}"),
+            "method": "html_list",
+            "status": yeongjong_status if items else f"no_items:{yeongjong_status}",
+            "count": len(items), "notices": items,
+            "dong_sn": sn,
+        })
+    gu_map["인천 영종구"] = yeongjong_entries
 
     gus = [{"gu": gu, "dongs": dongs} for gu, dongs in gu_map.items()]
     dong_data = {

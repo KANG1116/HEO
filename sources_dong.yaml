@@ -1,8 +1,8 @@
-version: '0.10'
+version: '0.11'
 updated: '2026-12-10'
-note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.14가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 24개 구 411개 동(2026-11-23
+note: 동 행정복지센터 '우리동 소식' 레지스트리. fetch.py v0.15가 이 파일을 읽는 것이 아니라 같은 내용을 코드에 갖고 있다. 이 파일은 확인된 출처 기록이다. 45개 구 696개 동(2026-12-10
   기준). 성동구는 이 서버에서 직접 가져오기가 끊겨 브라우저 경유가 필요하고, 크롤 복사본이 수일 낡을 수 있다. 송파구는 26개가 아니라 27개 동이다(위례동 포함. 잠실1동·잠실5동은 없음). 동 소식은 주민등록
-  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 강서구는 2026-11-23 라이브 브라우저 확인으로 excluded에서 활성으로 이동했다(20개 동, 소식 200건 — 2026-11-23 전체 실행에서 라이브로 화곡1·4동 18건 채움 완료). 종로구는 2026-11-23 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(17개 동, 소식 170건 — 2026-11-23 9개 동 90건 추가 병합 완료). 중랑구는 2026-11-21 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(16개 동, 소식 160건). pending에는 용산·처인·분당구가 있고 excluded에는 부평·계양·고양·부천이 있다. v0.9(2026-12-10) 인천·경기 87개 동 추가 — 수원 권선구 12·영통구 12, 인천 미추홀구 21·서해구 16, 용인 기흥구 15·수지구 11 → 30개 구 498개 동, 소식 4,738건(2026-12-10 수집 기준). 미추홀구 21개 동은 사이트 빈 응답으로 0건(파서·레지스트리는 12-03 검증 보고서 기준 연결, 사이트 복구 시 재수집). 부평구 22개 동은 봇 검사로 확인 불가해 excluded에 둔다. v0.10(2026-12-10) 수원 장안구 10·팔달구 10개 동 추가 → 32개 구 518개 동. 처인구·분당구는 직접 가져오기가 안 돼 pending에 두고, 계양구·고양시·부천시는 동 게시판 존재 미확인으로 excluded에 둔다. 사유는 아래 pending/excluded에 기록돼 있다.
+  공시송달·최고공고·직권조치 비중이 높아 선별이 필요할 수 있다. 강서구는 2026-11-23 라이브 브라우저 확인으로 excluded에서 활성으로 이동했다(20개 동, 소식 200건 — 2026-11-23 전체 실행에서 라이브로 화곡1·4동 18건 채움 완료). 종로구는 2026-11-23 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(17개 동, 소식 170건 — 2026-11-23 9개 동 90건 추가 병합 완료). 중랑구는 2026-11-21 라이브 브라우저 확인으로 pending에서 활성으로 이동했다(16개 동, 소식 160건). pending에는 용산·처인·분당구가 있고 excluded에는 부평·계양이 있다. v0.9(2026-12-10) 인천·경기 87개 동 추가 — 수원 권선구 12·영통구 12, 인천 미추홀구 21·서해구 16, 용인 기흥구 15·수지구 11 → 30개 구 498개 동, 소식 4,738건(2026-12-10 수집 기준). 미추홀구 21개 동은 사이트 빈 응답으로 0건(파서·레지스트리는 12-03 검증 보고서 기준 연결, 사이트 복구 시 재수집). 부평구 22개 동은 봇 검사로 확인 불가해 excluded에 둔다. v0.10(2026-12-10) 수원 장안구 10·팔달구 10개 동 추가 → 32개 구 518개 동. 처인구·분당구는 직접 가져오기가 안 돼 pending에 두고, 계양구는 동 게시판 위치 미확인으로 excluded에 둔다. v0.11(2026-12-10) 인천·경기 178개 동 추가 — 고양시 덕양구 21·일산동구 12·일산서구 11, 화성시 16, 안산시 상록구 13·단원구 12, 평택시 17, 부천시 원미구 20·소사구 10·오정구 7, 인천 연수구 15·제물포구 18·영종구 6 → 45개 구 696개 동, 소식 6,713건(2026-12-10 수집 기준). 고양시·부천시는 excluded에서 활성으로 이동했다. 사유는 아래 pending/excluded에 기록돼 있다.
 gus:
 - gu: 서울 성동구
   board: 우리동 소식
@@ -4482,6 +4482,1612 @@ gus:
     verified_latest:
       title: 2027년 기준 중위소득 인상 안내
       date: '2026-11-19'
+- gu: 경기 고양시 덕양구
+  board: 동행정복지센터공지
+  direct_fetch: ok
+  note: 시청 통합 보드 1개(BD_selectBbsList.do?q_bbsCode=1071) + q_clCode 필터로 동별 분리. 담당부서 셀로 교차 검증한다. 목록 제목 셀의 카테고리 span([동명])은 제거한다(2026-12-10 라이브 검증, 2026-12-10 수집 21개 동).
+  dongs:
+  - dong: 주교동
+    q_clCode: '9'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=9
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 「청년 매입임대 예비입주자 모집」
+      date: '2026-12-09'
+  - dong: 원신동
+    q_clCode: '8'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=8
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 흥도동
+    q_clCode: '19'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=19
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 성사1동
+    q_clCode: '5'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=5
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 농식품바우처 신청 안내
+      date: '2026-12-10'
+  - dong: 성사2동
+    q_clCode: '6'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=6
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 효자동
+    q_clCode: '18'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=18
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」기관추천 장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 삼송1동
+    q_clCode: '7'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=7
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 장애정도 취소에 대한 사전통지서 반송에 따른 공시송달 공고
+      date: '2026-12-10'
+  - dong: 삼송2동
+    q_clCode: '40'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=40
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양창릉 S-２블록 공공분양주택 기관추천 특별공급 안내
+      date: '2026-12-09'
+  - dong: 창릉동
+    q_clCode: '10'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=10
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 고양동
+    q_clCode: '1'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=1
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 관산동
+    q_clCode: '2'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=2
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 능곡동
+    q_clCode: '3'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=3
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 화정1동
+    q_clCode: '16'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=16
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 청년 매입임대 예비입주자 모집
+      date: '2026-12-09'
+  - dong: 화정2동
+    q_clCode: '17'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=17
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 행주동
+    q_clCode: '14'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=14
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 행신1동
+    q_clCode: '11'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=11
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 「청년 매입임대 예비입주자 모집」안내
+      date: '2026-12-09'
+  - dong: 행신2동
+    q_clCode: '12'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=12
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 행신3동
+    q_clCode: '13'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=13
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 행신4동
+    q_clCode: '41'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=41
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 화전동
+    q_clCode: '15'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=15
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 대덕동
+    q_clCode: '4'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=4
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 청년 <매입임대 예비입주자 모집> 관련 홍보
+      date: '2026-12-08'
+- gu: 경기 고양시 일산동구
+  board: 동행정복지센터공지
+  direct_fetch: ok
+  note: 시청 통합 보드 1개(q_bbsCode=1071) + q_clCode 필터로 동별 분리. 담당부서 셀로 교차 검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 12개 동).
+  dongs:
+  - dong: 식사동
+    q_clCode: '25'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=25
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 중산1동
+    q_clCode: '29'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=29
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 중산2동
+    q_clCode: '42'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=42
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 평택「힐스테이트 고덕엘리스트」A31BL, A34BL, A35BL 장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 정발산동
+    q_clCode: '28'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=28
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 청년 매입임대 예비입주자 모집
+      date: '2026-12-09'
+  - dong: 풍산동
+    q_clCode: '30'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=30
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 백석1동
+    q_clCode: '23'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=23
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 백석2동
+    q_clCode: '24'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=24
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 「청년 매입임대 예비입주자 모집」
+      date: '2026-12-09'
+  - dong: 마두1동
+    q_clCode: '21'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=21
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 2차 「청년 매입임대 예비입주자 모집」관련 홍보
+      date: '2026-12-09'
+  - dong: 마두2동
+    q_clCode: '22'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=22
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 26년 청년 매입임대 신청 안내
+      date: '2026-12-09'
+  - dong: 장항1동
+    q_clCode: '26'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=26
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 장항2동
+    q_clCode: '27'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=27
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 수원 「수원당수 B-3블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 고봉동
+    q_clCode: '20'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=20
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+- gu: 경기 고양시 일산서구
+  board: 동행정복지센터공지
+  direct_fetch: ok
+  note: 시청 통합 보드 1개(q_bbsCode=1071) + q_clCode 필터로 동별 분리. 담당부서 셀로 교차 검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 11개 동).
+  dongs:
+  - dong: 일산1동
+    q_clCode: '34'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=34
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」기관추천 장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 일산2동
+    q_clCode: '35'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=35
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 양육비 선지급제 사업안내
+      date: '2026-08-04'
+  - dong: 일산3동
+    q_clCode: '36'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=36
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2027년 도약ON 학습지원사업 신청 안내
+      date: '2026-12-07'
+  - dong: 탄현1동
+    q_clCode: '39'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=39
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 탄현2동
+    q_clCode: '43'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=43
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 주엽1동
+    q_clCode: '37'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=37
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 주엽2동
+    q_clCode: '38'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=38
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 대화동
+    q_clCode: '31'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=31
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 한국실명예방재단 '저소득 아동청소년 눈 의료비 지원사업' 안내
+      date: '2026-09-14'
+  - dong: 송포동
+    q_clCode: '33'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=33
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 「고양창릉 S-2블록」공공분양 기관추천 특별공급(다문화가족)
+      date: '2026-12-08'
+  - dong: 덕이동
+    q_clCode: '32'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=32
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 2026년 한부모가족 및 청소년부모 아동양육비 지원 안내
+      date: '2026-07-06'
+  - dong: 가좌동
+    q_clCode: '44'
+    list_url: https://www.goyang.go.kr/dong/user/bbs/BD_selectBbsList.do?q_bbsCode=1071&q_clCode=44
+    page_unit: 10
+    board: 동행정복지센터공지
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+- gu: 경기 화성시
+  board: 우리마을새소식
+  direct_fetch: ok
+  note: 통합 보드 1개(BD_selectBbsList.do?q_bbsCode=1048) + q_deptCode 필터로 동별 분리. 담당부서 셀로 교차 검증한다. 읍 4·면 9는 제외하고 동 16개만 수집한다(2026-12-10 라이브 검증, 2026-12-10 수집 16개 동).
+  dongs:
+  - dong: 동탄1동
+    dept_code: '57700100000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700100000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 화성시 출산지원금 자가진단 서비스 운영에 따른 이용안내 및 홍보
+      date: '2026-12-02'
+  - dong: 동탄2동
+    dept_code: '57700110000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700110000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 아동수당 확대에 따른 지급절차 안내
+      date: '2026-03-24'
+  - dong: 동탄3동
+    dept_code: '57700120000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700120000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 2차 [청년 매입임대 예비입주자] 모집 안내
+      date: '2026-12-09'
+  - dong: 동탄4동
+    dept_code: '57700130000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700130000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 2차 청년 매입임대 예비입주자 모집 안내
+      date: '2026-12-08'
+  - dong: 동탄5동
+    dept_code: '57700140000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700140000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 화성시 장애인 평생학습 페스타 북토크 개최 안내 및 홍보
+      date: '2026-12-10'
+  - dong: 동탄6동
+    dept_code: '57700150000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700150000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: '[26년 GH 2차 매입임대 예비입주자 모집 안내]'
+      date: '2026-12-01'
+  - dong: 동탄7동
+    dept_code: '57700160000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700160000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 화성시 장애인 평생학습 페스타 북토크 개최 안내
+      date: '2026-12-10'
+  - dong: 동탄8동
+    dept_code: '57700170000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700170000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 2차「청년 매입임대 예비입주자 모집」 공고 안내
+      date: '2026-12-08'
+  - dong: 동탄9동
+    dept_code: '57700180000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57700180000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 화성시 장애인 평색학습페스타 「똑똑! 뭐든지학교」 원데이클래스 참가모임 모집 홍보
+      date: '2026-12-09'
+  - dong: 병점1동
+    dept_code: '57600090000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57600090000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 화성시 장애인 평생교육 정책·실천 세미나 개최 안내
+      date: '2026-12-10'
+  - dong: 병점2동
+    dept_code: '57600100000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57600100000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 홈방범 서비스 사업 안내
+      date: '2026-03-25'
+  - dong: 진안동
+    dept_code: '57600080000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57600080000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 화성 「야목역 서희스타힐스 그랜드힐」 장애인 특별공급 안내
+      date: '2026-06-15'
+  - dong: 반월동
+    dept_code: '57600110000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57600110000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 2차 청년 매입임대 예비입주자 모집 안내
+      date: '2026-12-09'
+  - dong: 화산동
+    dept_code: '57600120000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57600120000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 신규 주민등록증 발급 안내 공고(2009년 8월생)
+      date: '2026-08-28'
+  - dong: 기배동
+    dept_code: '57500120000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57500120000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 화성시 장애인 평생학습 페스타 「똑똑! 뭐든지학교」 원데이클래스 참가모임 모집
+      date: '2026-12-09'
+  - dong: 새솔동
+    dept_code: '57400220000'
+    list_url: https://www.hscity.go.kr/town/user/bbs/BD_selectBbsList.do?q_bbsCode=1048&q_deptCode=57400220000
+    page_unit: 10
+    board: 우리마을새소식
+    verified_latest:
+      title: 2026년 틈새돌봄 사업(야간연장, 거점형 돌봄) 안내
+      date: '2026-10-27'
+- gu: 경기 안산시 상록구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: 동별 보드 selectPageListBbs.do + bbs_code(D0001~D0013). 고정 공지([공지] 행)는 제외한다. 상세 URL은 페이지 내 JS fnGoDetail 패턴에서 확인한 selectBbsDetail.do?bbs_code=..&bbs_seq=.. 로 만든다(2026-12-10 라이브 검증, 2026-12-10 수집 13개 동).
+  dongs:
+  - dong: 일동
+    bbs_code: D0001
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0001
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 민요(국악) 프로그램 개설 안내
+      date: '2026-12-08'
+  - dong: 이동
+    bbs_code: D0002
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0002
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 사동
+    bbs_code: D0003
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0003
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록 무단전출자 최고 공고
+      date: '2026-12-03'
+  - dong: 사이동
+    bbs_code: D0004
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0004
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 신규주민등록증 발급통지서 반송자 공고(2009년10월)
+      date: '2026-12-09'
+  - dong: 해양동
+    bbs_code: D0005
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0005
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 해양동 주민자치센터 프로그램 강사 선정결과 공고
+      date: '2026-12-08'
+  - dong: 본오1동
+    bbs_code: D0006
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0006
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 ~ 2027년 초등방학 틈새돌봄 지원 사업 안내
+      date: '2026-12-08'
+  - dong: 본오2동
+    bbs_code: D0007
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0007
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 본오2동 주민자치센터 자원봉사자 공개모집 공고
+      date: '2026-12-10'
+  - dong: 본오3동
+    bbs_code: D0008
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0008
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 부곡동
+    bbs_code: D0009
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0009
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 월피동
+    bbs_code: D0010
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0010
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 직권조치 통지 및 공고
+      date: '2026-12-07'
+  - dong: 성포동
+    bbs_code: D0011
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0011
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 성포동 통장 공개모집 공고(15통, 35통, 36통, 57통, 59통, 60통(6개통) )
+      date: '2026-12-09'
+  - dong: 반월동
+    bbs_code: D0012
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0012
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 안산동
+    bbs_code: D0013
+    gu_path: sangnokgu
+    list_url: https://www.ansan.go.kr/sangnokgu/common/bbs/selectPageListBbs.do?bbs_code=D0013
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 주민등록 무단전출자에 대한 최고 공고
+      date: '2026-12-04'
+- gu: 경기 안산시 단원구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: 동별 보드 selectPageListBbs.do + bbs_code(D0014~D0025). 고정 공지([공지] 행)는 제외한다. 상세 URL은 selectBbsDetail.do?bbs_code=..&bbs_seq=.. 로 만든다(2026-12-10 라이브 검증, 2026-12-10 수집 12개 동).
+  dongs:
+  - dong: 와동
+    bbs_code: D0014
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0014
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 와동 통장(40통) 1차 공개모집 공고
+      date: '2026-12-09'
+  - dong: 고잔동
+    bbs_code: D0015
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0015
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 신규 주민등록증 발급통지서 교부 불능자에 대한 공고(2009년 11월생)
+      date: '2026-12-10'
+  - dong: 중앙동
+    bbs_code: D0016
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0016
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 중앙동 통장(40통) 2차 공개모집 공고
+      date: '2026-12-10'
+  - dong: 호수동
+    bbs_code: D0017
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0017
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 호수동 주민자치센터(별관) 수강생 모집 안내
+      date: '2026-12-09'
+  - dong: 원곡동
+    bbs_code: D0018
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0018
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 직권조치결과 통지 및 공고
+      date: '2026-12-04'
+  - dong: 백운동
+    bbs_code: D0019
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0019
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-07'
+  - dong: 신길동
+    bbs_code: D0020
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0020
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 신길동 통장(8, 32통) 공개모집(3차) 공고
+      date: '2026-12-10'
+  - dong: 초지동
+    bbs_code: D0021
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0021
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 장기 거주불명자 직권조치 공고
+      date: '2026-12-07'
+  - dong: 선부1동
+    bbs_code: D0022
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0022
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 신규주민등록증 발급통지서 교부 불능자에 대한 공고 (2009년 11월생)
+      date: '2026-12-09'
+  - dong: 선부2동
+    bbs_code: D0023
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0023
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 장애정도 재판정 통보 안내문 반송에 따른 공시송달 공고
+      date: '2026-12-01'
+  - dong: 선부3동
+    bbs_code: D0024
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0024
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 대부동
+    bbs_code: D0025
+    gu_path: danwongu
+    list_url: https://www.ansan.go.kr/danwongu/common/bbs/selectPageListBbs.do?bbs_code=D0025
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 주민등록 사실조사 최고장 반송에 따른 최고 공고
+      date: '2026-12-09'
+- gu: 경기 평택시
+  board: 공지사항
+  direct_fetch: ok
+  note: 공통게시판 bcIdx=41 + 동별 mid. 15개 동은 base+0400이나 고덕1동(0104260300)·고덕2동(0104250800)은 패턴과 다름(확인값 그대로 기록). 비공개글('N')은 제외한다. 읍 4·면 5는 제외하고 동 17개만 수집한다. 송북동·동삭동 보드는 오래됨(2026-12-10 라이브 검증, 2026-12-10 수집 17개 동).
+  dongs:
+  - dong: 중앙동
+    mid: '0104100400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104100400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 2027년 중앙동「노인일자리 및 사회활동 지원사업」 참여자 모집 안내
+      date: '2026-11-27'
+  - dong: 서정동
+    mid: '0104110400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104110400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 송탄동
+    mid: '0104120400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104120400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 지산동
+    mid: '0104130400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104130400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 송북동
+    mid: '0104140400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104140400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 구리「구리갈매역세권 B-1블록 신안인스빌 디센트」장애인 특별공급 안내
+      date: '2026-10-07'
+  - dong: 신장1동
+    mid: '0104150400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104150400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 2027년도 신장1동 노인일자리사업 참여자 모집
+      date: '2026-11-26'
+  - dong: 신장2동
+    mid: '0104160400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104160400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 신평동
+    mid: '0104170400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104170400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 원평동
+    mid: 0104180400
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104180400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 「수원당수 B-3블록」 공공분양 기관추천 특별공급 안내(다문화가족)
+      date: '2026-12-03'
+  - dong: 통복동
+    mid: 0104190400
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104190400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 비전1동
+    mid: '0104200400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104200400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 비전2동
+    mid: '0104210400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104210400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 세교동
+    mid: '0104220400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104220400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 용이동
+    mid: '0104230400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104230400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 고양 「창릉 S-2 블록」장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 동삭동
+    mid: '0104240400'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104240400
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 2026년 하반기 지역사회서비스투자사업 이용자 모집 안내
+      date: '2026-06-19'
+  - dong: 고덕1동
+    mid: '0104260300'
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104260300
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 2026년 12월 반상회보
+      date: '2026-12-09'
+  - dong: 고덕2동
+    mid: 0104250800
+    list_url: https://www.pyeongtaek.go.kr/org/board/post/list.do?bcIdx=41&mid=0104250800
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 「고양창릉 S-2블록」공공분양 기관추천 특별공급안내(다문화가족)
+      date: '2026-12-09'
+- gu: 경기 부천시 원미구
+  board: 동소식
+  direct_fetch: ok
+  note: basicboard div 목록(<ul class="tbody list">). 동별 boardtypeid+menuid. 페이지 <title>의 동명으로 매핑을 재검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 20개 동).
+  dongs:
+  - dong: 심곡1동
+    boardid: 1000492
+    boardtypeid: 28114
+    menuid: '170005002005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28114&menuid=170005002005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년 민방위 1차 보충 교육(사이버교육)훈련 통지서 반송에 따른 공시송달 공고
+      date: '2026-09-28'
+  - dong: 심곡2동
+    boardid: 1000492
+    boardtypeid: 28126
+    menuid: '170005003005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28126&menuid=170005003005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 심곡2동 통장 임명 공고
+      date: '2026-12-10'
+  - dong: 심곡3동
+    boardid: 1000492
+    boardtypeid: 28138
+    menuid: '170005004005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28138&menuid=170005004005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027학년도 교육급여 신청안내
+      date: '2026-11-20'
+  - dong: 원미1동
+    boardid: 1000492
+    boardtypeid: 28150
+    menuid: '170005005005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28150&menuid=170005005005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 「왕숙 한신더휴 센텀」기관추천 특별공급 안내(다문화가족 대상)
+      date: '2026-10-30'
+  - dong: 원미2동
+    boardid: 1000492
+    boardtypeid: 28162
+    menuid: '170005006005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28162&menuid=170005006005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 청년 생애 첫 연금보험료 지원 안내
+      date: '2026-12-09'
+  - dong: 소사동
+    boardid: 1000492
+    boardtypeid: 28174
+    menuid: '170005007005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28174&menuid=170005007005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 긴급복지 위기상담 콜센터(핫라인) 안내
+      date: '2026-11-03'
+  - dong: 역곡1동
+    boardid: 1000492
+    boardtypeid: 28186
+    menuid: '170005008005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28186&menuid=170005008005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 경기도 사회연대경제 청년 일경험 시범사업 참여청년 모집 안내
+      date: '2026-11-18'
+  - dong: 역곡2동
+    boardid: 1000492
+    boardtypeid: 28198
+    menuid: '170005009005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28198&menuid=170005009005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 역곡2동 라인댄스반, 원미구 주민자치프로그램 경연대회 최우수상 수상
+      date: '2026-10-26'
+  - dong: 춘의동
+    boardid: 1000492
+    boardtypeid: 28210
+    menuid: '170005010005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28210&menuid=170005010005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (안내)경기도 긴급복지 위기상담 콜센터(핫라인) 운영
+      date: '2026-11-04'
+  - dong: 도당동
+    boardid: 1000492
+    boardtypeid: 28222
+    menuid: '170005011005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28222&menuid=170005011005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년 「긴급복지 위기상담 콜센터」 홍보
+      date: '2026-11-03'
+  - dong: 약대동
+    boardid: 1000492
+    boardtypeid: 28234
+    menuid: '170005012005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28234&menuid=170005012005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 긴급복지 위기상담 콜센터(핫라인) 안내
+      date: '2026-11-04'
+  - dong: 중동
+    boardid: 1000492
+    boardtypeid: 28246
+    menuid: '170005013005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28246&menuid=170005013005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 중1동
+    boardid: 1000492
+    boardtypeid: 28258
+    menuid: '170005014005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28258&menuid=170005014005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 중1동 통장 임명 공고
+      date: '2026-11-17'
+  - dong: 중2동
+    boardid: 1000492
+    boardtypeid: 28270
+    menuid: '170005015005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28270&menuid=170005015005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 공동주택·학교 가을철 낙엽 무상수거 안내
+      date: '2026-11-11'
+  - dong: 중3동
+    boardid: 1000492
+    boardtypeid: 28282
+    menuid: '170005016005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28282&menuid=170005016005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 중3동 주민자치센터 자원봉사자 모집 공고
+      date: '2026-12-01'
+  - dong: 중4동
+    boardid: 1000492
+    boardtypeid: 28294
+    menuid: '170005017005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28294&menuid=170005017005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 11월 안전점검의 날 홍보
+      date: '2026-11-09'
+  - dong: 상동
+    boardid: 1000492
+    boardtypeid: 28306
+    menuid: '170005018005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28306&menuid=170005018005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 장애인 주치의 시범사업 안내
+      date: '2026-09-09'
+  - dong: 상1동
+    boardid: 1000492
+    boardtypeid: 28318
+    menuid: '170005019005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28318&menuid=170005019005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 인천「검단 서해그랑블 라비에」장애인 특별공급 안내
+      date: '2026-12-10'
+  - dong: 상2동
+    boardid: 1000492
+    boardtypeid: 28330
+    menuid: '170005020005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28330&menuid=170005020005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 상3동
+    boardid: 1000492
+    boardtypeid: 28342
+    menuid: '170005021005001'
+    list_url: https://wonmi.bucheon.go.kr/site/program/board/basicboard/list?boardid=1000492&boardtypeid=28342&menuid=170005021005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+- gu: 경기 부천시 소사구
+  board: 동소식
+  direct_fetch: ok
+  note: basicboard div 목록. 동별 boardtypeid+menuid. 페이지 <title>의 동명으로 매핑을 재검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 10개 동).
+  dongs:
+  - dong: 심곡본1동
+    boardid: 995445
+    boardtypeid: 28364
+    menuid: '171005002005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28364&menuid=171005002005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-09'
+  - dong: 심곡본동
+    boardid: 995445
+    boardtypeid: 28376
+    menuid: '171005003005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28376&menuid=171005003005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 부천시 마을공동체 거점공간「마을 온돌」홍보
+      date: '2026-10-16'
+  - dong: 소사본동
+    boardid: 995445
+    boardtypeid: 28388
+    menuid: '171005004005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28388&menuid=171005004005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027학년도 초등학교 통학구역 행정예고 알림
+      date: '2026-10-30'
+  - dong: 소사본1동
+    boardid: 995445
+    boardtypeid: 28400
+    menuid: '171005005005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28400&menuid=171005005005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양「창릉 S-2 블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 범박동
+    boardid: 995445
+    boardtypeid: 28412
+    menuid: '171005006005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28412&menuid=171005006005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 범박동 주민자치회 및 주민자치센터 자원봉사자 모집 공고
+      date: '2026-12-08'
+  - dong: 옥길동
+    boardid: 995445
+    boardtypeid: 28424
+    menuid: '171005007005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28424&menuid=171005007005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 다중이용시설 화재 발생 시 행동요령 안내
+      date: '2026-11-06'
+  - dong: 괴안동
+    boardid: 995445
+    boardtypeid: 28436
+    menuid: '171005008005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28436&menuid=171005008005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 대설 대비 이렇게 행동하세요!
+      date: '2026-12-01'
+  - dong: 역곡3동
+    boardid: 995445
+    boardtypeid: 28448
+    menuid: '171005009005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28448&menuid=171005009005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 모바일 주민등록증 이용 활성화 홈보
+      date: '2026-10-15'
+  - dong: 송내1동
+    boardid: 995445
+    boardtypeid: 28460
+    menuid: '171005010005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28460&menuid=171005010005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 고양 「창릉 S-2블록」 장애인 특별공급 안내
+      date: '2026-12-08'
+  - dong: 송내2동
+    boardid: 995445
+    boardtypeid: 28472
+    menuid: '171005011005001'
+    list_url: https://sosa.bucheon.go.kr/site/program/board/basicboard/list?boardid=995445&boardtypeid=28472&menuid=171005011005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 송내2동 주민자치회 위원 공개모집 공고
+      date: '2026-12-02'
+- gu: 경기 부천시 오정구
+  board: 동소식
+  direct_fetch: ok
+  note: basicboard div 목록. 동별 boardtypeid+menuid. 페이지 <title>의 동명으로 매핑을 재검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 7개 동).
+  dongs:
+  - dong: 성곡동
+    boardid: 1003213
+    boardtypeid: 28020
+    menuid: '169005002005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28020&menuid=169005002005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2026년 4분기 민방위 비상급수시설 수질검사 결과 알림
+      date: '2026-12-09'
+  - dong: 원종1동
+    boardid: 1003213
+    boardtypeid: 28032
+    menuid: '169005003005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28032&menuid=169005003005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 부천「소사 휴먼빌」 장애인 특별공급 안내
+      date: '2026-11-12'
+  - dong: 원종2동
+    boardid: 1003213
+    boardtypeid: 28044
+    menuid: '169005004005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28044&menuid=169005004005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 원종2동 주민자치센터 프로그램 신설
+      date: '2026-11-04'
+  - dong: 고강본동
+    boardid: 1003213
+    boardtypeid: 28056
+    menuid: '169005005005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28056&menuid=169005005005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: '[행정] 2026년 4분기 민방위 비상급수시설 수질검사 결과 알림'
+      date: '2026-12-10'
+  - dong: 고강1동
+    boardid: 1003213
+    boardtypeid: 28068
+    menuid: '169005006005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28068&menuid=169005006005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027학년도 초등학교 통학구역 행정예고 알림
+      date: '2026-11-02'
+  - dong: 오정동
+    boardid: 1003213
+    boardtypeid: 28080
+    menuid: '169005007005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28080&menuid=169005007005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 긴급복지 핫라인 & 긴급복지위기상담 콜센터 안내
+      date: '2026-11-05'
+  - dong: 신흥동
+    boardid: 1003213
+    boardtypeid: 28092
+    menuid: '169005008005001'
+    list_url: https://ojeong.bucheon.go.kr/site/program/board/basicboard/list?boardid=1003213&boardtypeid=28092&menuid=169005008005001&pagesize=10
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 2027학년도 초등 취학통지 변동사항 안내
+      date: '2026-12-03'
+- gu: 인천 연수구
+  board: 동소식
+  direct_fetch: ok
+  note: 동별 서브사이트 .asp 보드 dong/sub/dongnews.asp?dong_idx=<N>. 당일 글은 날짜 대신 시각(HH:MM:SS)만 표시돼 수집일(오늘)로 채운다(2026-12-10 라이브 검증, 2026-12-10 수집 15개 동).
+  dongs:
+  - dong: 옥련1동
+    dong_idx: 17
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=17
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 기관추천 안내 (검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 옥련2동
+    dong_idx: 18
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=18
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 아이 꿈 수당 사업종료안내
+      date: '2026-12-10'
+  - dong: 선학동
+    dong_idx: 19
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=19
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양) 장애인특별공급(검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 연수1동
+    dong_idx: 20
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=20
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 기관추천대상 신청 안내(검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 연수2동
+    dong_idx: 21
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=21
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 아이 꿈 수당 사업종료안내
+      date: '2026-12-10'
+  - dong: 연수3동
+    dong_idx: 22
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=22
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 필름식 번호판 발급 중단 안내
+      date: '2026-11-30'
+  - dong: 청학동
+    dong_idx: 23
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=23
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: '[민간분양]장애인특별공급 기관추천대상자 모집안내( 검단 서해그랑블라비에)'
+      date: '2026-12-10'
+  - dong: 동춘1동
+    dong_idx: 24
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=24
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 아이 꿈 수당 사업종료 안내
+      date: '2026-12-09'
+  - dong: 동춘2동
+    dong_idx: 25
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=25
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 신청 안내(검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 동춘3동
+    dong_idx: 26
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=26
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 연수구 건축자산 홍보
+      date: '2026-12-09'
+  - dong: 송도1동
+    dong_idx: 39
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=39
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: (민간분양)장애인특별공급 기관추천대상 명단 제출요청(검단 서해그랑블라비에)
+      date: '2026-12-10'
+  - dong: 송도2동
+    dong_idx: 53
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=53
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 인천광역시 연수구 국공립어린이집 위탁운영자 모집 공고
+      date: '2026-12-09'
+  - dong: 송도3동
+    dong_idx: 64
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=64
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 인천광역시 연수구 국공립어린이집 위탁운영자 모집 공고 안내
+      date: '2026-12-10'
+  - dong: 송도4동
+    dong_idx: 70
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=70
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 아이 꿈 수당 사업종료 안내
+      date: '2026-12-09'
+  - dong: 송도5동
+    dong_idx: 77
+    list_url: https://www.yeonsu.go.kr/dong/sub/dongnews.asp?dong_idx=77
+    page_unit: 10
+    board: 동소식
+    verified_latest:
+      title: 인천광역시 연수구 국공립어린이집 위탁운영자 모집 공고
+      date: '2026-12-10'
+- gu: 인천 제물포구
+  board: 공지사항
+  direct_fetch: ok
+  note: JSP notice.jsp + bcd=notice(연안동만 bbsMsgList.do). 페이지 <title>의 동명과 상세 링크의 dong 파라미터로 매핑을 검증한다(2026-12-10 라이브 검증, 2026-12-10 수집 18개 동).
+  dongs:
+  - dong: 신포동
+    dong_code: sinpo
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=sinpo
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 연안동
+    dong_code: yeonan
+    pattern: bbsMsgList.do
+    list_url: https://www.jemulpo.go.kr/dong/bbs/bbsMsgList.do?bcd=notice&dong=yeonan
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 신흥동
+    dong_code: sinheung
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=sinheung
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 도원동
+    dong_code: dowon
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=dowon
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 율목동
+    dong_code: yulmok
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=yulmok
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 의료.요양통합돌봄사업 안내
+      date: '2026-12-10'
+  - dong: 동인천동
+    dong_code: dongincheon
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=dongincheon
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 개항동
+    dong_code: gaehang
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=gaehang
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 만석동
+    dong_code: manseok
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=manseok
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 화수1·화평동
+    dong_code: hwasu1_hwapyeong
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=hwasu1_hwapyeong
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 화수2동
+    dong_code: hwasu2
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=hwasu2
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송현1·2동
+    dong_code: songhyeon1_2
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songhyeon1_2
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송현3동
+    dong_code: songhyeon3
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songhyeon3
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송림1동
+    dong_code: songnim1
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songnim1
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송림2동
+    dong_code: songnim2
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songnim2
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송림3·5동
+    dong_code: songnim3_5
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songnim3_5
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송림4동
+    dong_code: songnim4
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songnim4
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+  - dong: 송림6동
+    dong_code: songnim6
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=songnim6
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 인천광역시 제물포구 송림6동 2기 주민자치회 주민자치위원 모집 공고
+      date: '2026-11-30'
+  - dong: 금창동
+    dong_code: geumchang
+    pattern: notice.jsp
+    list_url: https://www.jemulpo.go.kr/dong/sub/notice.jsp?dong=geumchang
+    page_unit: 10
+    board: 공지사항
+    verified_latest:
+      title: 아이 꿈 수당 사업 종료 안내
+      date: '2026-12-10'
+- gu: 인천 영종구
+  board: 우리동 소식
+  direct_fetch: ok
+  note: pst/list.do + pst_id=dong_tidings&dong_sn=<N>. 당일 글은 날짜 대신 시각만 표시돼 수집일(오늘)로 채운다. 3개 동은 8~9건만 있음(2026-12-10 라이브 검증, 2026-12-10 수집 6개 동, 55건).
+  dongs:
+  - dong: 영종동
+    dong_sn: 1
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=1
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 영종동 주민자치센터 체력단련실 단기 자원봉사자 공개모집 최종결과 공고
+      date: '2026-12-09'
+  - dong: 영종1동
+    dong_sn: 2
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=2
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2026년 의료급여 수급권자 건강검진 안내
+      date: '2026-12-09'
+  - dong: 영종2동
+    dong_sn: 3
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=3
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 도약ON 학습지원사업 신청 안내
+      date: '2026-12-10'
+  - dong: 운서1동
+    dong_sn: 4
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=4
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 2027년 운서1동 주민자치센터 자원봉사자 공개모집 결과 공고
+      date: '2026-12-09'
+  - dong: 운서2동
+    dong_sn: 5
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=5
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 운서2동 제6, 12통장 공개모집 결과 공고
+      date: '2026-12-09'
+  - dong: 용유동
+    dong_sn: 6
+    list_url: https://www.yeongjong.go.kr/dong/pst/list.do?pst_id=dong_tidings&dong_sn=6
+    page_unit: 10
+    board: 우리동 소식
+    verified_latest:
+      title: 용유동 외로움정책지원사업 안내
+      date: '2026-12-04'
 pending:
 - gu: 서울 용산구
   board: 새소식
@@ -4683,11 +6289,3 @@ excluded:
   board: 동소식
   dongs: 12
   reason: 2026-11-30 사전 조사에서 이 서버 접속 불가로 미확인이었고, 2026-12-10 재시도에서도 www.gyeyang.go.kr이 HTTP 000으로 열리지 않는다. 동 게시판 위치도 미확인이라 라이브 브라우저 경유 확인이 필요하다.
-- gu: 경기 고양시
-  board: 동소식
-  dongs: 41
-  reason: 2026-11-30 사전 조사에서 동 게시판 존재 자체가 미확인이었고, 2026-12-10 메인(https://www.goyang.go.kr/www/index.do, meta refresh 경유) 직접 확인에서도 '동소식' 언급이 0건이다. 동 관련 링크는 '동행정복지센터강좌'(q_bbsCode=1073, 강좌 게시판)뿐이다. 시청·구청 메뉴에 동별 소식 게시판이 있는지는 라이브 브라우저로 확인해야 한다.
-- gu: 경기 부천시
-  board: 동소식
-  dongs: 37
-  reason: 2026-11-30 사전 조사에서 동 게시판 미확인이었고, 2026-12-10 메인(https://www.bucheon.go.kr/site/main/index148) 직접 확인에서도 '동소식'·'행정복지센터' 언급이 0건이다. 시 단위 새소식 게시판만 보인다. 시청 메뉴·구청 사이트에 동별 소식 게시판이 있는지는 라이브 브라우저로 확인해야 한다.
