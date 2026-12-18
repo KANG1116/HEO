@@ -1,9 +1,73 @@
 {
   "service": "udong",
   "area": "서울 성동구 성수동 (시범)",
-  "generated_at_kst": "2026-12-14 17:57 KST",
-  "generated_at": "2026-12-14T17:57:52.932618+09:00",
+  "generated_at_kst": "2026-12-18 17:59 KST",
+  "generated_at": "2026-12-18T17:59:02.632063+09:00",
   "sources": [
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-18 18:02 KST",
+      "count": 4,
+      "note": "2026-12-18 18:02 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 12-18 새 공지 4건(2026년 평생교육이용권 사용기한 및 사용기관 알림, 2026 언더스탠드에비뉴 리테일샵, 사무공간 모집 공고, 「교제폭력·스토킹 레드플래그 10」 홍보, [성수 글로벌 체험센터] 겨울캠프 수강생 모집)을 추가했다. 복지 관련 새 제목은 평생교육이용권 알림과 교제폭력·스토킹 레드플래그 홍보 2건이다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-18 08:24 KST",
+      "count": 0,
+      "note": "2026-12-18 08:24 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 최신 글이 2026-12-17자 '2026년 연무장길 「성동형 보행 안전거리」 운영 안내 – 성탄절 기간(12.24.~26.) 추가 운영'(nttNo=364363)으로 이미 수집된 상태이며, 12-17 저녁 이후 새 공지는 없다. 복지 관련 새 제목도 없다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-17 20:26 KST",
+      "count": 6,
+      "note": "2026-12-17 20:26 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 12-17 새 공지 6건(2026년 연무장길 「성동형 보행 안전거리」 운영 안내 – 성탄절 기간(12.24.~26.) 추가 운영, 해체신고 공사감리자 지정 업무 개선 안내, 「특정건축물 정리에 관한 특별조치법」시행 안내, 2026년 성동구 10대 뉴스 선정결과 발표, [성동청소년성상담센터] 2027년 겨울방학 특강안내, 성수 창업보육실 입주기업 최종 선정 결과 공고)을 추가했다. 복지 관련 새 제목은 청소년성상담센터 겨울방학 특강 1건이다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-17 07:51 KST",
+      "count": 0,
+      "note": "2026-12-17 07:51 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 최신 글이 2026-12-16자 '독서당 인문아카데미센터 재개관'(nttNo=364305)으로 이미 수집된 상태이며, 12-16 저녁 이후 새 공지는 없다. 복지 관련 새 제목도 없다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-16 18:50 KST",
+      "count": 2,
+      "note": "2026-12-16 18:50 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 12-16 새 공지 2건(독서당 인문아카데미센터 재개관, 금호 글로벌 체험센터 1월 겨울방학 맞이 겨울캠프 프로그램 모집(초등 1~6학년))을 추가했다. 복지 관련 새 제목은 없다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-16 09:07 KST",
+      "count": 1,
+      "note": "2026-12-16 09:07 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 12-16 새 공지 1건(2026 성동문화재단 송년콘서트 '고마웠어, 올해도!')을 추가했다. 복지 관련 새 제목은 없다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-15 19:53 KST",
+      "count": 3,
+      "note": "2026-12-15 19:53 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 12-15 새 공지 3건(성동구인재육성장학재단 2027년 상반기 장학생 선발계획 알, 학부모 대상「학교폭력 예방교육」 실시, 겨울철 대비 가스보일러 안전관리 홍보)을 추가했다. 복지 관련 새 제목은 없다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "ok_via_browser",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "checked_at_kst": "2026-12-15 09:00 KST",
+      "count": 2,
+      "note": "2026-12-15 09:00 KST에 브라우저로 성동구청 새소식(bbsNo=183) RSS를 직접 확인했다. 최신은 2026-12-14이며 12-15 공지는 없고, 12-14 새 공지 2건(2026년 제27차 성동구 건축 전문위원회 （굴토, 해체） 심의결과 알림, 2026년 제19차 건축위원회（교통통합） 개최 결과 알림)을 추가했다. 복지 관련 새 제목은 없다."
+    },
     {
       "source": "seongdong_rss",
       "status": "ok_via_browser",
@@ -1207,9 +1271,252 @@
       "source": "seoul_reservation",
       "status": "missing_key",
       "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
+    },
+    {
+      "source": "seongdong_rss",
+      "status": "fetch_failed:RemoteDisconnected",
+      "url": "https://www.sd.go.kr/rssBbsNtt.do?bbsNo=183&integrDeptCode=",
+      "note": "이 서버에서 직접 가져오기가 끊겼다. 브라우저로는 읽힌다. 기존 소식을 유지한다."
+    },
+    {
+      "source": "seoul_reservation",
+      "status": "missing_key",
+      "note": "SEOUL_API_KEY가 없어서 예약 정보를 가져오지 않았다."
     }
   ],
   "notices": [
+    {
+      "title": "2026년 평생교육이용권 사용기한 및 사용기관 알림",
+      "category": "welfare",
+      "date": "2026-12-18",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364390"
+    },
+    {
+      "title": "2026 언더스탠드에비뉴 리테일샵, 사무공간 모집 공고",
+      "category": "life",
+      "date": "2026-12-18",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364382"
+    },
+    {
+      "title": "「교제폭력·스토킹 레드플래그 10」 홍보",
+      "category": "welfare",
+      "date": "2026-12-18",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364375"
+    },
+    {
+      "title": "[성수 글로벌 체험센터] 겨울캠프 수강생 모집",
+      "category": "event",
+      "date": "2026-12-18",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364374"
+    },
+    {
+      "title": "2026년 연무장길 「성동형 보행 안전거리」 운영 안내 – 성탄절 기간(12.24.~26.) 추가 운영",
+      "category": "life",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364363"
+    },
+    {
+      "title": "해체신고 공사감리자 지정 업무 개선 안내",
+      "category": "life",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364356"
+    },
+    {
+      "title": "「특정건축물 정리에 관한 특별조치법」시행 안내",
+      "category": "life",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364349"
+    },
+    {
+      "title": "2026년 성동구 10대 뉴스 선정결과 발표",
+      "category": "life",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364347"
+    },
+    {
+      "title": "[성동청소년성상담센터] 2027년 겨울방학 특강안내",
+      "category": "welfare",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364344"
+    },
+    {
+      "title": "성수 창업보육실 입주기업 최종 선정 결과 공고",
+      "category": "life",
+      "date": "2026-12-17",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364339"
+    },
+    {
+      "title": "독서당 인문아카데미센터 재개관",
+      "category": "event",
+      "date": "2026-12-16",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364305"
+    },
+    {
+      "title": "금호 글로벌 체험센터 1월 겨울방학 맞이 겨울캠프 프로그램 모집(초등 1~6학년)",
+      "category": "event",
+      "date": "2026-12-16",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364302"
+    },
+    {
+      "title": "2026 성동문화재단 송년콘서트 '고마웠어, 올해도!'",
+      "category": "event",
+      "date": "2026-12-16",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364294"
+    },
+    {
+      "title": "성동구인재육성장학재단 2027년 상반기 장학생 선발계획 알림",
+      "category": "life",
+      "date": "2026-12-15",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364284"
+    },
+    {
+      "title": "학부모 대상「학교폭력 예방교육」 실시",
+      "category": "life",
+      "date": "2026-12-15",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364266"
+    },
+    {
+      "title": "겨울철 대비 가스보일러 안전관리 홍보",
+      "category": "life",
+      "date": "2026-12-15",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364240"
+    },
+    {
+      "title": "2026년 제27차 성동구 건축 전문위원회 （굴토, 해체） 심의결과 알림",
+      "category": "life",
+      "date": "2026-12-14",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364239"
+    },
+    {
+      "title": "2026년 제19차 건축위원회（교통통합） 개최 결과 알림",
+      "category": "life",
+      "date": "2026-12-14",
+      "region": "서울 성동구",
+      "source": "성동구청 새소식",
+      "url": "https://sd.go.kr/main/selectBbsNttView.do?key=1472&bbsNo=183&nttNo=364238"
+    },
     {
       "title": "[성동구 마을자치지원센터] 성동마을 웹뉴스 우리동네 이야기를 수집하는 모아모아",
       "category": "life",

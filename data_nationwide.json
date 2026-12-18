@@ -1,7 +1,7 @@
 {
   "service": "udong",
-  "generated_at_kst": "2026-12-14 17:57 KST",
-  "generated_at": "2026-12-14T17:57:52.932618+09:00",
+  "generated_at_kst": "2026-12-18 17:59 KST",
+  "generated_at": "2026-12-18T17:59:02.632063+09:00",
   "regions": [
     {
       "region": "서울 강남구",
@@ -11,6 +11,46 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2026년 성범죄 경력자 취업 점검․확인결과 공개(대중문화예술기획업소, 영화상영관, 청소년노래연습장, 게임제공업소)",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 강남구",
+          "source": "강남구청 공지사항",
+          "url": "https://www.gangnam.go.kr/board/B_000001/1076764/view.do"
+        },
+        {
+          "title": "2026년 제5회 강남구 도시·건축공동위원회 개최 결과",
+          "category": "work",
+          "date": "2026-12-18",
+          "region": "서울 강남구",
+          "source": "강남구청 공지사항",
+          "url": "https://www.gangnam.go.kr/board/B_000001/1076763/view.do"
+        },
+        {
+          "title": "의료용 마약류 ADHD치료제 및 프로포폴 안전사용기준 개정 알림",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "서울 강남구",
+          "source": "강남구청 공지사항",
+          "url": "https://www.gangnam.go.kr/board/B_000001/1076762/view.do"
+        },
+        {
+          "title": "C형 간염 예방 수칙 및 진단.치료 연계 의료기관 현황 안내",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "서울 강남구",
+          "source": "강남구청 공지사항",
+          "url": "https://www.gangnam.go.kr/board/B_000001/1076760/view.do"
+        },
+        {
+          "title": "◆2026년 자동심장충격기(AED) 설치기관 서면점검 안내◆",
+          "category": "life",
+          "date": "2026-12-09",
+          "region": "서울 강남구",
+          "source": "강남구청 공지사항",
+          "url": "https://www.gangnam.go.kr/board/B_000001/1076757/view.do"
+        },
         {
           "title": "2027년 세곡보건지소 【건강수명플러스아카데미】 1기 참여자 모집",
           "category": "life",
@@ -36,14 +76,6 @@
           "url": "https://www.gangnam.go.kr/board/B_000001/1076758/view.do"
         },
         {
-          "title": "◆2026년 자동심장충격기(AED) 설치기관 서면점검 안내◆",
-          "category": "life",
-          "date": "2026-12-09",
-          "region": "서울 강남구",
-          "source": "강남구청 공지사항",
-          "url": "https://www.gangnam.go.kr/board/B_000001/1076757/view.do"
-        },
-        {
           "title": "2026년 강남구 청소대행업체 평가결과",
           "category": "life",
           "date": "2026-12-07",
@@ -58,38 +90,6 @@
           "region": "서울 강남구",
           "source": "강남구청 공지사항",
           "url": "https://www.gangnam.go.kr/board/B_000001/1076755/view.do"
-        },
-        {
-          "title": "「2026년 강남구 미취업 청년 어학·자격시험 응시료 지원사업」 신청 마감 안내",
-          "category": "welfare",
-          "date": "2026-12-07",
-          "region": "서울 강남구",
-          "source": "강남구청 공지사항",
-          "url": "https://www.gangnam.go.kr/board/B_000001/1076754/view.do"
-        },
-        {
-          "title": "호흡기세포융합바이러스(RSV) 감염증 예방 수칙 안내",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "서울 강남구",
-          "source": "강남구청 공지사항",
-          "url": "https://www.gangnam.go.kr/board/B_000001/1076752/view.do"
-        },
-        {
-          "title": "도시관리계획(역삼동 653-4 지구단위계획) 결정(변경)(안) 열람공고",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "서울 강남구",
-          "source": "강남구청 공지사항",
-          "url": "https://www.gangnam.go.kr/board/B_000001/1076751/view.do"
-        },
-        {
-          "title": "건강할 때 더 건강하게! 인플루엔자(독감) 예방접종 하세요!",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "서울 강남구",
-          "source": "강남구청 공지사항",
-          "url": "https://www.gangnam.go.kr/board/B_000001/1076750/view.do"
         }
       ]
     },
@@ -102,84 +102,84 @@
       "count": 10,
       "notices": [
         {
-          "title": "2026 주민등록 사실조사 주민등록 직권조치 결과 공고",
+          "title": "반포종합운동장 배드민턴장 2027년 상반기 코트 정기배정 결과 안내",
           "category": "life",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413215"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413303"
         },
         {
-          "title": "주민등록 무단전출자 직권조치 결과공고",
+          "title": "가축(우제류) 등에 대한 일시 이동중지 명령",
           "category": "life",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413214"
-        },
-        {
-          "title": "서초구보건소 만성질환관리팀 기간제근로자 (간호사, 영양사) 채용공고",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "서울 서초구",
-          "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413211"
-        },
-        {
-          "title": "올바른 주정차로 만드는 우리 동네 겨울철 안전",
-          "category": "life",
-          "date": "2026-12-12",
-          "region": "서울 서초구",
-          "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413209"
-        },
-        {
-          "title": "방배3동 통장 공개모집 재공고(제22통, 제26통)",
-          "category": "life",
-          "date": "2026-12-11",
-          "region": "서울 서초구",
-          "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413208"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413302"
         },
         {
           "title": "강남역 집회 관련 버스 정류소 무정차 운행 안내",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-17",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413204"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413297"
         },
         {
-          "title": "◆ [방배1동 자치회관] 2027년 1분기 프로그램 수강생 모집 ◆",
+          "title": "2026년 제7회 반포1동 통장심사위원회 회의록 공개",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413194"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413279"
         },
         {
-          "title": "가축(산란계) 등에 대한 일시 이동중지 명령",
+          "title": "방배1동 통장 공개모집 재공고 (21통)",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413193"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413278"
         },
         {
-          "title": "『2027년 서초구 소식지 제작 용역』 소식지 시안 제작 자료",
+          "title": "서초2동 통장 모집 공고(6,13,15,16,31통)",
           "category": "life",
-          "date": "2026-12-10",
+          "date": "2026-12-16",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413186"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413271"
         },
         {
-          "title": "2027년 겨울방학 행정인턴(대학생·청년) 추첨결과 선발 명단공개 및 근무확정 등록 안내",
+          "title": "방배2동 통장 공개모집 재공고(33통)",
           "category": "life",
-          "date": "2026-12-10",
+          "date": "2026-12-16",
           "region": "서울 서초구",
           "source": "서초구청 공지사항",
-          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413185"
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413264"
+        },
+        {
+          "title": "[서초창업스테이션] 서리풀 창업 모자이크 토크콘서트 안내",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "서울 서초구",
+          "source": "서초구청 공지사항",
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413262"
+        },
+        {
+          "title": "★방배본동 자치회관★ 2027년 1분기(1월~3월) 프로그램 수강생 모집 안내",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "서울 서초구",
+          "source": "서초구청 공지사항",
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413258"
+        },
+        {
+          "title": "2027년 1분기 서초1동 자치회관 프로그램 수강생 모집",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "서울 서초구",
+          "source": "서초구청 공지사항",
+          "url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=57&bcIdx=413255"
         }
       ]
     },
@@ -191,6 +191,30 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2027~ 2028년 스마트시설물 통합유지관리 용역 제안서평가결과 공개",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 노원구",
+          "source": "노원구청 공지사항",
+          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261218175815959"
+        },
+        {
+          "title": "육아종합지원센터 1월 프로그램 안내",
+          "category": "welfare",
+          "date": "2026-12-17",
+          "region": "서울 노원구",
+          "source": "노원구청 공지사항",
+          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261217162840555"
+        },
+        {
+          "title": "불암산아트포레 갤러리 도자공예전 「Berry Happy」 전시 개최 안내",
+          "category": "event",
+          "date": "2026-12-16",
+          "region": "서울 노원구",
+          "source": "노원구청 공지사항",
+          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261216215854970"
+        },
         {
           "title": "2027년 제1기 「노원 원어민 영어 화상학습」 수강생 모집 안내",
           "category": "life",
@@ -206,14 +230,6 @@
           "region": "서울 노원구",
           "source": "노원구청 공지사항",
           "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261211172120832"
-        },
-        {
-          "title": "하계청솔아파트 재건축사업 공공지원 추진위원회 구성 정비사업전문관리용역 제안서평가 결과 안내",
-          "category": "welfare",
-          "date": "2026-12-10",
-          "region": "서울 노원구",
-          "source": "노원구청 공지사항",
-          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261210165116752"
         },
         {
           "title": "2027년도 수락산역 복합문화공간 갤러리 대관 신청 안내",
@@ -254,22 +270,6 @@
           "region": "서울 노원구",
           "source": "노원구청 공지사항",
           "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261207160956336"
-        },
-        {
-          "title": "정부 인증기관 가사서비스 누리집「가사랑」안내",
-          "category": "life",
-          "date": "2026-12-06",
-          "region": "서울 노원구",
-          "source": "노원구청 공지사항",
-          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261206164426378"
-        },
-        {
-          "title": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집",
-          "category": "welfare",
-          "date": "2026-12-06",
-          "region": "서울 노원구",
-          "source": "노원구청 공지사항",
-          "url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_estnColumn1=11&q_bbscttSn=20261206141440391"
         }
       ]
     },
@@ -282,84 +282,84 @@
       "count": 10,
       "notices": [
         {
-          "title": "[구로구체육회 운영] 2027년 상반기 생활체육교실 수강생 모집 안내",
+          "title": "구로구 견인차량보관소 장기 미 반환차량 공매 입찰공고",
           "category": "life",
-          "date": "2026-12-14",
+          "date": "2026-12-17",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242912"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=243021"
         },
         {
-          "title": "G구로수호대 기후행동 실천수기 공모전 우수작 선정자 발표",
-          "category": "life",
-          "date": "2026-12-11",
+          "title": "2027년 구로구 임신부 및 배우자 백일해 예방접종 지원사업 안내",
+          "category": "welfare",
+          "date": "2026-12-17",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242859"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=243019"
         },
         {
-          "title": "마을버스 구로02번 노선 조정 안내",
+          "title": "2026년 제2회 구로구 적극행정 우수사례 안내",
           "category": "life",
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242846"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=243013"
         },
         {
-          "title": "수용재결서 보상금 지급 및 공탁 통지 반송분 공시송달 공고 게제(영선2-2지구 정비사업)",
-          "category": "life",
-          "date": "2026-12-10",
+          "title": "위반건축물 양성화 시행 안내",
+          "category": "work",
+          "date": "2026-12-17",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242836"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=243010"
         },
         {
-          "title": "항동 국민체육센터 건립공사 감독권한대행 등 건설사업관리용역 참여기술인 면접평가 결과 공개",
-          "category": "urgent",
-          "date": "2026-12-10",
+          "title": "난방에너지 절감 시민 실천 안내",
+          "category": "life",
+          "date": "2026-12-16",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242833"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242975"
         },
         {
-          "title": "2027년 상반기 구로4동 자치회관 프로그램 프리랜서 강사 선정 결과 공고",
+          "title": "제안서 평가 결과 공개(2027년 구로구 정보화교육 운영)",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242811"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242972"
         },
         {
-          "title": "「우리아이 게임세계, 부모도 로그인!」학부모 설명회",
-          "category": "life",
-          "date": "2026-12-09",
+          "title": "신속통합기획 주택재개발사업 정비계획 수립 관련 주민 설문조사 안내(온수동 62번지 일대)",
+          "category": "work",
+          "date": "2026-12-15",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242801"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242951"
         },
         {
-          "title": "구로구 월간 감염병 소식지 (12월호)",
+          "title": "구로구 공공문화시설 셔틀버스 「구로타고」시범운행 안내",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-15",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242792"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242950"
         },
         {
-          "title": "2027년 서울시 마을기업 모집 공고",
-          "category": "life",
-          "date": "2026-12-09",
+          "title": "2027년 유·청소년 스포츠강좌이용권 추가모집 안내(~26.12.25.까지)",
+          "category": "event",
+          "date": "2026-12-15",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242788"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242948"
         },
         {
-          "title": "주정차 위반 과태료 사전통지서 반송분 공시송달 공고",
+          "title": "11~12월의 기후행동 실천서약 선정",
           "category": "life",
-          "date": "2026-12-08",
+          "date": "2026-12-15",
           "region": "서울 구로구",
           "source": "구로구청 새소식",
-          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242768"
+          "url": "http://www.guro.go.kr/www/selectBbsNttView.do?key=1790&bbsNo=662&nttNo=242946"
         }
       ]
     },
@@ -372,84 +372,84 @@
       "count": 10,
       "notices": [
         {
-          "title": "금천구, 제5차 국가철도망 지티엑스(GTX-D) 반영 환영 “출퇴근 여건 개선될 것”",
-          "category": "life",
-          "date": "2026-12-11",
+          "title": "금천구, 2년 연속 교육부장관상… 함께 키우는 초등돌봄의 새로운 길을 열다",
+          "category": "welfare",
+          "date": "2026-12-16",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272200"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272270"
         },
         {
-          "title": "구세군-금천구상공회, 자선냄비 시종식으로 연말 나눔 시작",
+          "title": "금천구, 겨울철 어려운 이웃 위한 나눔 이어져",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272199"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272269"
         },
         {
-          "title": "금천구, 세대 잇는 하모니… ‘어울림 경로당 작은 음악회’ 개최",
+          "title": "금천구, 안양천에 주민이 머물고 쉬어가는 수변공간 조성",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272198"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272268"
         },
         {
-          "title": "금천구 시흥5동 자율방범대, 베스트 선정… 서울 25개 자치구 중 1위",
+          "title": "금천구, 12월 자동차세 납부 잊지 마세요",
           "category": "life",
-          "date": "2026-12-10",
+          "date": "2026-12-16",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272187"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272267"
         },
         {
-          "title": "금천구, 식물로 마음을 돌보는 ‘자연이 건네는 치유’ 전시회 개최",
-          "category": "event",
-          "date": "2026-12-10",
+          "title": "금천구보건소, 통합돌봄 성과 인정받아 장관 표창 및 최우수상 수상",
+          "category": "welfare",
+          "date": "2026-12-16",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272186"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272266"
         },
         {
-          "title": "금천구, 서울 자치구 최초 스마트 핫팩 자판기 운영",
+          "title": "“숲 속 정원에서 쉬고 운동하고” 금천구, 목골공원 조성",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-14",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272142"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272245"
         },
         {
-          "title": "금천구, 어린이부터 어르신까지… 세대를 잇는 따뜻한 나눔",
+          "title": "주민과의 약속, ‘주민’과 함께 논의한다",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-14",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272140"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272244"
         },
         {
-          "title": "제6기 금천 청년네트워크, 한 해 활동 돌아보는 성과공유회 개최",
+          "title": "금천구, ‘새 단장 금나래아트홀’ 2027년 상반기 정기대관 접수",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-14",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272139"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272243"
         },
         {
-          "title": "“2027년 인공지능(AI) 중심 금천구 행정 대전환 시작” 간부공무원 대상 교육",
+          "title": "동일여고 ‘희망드리미’ 동아리, 시흥2동 주민자치회와 재능 나눔",
           "category": "life",
-          "date": "2026-12-09",
+          "date": "2026-12-14",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272138"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272242"
         },
         {
-          "title": "금천구, 화재 대비 ‘민관 합동 안전점검의 날 캠페인’ 진행",
-          "category": "life",
-          "date": "2026-12-09",
+          "title": "청소년의 든든한 버팀목, 금천구청소년상담복지센터 최우수기관 선정",
+          "category": "welfare",
+          "date": "2026-12-14",
           "region": "서울 금천구",
           "source": "금천구청 보도자료",
-          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272137"
+          "url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=297&amp;bbsNo=8&amp;nttNo=272241"
         }
       ],
       "board_note": "보도자료 게시판이다. 공지 게시판(bbsNo)은 별도 확인이 필요하다."
@@ -463,9 +463,73 @@
       "count": 10,
       "notices": [
         {
+          "title": "2027년 대구광역시 승강기 안전관리 시행계획",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836258"
+        },
+        {
+          "title": "제안서 평가 결과(2027년 온라인 소통 플랫폼 통합 유지관리 용역)",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836276"
+        },
+        {
+          "title": "대구 고향사랑기부제 2026년 연말 이벤트 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836247"
+        },
+        {
+          "title": "전자대금청구시스템(e호조+빌) 의무 시행에 따른 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836107"
+        },
+        {
+          "title": "2027년 청년마을 만들기 사업 설명회 개최 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836016"
+        },
+        {
+          "title": "2026년도 국민권익위원회 주관 공공기관 종합청렴도 평가 결과 알림",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=836006"
+        },
+        {
+          "title": "(대구광역시 동구) 무인민원발급기 서비스 일시 중단 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835863"
+        },
+        {
+          "title": "대구광역시 홈페이지 서비스 일시 중단 안내['26. 12. 16.(수) 18:00 ~ 12.17.(목) 06:00]",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "대구광역시",
+          "source": "대구시 공지사항",
+          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835737"
+        },
+        {
           "title": "2026년도 제2기분 자동차세 납부기간 안내",
           "category": "life",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "대구광역시",
           "source": "대구시 공지사항",
           "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835596"
@@ -473,74 +537,10 @@
         {
           "title": "2026 청년창업펀드 결성 및 투자설명회(IR데모데이) 개최(12.21)",
           "category": "life",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "대구광역시",
           "source": "대구시 공지사항",
           "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835533"
-        },
-        {
-          "title": "2026 창업초기펀드 결성 및 제65차 대구스타트업 리더스포럼 개최",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835542"
-        },
-        {
-          "title": "2026년 대구우수식품 특별판매전 운영 안내",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835265"
-        },
-        {
-          "title": "대구시 홈페이지 서비스 일시 중단 안내(2026. 12. 12. 18:00~24:00)",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835362"
-        },
-        {
-          "title": "대구시 홈페이지 서비스 일시 중단(순단) 안내(2026. 12. 10. 19:00~23:00)",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835329"
-        },
-        {
-          "title": "2027 대구핫페스티벌 페러이드 참가자 모집",
-          "category": "event",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835300"
-        },
-        {
-          "title": "대구사회복지공동모금회 「희망2027나눔캠페인」 성금 모금",
-          "category": "welfare",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835094"
-        },
-        {
-          "title": "인권상담전화 1331 안내",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835113"
-        },
-        {
-          "title": "[경품이벤트 선착순 조기 마감] 대구 고향사랑기부제 2026년 연말 이벤트 안내",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "대구광역시",
-          "source": "대구시 공지사항",
-          "url": "https://www.daegu.go.kr/index.do?menu_id=00000854&menu_link=/icms/bbs/selectBoardArticle.do&bbsId=BBS_00029&nttId=835137"
         }
       ]
     },
@@ -552,6 +552,22 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2027년 군위군 농업기술센터 기간제근로자 채용 공고 알림",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "대구 군위군",
+          "source": "군위군 알립니다",
+          "url": "https://www.gunwi.go.kr/ko/page.do?mnu_uid=101&bod_uid=142916&cmd=2"
+        },
+        {
+          "title": "2026년 제1회 군위군 지방임기제공무원 임용시험 최종합격자 공고 알림",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "대구 군위군",
+          "source": "군위군 알립니다",
+          "url": "https://www.gunwi.go.kr/ko/page.do?mnu_uid=101&bod_uid=142885&cmd=2"
+        },
         {
           "title": "2026년 정기 제5차 리콜제품 공표 알림",
           "category": "life",
@@ -615,22 +631,6 @@
           "region": "대구 군위군",
           "source": "군위군 알립니다",
           "url": "https://www.gunwi.go.kr/ko/page.do?mnu_uid=101&bod_uid=142774&cmd=2"
-        },
-        {
-          "title": "2027-2028 군위인재양성원 모집 공고 알림(재공고) 알림",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "대구 군위군",
-          "source": "군위군 알립니다",
-          "url": "https://www.gunwi.go.kr/ko/page.do?mnu_uid=101&bod_uid=142761&cmd=2"
-        },
-        {
-          "title": "주민등록 무단전출 최고 공고 알림",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "대구 군위군",
-          "source": "군위군 알립니다",
-          "url": "https://www.gunwi.go.kr/ko/page.do?mnu_uid=101&bod_uid=142752&cmd=2"
         }
       ]
     },
@@ -639,9 +639,25 @@
       "board": "도봉구 동 게시판(방학1동)",
       "rss": "https://www.dobong.go.kr/WDB_common/rss/bbs.asp?code=10009682",
       "list_url": "",
-      "status": "parse_failed:ParseError",
+      "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "방학1동 자치회관 교양강좌 아침요가 강사 모집",
+          "category": "event",
+          "date": "2026-12-15",
+          "region": "서울 도봉구",
+          "source": "도봉구 동 게시판(방학1동)",
+          "url": "https://www.dobong.go.kr/dong/bbs.asp?bmode=D&pcode=12748689&code=10009682"
+        },
+        {
+          "title": "도봉구 주요 구정사업 안내【2026년 12월 셋째 주】",
+          "category": "life",
+          "date": "2026-12-14",
+          "region": "서울 도봉구",
+          "source": "도봉구 동 게시판(방학1동)",
+          "url": "https://www.dobong.go.kr/dong/bbs.asp?bmode=D&pcode=12748665&code=10009682"
+        },
         {
           "title": "2027년 1분기 방학1동 자치회관 교양강좌 수강생 모집",
           "category": "event",
@@ -705,22 +721,6 @@
           "region": "서울 도봉구",
           "source": "도봉구 동 게시판(방학1동)",
           "url": "https://www.dobong.go.kr/dong/bbs.asp?bmode=D&pcode=12747356&code=10009682"
-        },
-        {
-          "title": "도봉구 주요 구정사업 안내【2026년 10월 넷째 주】",
-          "category": "life",
-          "date": "2026-10-27",
-          "region": "서울 도봉구",
-          "source": "도봉구 동 게시판(방학1동)",
-          "url": "https://www.dobong.go.kr/dong/bbs.asp?bmode=D&pcode=12747337&code=10009682"
-        },
-        {
-          "title": "도봉구 주요 구정사업 안내【2026년 10월 첫째 주】",
-          "category": "life",
-          "date": "2026-10-06",
-          "region": "서울 도봉구",
-          "source": "도봉구 동 게시판(방학1동)",
-          "url": "https://www.dobong.go.kr/dong/bbs.asp?bmode=D&pcode=12746770&code=10009682"
         }
       ],
       "board_note": "동 게시판이다. 본청 공지 게시판이 아니다. 최신이 2026-11-12로 일주일 전이다."
@@ -730,7 +730,7 @@
       "board": "하남시청 공지사항",
       "list_url": "https://www.hanam.go.kr/www/selectBbsNttList.do?key=170&bbsNo=30",
       "method": "html_list",
-      "status": "fetch_failed:RemoteDisconnected",
+      "status": "ok",
       "count": 10,
       "notices": [
         {
@@ -820,9 +820,49 @@
       "board": "가평군청 공지사항",
       "list_url": "https://www.gp.go.kr/portal/selectBbsNttList.do?key=501&bbsNo=150",
       "method": "html_list",
-      "status": "fetch_failed:RemoteDisconnected",
+      "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2027년 새해농업인실용교육 안내",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "경기 가평군",
+          "source": "가평군청 공지사항",
+          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291167&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "2027년도 FTA 피해보전직불금 지원대상품목 신청 접수 안내",
+          "category": "welfare",
+          "date": "2026-12-16",
+          "region": "경기 가평군",
+          "source": "가평군청 공지사항",
+          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291153&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "2026년 제2기 자동차세 정기분 납부 안내",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "경기 가평군",
+          "source": "가평군청 공지사항",
+          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291136&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "가평군 탄소중립지원센터 계약직원 채용 공고 알림",
+          "category": "welfare",
+          "date": "2026-12-15",
+          "region": "경기 가평군",
+          "source": "가평군청 공지사항",
+          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291131&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "2027년 가평군 동계 대학생 군정체험활동 선발 결과 알림",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 가평군",
+          "source": "가평군청 공지사항",
+          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291126&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
         {
           "title": "동절기 경기 기후보험(한랭질환, 기후재해 사고위로금) 안내",
           "category": "life",
@@ -862,46 +902,6 @@
           "region": "경기 가평군",
           "source": "가평군청 공지사항",
           "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=291006&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "2026년 하반기 적극행정 우수사례 국민심사 온라인 투표",
-          "category": "life",
-          "date": "2026-12-07",
-          "region": "경기 가평군",
-          "source": "가평군청 공지사항",
-          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=290972&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "2026년 가평군보건소와 함께하는 영양프로그램 [우리 가족 모두 함께 요리교실] 운영 안내",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "경기 가평군",
-          "source": "가평군청 공지사항",
-          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=290902&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "제5차 국가철도망 구축계획 공청회 알림",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "경기 가평군",
-          "source": "가평군청 공지사항",
-          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=290894&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "2026년 12월 식중독 주의 정보 알림",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "경기 가평군",
-          "source": "가평군청 공지사항",
-          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=290884&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "2026년 11월 식중독 주의 정보 알림",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "경기 가평군",
-          "source": "가평군청 공지사항",
-          "url": "https://www.gp.go.kr/portal/selectBbsNttView.do?key=501&bbsNo=150&nttNo=290883&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
         }
       ]
     },
@@ -910,7 +910,7 @@
       "board": "군포시청 공지사항",
       "list_url": "https://www.gunpo.go.kr/www/selectBbsNttList.do?key=3890&bbsNo=675",
       "method": "html_list",
-      "status": "ok",
+      "status": "fetch_failed:URLError",
       "count": 10,
       "notices": [
         {
@@ -1000,9 +1000,33 @@
       "board": "양주시청 공지사항",
       "list_url": "https://www.yangju.go.kr/www/selectBbsNttList.do?bbsNo=13&key=202",
       "method": "html_list",
-      "status": "fetch_failed:RemoteDisconnected",
+      "status": "fetch_failed:URLError",
       "count": 10,
       "notices": [
+        {
+          "title": "국민권익위원회 주관 2026년 공공기관 종합청렴도 평가 결과 공개",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "경기 양주시",
+          "source": "양주시청 공지사항",
+          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=211523&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "「2027년 양주시 청년네트워크 \"(청년)끼리\" 」 구성원 추가 모집",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "경기 양주시",
+          "source": "양주시청 공지사항",
+          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=211451&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
+        {
+          "title": "제8차 미세먼지 계절관리제 시행",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 양주시",
+          "source": "양주시청 공지사항",
+          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=211347&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
+        },
         {
           "title": "풍수해, 지진재해보험 온실 상품 정부지원 중단 안내",
           "category": "welfare",
@@ -1058,30 +1082,6 @@
           "region": "경기 양주시",
           "source": "양주시청 공지사항",
           "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=210458&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "[진로진학지원센터] 2026 양주시 스스로플러스 학습튜터링",
-          "category": "welfare",
-          "date": "2026-12-04",
-          "region": "경기 양주시",
-          "source": "양주시청 공지사항",
-          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=210435&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "양주시립미술창작스튜디오, 10기 입주작가 홍수현 릴레이 《프레임: 안과 밖의 가장자리에서》개인전 개최",
-          "category": "life",
-          "date": "2026-12-04",
-          "region": "경기 양주시",
-          "source": "양주시청 공지사항",
-          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=210430&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
-        },
-        {
-          "title": "토마토갈색주름과실바이러스 2차 감염 방지를 위한 방역관리 및 방제명령 이행 강화 요청",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "경기 양주시",
-          "source": "양주시청 공지사항",
-          "url": "https://www.yangju.go.kr/www/selectBbsNttView.do?key=202&bbsNo=13&nttNo=210370&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode="
         }
       ]
     },
@@ -1094,68 +1094,68 @@
       "count": 8,
       "notices": [
         {
+          "title": "2026년 파주시 자동차 무상점검 행사",
+          "category": "event",
+          "date": "2026-12-18",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261218134627244"
+        },
+        {
+          "title": "12. 20.(일) 대한의사협회 집회에 따른 교통 통제 안내",
+          "category": "urgent",
+          "date": "2026-12-18",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261218104422431"
+        },
+        {
+          "title": "민북지역 출입시간 안내(2027년 1월_통일대교, 전진교)",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261217093758399"
+        },
+        {
+          "title": "지금이 바로 헌혈할 수 있는 때 ♥",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261215174342914"
+        },
+        {
+          "title": "2027년 파주시 공공심야어린이병원 참여 의료기관 모집 공고",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261215161342640"
+        },
+        {
+          "title": "파주시 동계 러닝구장 운영 안내",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261215141603582"
+        },
+        {
+          "title": "2027년 파주페이 월 충전한도 조정 안내(2027년 1월 1일부터)",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 파주시",
+          "source": "파주시청 새소식",
+          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261215091919473"
+        },
+        {
           "title": "2026년 11월 상수도 수도꼭지 (노후관, 일반관) 수질검사 결과입니다.",
           "category": "life",
           "date": "2026-12-14",
           "region": "경기 파주시",
           "source": "파주시청 새소식",
           "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261214172658595"
-        },
-        {
-          "title": "2026년 11월 원수(취수구) 및 수돗물(고양,문산) 수질검사 결과입니다",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261214172203704"
-        },
-        {
-          "title": "[파주보건소] 건강한 레시피 - 토마토 참나물 무침",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261214144740798"
-        },
-        {
-          "title": "2026년 농어민 기회소득 지원사업 이의신청 기간운영 안내",
-          "category": "welfare",
-          "date": "2026-12-14",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261214115351453"
-        },
-        {
-          "title": "2027년 제1기 파주시 평생학습관 수강생 모집",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261214103011841"
-        },
-        {
-          "title": "C형간염 진단 및 치료 가능 의료기관 안내",
-          "category": "life",
-          "date": "2026-12-11",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261211144017375"
-        },
-        {
-          "title": "2027년 상반기 어린이 무료 불소도포사업 안내",
-          "category": "life",
-          "date": "2026-12-11",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261211143600839"
-        },
-        {
-          "title": "2027년 식품안전 처방 프로젝트 설명회(영상) 참석 알림",
-          "category": "life",
-          "date": "2026-12-11",
-          "region": "경기 파주시",
-          "source": "파주시청 새소식",
-          "url": "https://www.paju.go.kr/user/plan_news/board/BD_board.view.do?bbsCd=2001&seq=20261211112447030"
         }
       ]
     },
@@ -1167,6 +1167,30 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2027 정미년 새해 해맞이 행사 안내",
+          "category": "event",
+          "date": "2026-12-16",
+          "region": "경기 이천시",
+          "source": "이천시청 공지사항",
+          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=323271"
+        },
+        {
+          "title": "「1월 구인구직 만남의 날」 기업참가 안내문",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "경기 이천시",
+          "source": "이천시청 공지사항",
+          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=323240"
+        },
+        {
+          "title": "화물차 정기점검제도 시행 안내",
+          "category": "life",
+          "date": "2026-12-15",
+          "region": "경기 이천시",
+          "source": "이천시청 공지사항",
+          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=323238"
+        },
         {
           "title": "이천시 보유 특허기술 설명회 및 실습교육 모집",
           "category": "life",
@@ -1222,30 +1246,6 @@
           "region": "경기 이천시",
           "source": "이천시청 공지사항",
           "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=322921"
-        },
-        {
-          "title": "2026년 12월 식중독 주의 정보",
-          "category": "life",
-          "date": "2026-12-02",
-          "region": "경기 이천시",
-          "source": "이천시청 공지사항",
-          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=322912"
-        },
-        {
-          "title": "12월 안전문화운동(겨울철 스포츠 안전수칙) 안내",
-          "category": "life",
-          "date": "2026-12-01",
-          "region": "경기 이천시",
-          "source": "이천시청 공지사항",
-          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=322878"
-        },
-        {
-          "title": "「겨울철 재난·안전 집중신고제 운영」안내",
-          "category": "urgent",
-          "date": "2026-12-01",
-          "region": "경기 이천시",
-          "source": "이천시청 공지사항",
-          "url": "https://www.icheon.go.kr/portal/board/post/view.do?bcIdx=698&mid=0401010000&idx=322877"
         }
       ]
     },
@@ -1349,7 +1349,47 @@
       "count": 10,
       "notices": [
         {
-          "title": "공군 야간 비행 훈련 안내 (12월 3주)",
+          "title": "청년정책 거버넌스 활성화 사업 매니저 채용 공고",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 송파구",
+          "source": "송파구청 공지사항",
+          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281183&&pageUnit=10&key=2775&pageIndex=1"
+        },
+        {
+          "title": "2027년도 송파구유소년축구단 정기단원 모집 최종합격자 명단 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 송파구",
+          "source": "송파구청 공지사항",
+          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281177&&pageUnit=10&key=2775&pageIndex=1"
+        },
+        {
+          "title": "공군 야간 비행 훈련 안내 (12월 4주)",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "서울 송파구",
+          "source": "송파구청 공지사항",
+          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281146&&pageUnit=10&key=2775&pageIndex=1"
+        },
+        {
+          "title": "우리은행 문정중앙금융센터 무인민원발급기 운영 중단 안내",
+          "category": "life",
+          "date": "2026-12-16",
+          "region": "서울 송파구",
+          "source": "송파구청 공지사항",
+          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281126&&pageUnit=10&key=2775&pageIndex=1"
+        },
+        {
+          "title": "신속통합기획 주택재개발사업 안내문",
+          "category": "work",
+          "date": "2026-12-14",
+          "region": "서울 송파구",
+          "source": "송파구청 공지사항",
+          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281095&&pageUnit=10&key=2775&pageIndex=1"
+        },
+        {
+          "title": "공군 야간 비행 훈련 안내 (12월 3주)(수정)",
           "category": "life",
           "date": "2026-12-14",
           "region": "서울 송파구",
@@ -1373,14 +1413,6 @@
           "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281047&&pageUnit=10&key=2775&pageIndex=1"
         },
         {
-          "title": "2027년도 송파구유소년축구단 정기단원 모집 실기심사 대상자 안내",
-          "category": "life",
-          "date": "2026-12-10",
-          "region": "서울 송파구",
-          "source": "송파구청 공지사항",
-          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19281000&&pageUnit=10&key=2775&pageIndex=1"
-        },
-        {
           "title": "2027년 마을기업 모집 안내",
           "category": "life",
           "date": "2026-12-09",
@@ -1395,38 +1427,6 @@
           "region": "서울 송파구",
           "source": "송파구청 공지사항",
           "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280956&&pageUnit=10&key=2775&pageIndex=1"
-        },
-        {
-          "title": "공군 야간 비행 훈련 안내 (12월 2주)",
-          "category": "life",
-          "date": "2026-12-07",
-          "region": "서울 송파구",
-          "source": "송파구청 공지사항",
-          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280894&&pageUnit=10&key=2775&pageIndex=1"
-        },
-        {
-          "title": "오금대림아파트 재건축 정비구역 및 정비계획 결정(안) 주민공람 및 주민설명회 알림",
-          "category": "work",
-          "date": "2026-12-03",
-          "region": "서울 송파구",
-          "source": "송파구청 공지사항",
-          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280863&&pageUnit=10&key=2775&pageIndex=1"
-        },
-        {
-          "title": "[송파여성경력이음센터] 제33기 2027. 1~3월 교육생 모집",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "서울 송파구",
-          "source": "송파구청 공지사항",
-          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280859&&pageUnit=10&key=2775&pageIndex=1"
-        },
-        {
-          "title": "국민비서 식품위생교육 알림 서비스 시행 안내",
-          "category": "life",
-          "date": "2026-12-03",
-          "region": "서울 송파구",
-          "source": "송파구청 공지사항",
-          "url": "https://www.songpa.go.kr/www/selectBbsNttView.do?bbsNo=92&nttNo=19280846&&pageUnit=10&key=2775&pageIndex=1"
         }
       ],
       "board_note": "http는 리다이렉트 페이지만 반환하므로 https로 가져온다."
@@ -1439,6 +1439,54 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "서울마음편의점 영등포점이 문을 열었습니다!!",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422616&&pageUnit=10&key=2848&pageIndex=1"
+        },
+        {
+          "title": "「꿈나무 영등포」 12월 겨울호 정답 및 이벤트 당첨자 안내",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422604&&pageUnit=10&key=2848&pageIndex=1"
+        },
+        {
+          "title": "[다드림문화복합센터 중국어 성인반 모집]",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422599&&pageUnit=10&key=2848&pageIndex=1"
+        },
+        {
+          "title": "2027년 겨울 청년 행정체험단 (前대학생 아르바이트) 추첨결과 및 등록절차 안내",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422590&&pageUnit=10&key=2848&pageIndex=1"
+        },
+        {
+          "title": "2027년 1월 1일 선유교 해맞이 관람인원 제한 안내",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422573&&pageUnit=10&key=2848&pageIndex=1"
+        },
+        {
+          "title": "영등포1-2재정비촉진구역 도시정비형재개발사업 보상계획 열람(정정) 공고",
+          "category": "work",
+          "date": "2026-12-15",
+          "region": "서울 영등포구",
+          "source": "영등포구청 공지사항",
+          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422481&&pageUnit=10&key=2848&pageIndex=1"
+        },
         {
           "title": "2026년 제4차 중증장애인 공공ㆍ민간 연계 신규 일자리 창출 사업 카페 위탁운영기관 모집 공고 - 영등포구청점(가칭) -",
           "category": "life",
@@ -1470,54 +1518,6 @@
           "region": "서울 영등포구",
           "source": "영등포구청 공지사항",
           "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422396&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "구내식당 12월2주차-3주차 메뉴 안내",
-          "category": "work",
-          "date": "2026-12-11",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422381&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "2027년 겨울학기 융합인재교육센터 프로그램 수강생 모집",
-          "category": "life",
-          "date": "2026-12-10",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422351&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "[서울시지체장애인협회 영등포구지회] 2027년 장애인일자리사업(특화형-장애인편의시설모니터링) 참여자 모집 안내",
-          "category": "life",
-          "date": "2026-12-10",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422306&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "2027년 서울시 마을기업 육성 사업 모집 공고",
-          "category": "life",
-          "date": "2026-12-09",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422279&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "의무관리대상 공동주택 종이팩 별도 분리배출 안내",
-          "category": "life",
-          "date": "2026-12-09",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422268&&pageUnit=10&key=2848&pageIndex=1"
-        },
-        {
-          "title": "영등포공립작은도서관 자원봉사자 모집(26. 12. 30. ~ 27. 1. 9.)",
-          "category": "life",
-          "date": "2026-12-08",
-          "region": "서울 영등포구",
-          "source": "영등포구청 공지사항",
-          "url": "https://www.ydp.go.kr/www/selectBbsNttView.do?bbsNo=40&nttNo=422231&&pageUnit=10&key=2848&pageIndex=1"
         }
       ]
     },
@@ -1526,9 +1526,25 @@
       "board": "종로구청 공지사항",
       "list_url": "http://jongno.go.kr/portal/bbs/selectBoardList.do?bbsId=BBSMSTR_000000000201&menuId=1752&menuNo=1752",
       "method": "html_list",
-      "status": "ok",
+      "status": "fetch_failed:RemoteDisconnected",
       "count": 10,
       "notices": [
+        {
+          "title": "2026년 제18차 건축자산전문위원회 심의결과 공지",
+          "category": "work",
+          "date": "2026-12-16",
+          "region": "서울 종로구",
+          "source": "종로구청 공지사항",
+          "url": "https://jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&menuNo=1752&menuId=1752&nttId=255963"
+        },
+        {
+          "title": "2026년 제18차 건축위원회 심의안건·참석위원 명부공개(건축·교통·경관 통합심의)",
+          "category": "work",
+          "date": "2026-12-16",
+          "region": "서울 종로구",
+          "source": "종로구청 공지사항",
+          "url": "https://jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&menuNo=1752&menuId=1752&nttId=255962"
+        },
         {
           "title": "2026년 제23차 건축안전전문위원회 심의결과 알림",
           "category": "work",
@@ -1592,22 +1608,6 @@
           "region": "서울 종로구",
           "source": "종로구청 공지사항",
           "url": "https://jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&menuNo=1752&menuId=1752&nttId=255953"
-        },
-        {
-          "title": "2026년 제23차 건축안전전문위원회 개최 일정 안내",
-          "category": "work",
-          "date": "2026-12-07",
-          "region": "서울 종로구",
-          "source": "종로구청 공지사항",
-          "url": "https://jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&menuNo=1752&menuId=1752&nttId=255952"
-        },
-        {
-          "title": "'26~'27년 종로구 겨울방학 원어민 영어캠프 참가자 모집 안내(12.14. 14:00, 263명 접수)",
-          "category": "life",
-          "date": "2026-12-04",
-          "region": "서울 종로구",
-          "source": "종로구청 공지사항",
-          "url": "https://jongno.go.kr/portal/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000201&menuNo=1752&menuId=1752&nttId=255951"
         }
       ]
     },
@@ -1616,7 +1616,7 @@
       "board": "마포구청 공지사항",
       "list_url": "https://www.mapo.go.kr/site/main/board/notice/list",
       "method": "html_list",
-      "status": "fetch_failed:RemoteDisconnected",
+      "status": "fetch_failed:URLError",
       "count": 10,
       "notices": [
         {
@@ -1710,84 +1710,84 @@
       "count": 10,
       "notices": [
         {
-          "title": "세종특별자치시 청소년상담복지센터 직원 채용 안내",
+          "title": "사회복지법인 예일 2026년 제3차 이사회 회의록 공개",
           "category": "welfare",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "세종특별자치시",
           "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166671Hc7dR1d&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166968Oy9uN0j&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
         },
         {
-          "title": "2026년 장애인 가족 미래설계(부모교육) 대상자 모집 안내",
-          "category": "life",
-          "date": "2026-12-14",
-          "region": "세종특별자치시",
-          "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166627Dz1bG1b&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
-        },
-        {
-          "title": "2027년 장애인활동지원 시추가지원 신청 안내",
+          "title": "2027년 복지일자리(참여형) 참여자 모집 재공고",
           "category": "welfare",
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "region": "세종특별자치시",
           "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166623Te2aJ6a&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166967Bo4sS6p&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
         },
         {
-          "title": "세종특별자치시가족센터 직원채용 공고",
+          "title": "2027년 주니어 리더십 아카데미 5기 모집(겨울방학 1월)",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "region": "세종특별자치시",
           "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166563Vl1gB7r&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166965To6cH1d&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
         },
         {
-          "title": "온라인 주민참여제도 운영 우수사례 홍보영상 안내",
+          "title": "도원장애인보호작업장 생산판매기사 모집",
           "category": "life",
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "region": "세종특별자치시",
           "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166546Wx3lU3j&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166961Mw5tZ1n&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
         },
         {
-          "title": "2027년 세종특별자치시 장애아가족 양육지원사업 수탁기관 선정 결과 공지",
+          "title": "2027년 중증장애인 동료상담 사업 동료상담가 채용 공고",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "세종특별자치시",
+          "source": "세종시청 공지사항",
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166947Dd0bD7a&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+        },
+        {
+          "title": "호수공원 내 공유재산(제2매점) 우선 임대 모집 공고",
+          "category": "life",
+          "date": "2026-12-18",
+          "region": "세종특별자치시",
+          "source": "세종시청 공지사항",
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166935Zh8bD2e&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+        },
+        {
+          "title": "[여민전] 2027년 1월 1일(금)부터 여민전 운영방식이 달라집니다",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "세종특별자치시",
+          "source": "세종시청 공지사항",
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166878Vp5pA0c&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+        },
+        {
+          "title": "보람장애인주간이용센터 종사자 채용 공고 알림(육아휴직 대체, 계약직)",
+          "category": "life",
+          "date": "2026-12-17",
+          "region": "세종특별자치시",
+          "source": "세종시청 공지사항",
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166866Tk2zW4k&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+        },
+        {
+          "title": "특정건축물 양성화 제도 안내",
+          "category": "work",
+          "date": "2026-12-17",
+          "region": "세종특별자치시",
+          "source": "세종시청 공지사항",
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166855Hi7xI9u&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+        },
+        {
+          "title": "2027년 해맞이 행사 영상편지/메시지 신청 안내",
           "category": "welfare",
-          "date": "2026-12-11",
+          "date": "2026-12-17",
           "region": "세종특별자치시",
           "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166531Nm9gY0d&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
-        },
-        {
-          "title": "종촌종합복지센터 장애인주간이용센터 종사자 공개 채용 공고",
-          "category": "welfare",
-          "date": "2026-12-11",
-          "region": "세종특별자치시",
-          "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166519Jp0aU9j&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
-        },
-        {
-          "title": "2026 세종학포럼 \"전통시장의 오늘과 내일\" 2026.12.17.(목) 13:30-17:30",
-          "category": "life",
-          "date": "2026-12-10",
-          "region": "세종특별자치시",
-          "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166501Bb1nX7b&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
-        },
-        {
-          "title": "세종특별자치시 제15기 블로그기자단 모집(12.14~20)",
-          "category": "life",
-          "date": "2026-12-10",
-          "region": "세종특별자치시",
-          "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166494Rj6nC5z&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
-        },
-        {
-          "title": "2026년 제6회 기간제 근로자(세종시탄소중립지원센터) 직원 채용 공고",
-          "category": "welfare",
-          "date": "2026-12-10",
-          "region": "세종특별자치시",
-          "source": "세종시청 공지사항",
-          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166470Qq7uM3a&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
+          "url": "https://www.sejong.go.kr/bbs/R0071/view.do?nttId=B000000166853Mv9aE0n&mno=sub02_01&cmsNoStr=&pageIndex=1&kind="
         }
       ]
     },
@@ -1799,6 +1799,14 @@
       "status": "ok",
       "count": 10,
       "notices": [
+        {
+          "title": "2027년 농식품바우처 지원사업 보조원(기간제근로자) 채용 공고",
+          "category": "welfare",
+          "date": "2026-12-18",
+          "region": "대전 동구",
+          "source": "대전 동구청 공지사항",
+          "url": "https://donggu.go.kr/dg/kor/article/newsNotice/144412"
+        },
         {
           "title": "「희망2027 나눔캠페인」 참여 안내",
           "category": "life",
@@ -1870,14 +1878,6 @@
           "region": "대전 동구",
           "source": "대전 동구청 공지사항",
           "url": "https://donggu.go.kr/dg/kor/article/newsNotice/143712"
-        },
-        {
-          "title": "「2026 대전 동구동락 축제」 (전국)케이크 아이싱 경연대회 참가자 모집",
-          "category": "event",
-          "date": "2026-09-18",
-          "region": "대전 동구",
-          "source": "대전 동구청 공지사항",
-          "url": "https://donggu.go.kr/dg/kor/article/newsNotice/143463"
         }
       ]
     }
